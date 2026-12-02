@@ -1,6 +1,6 @@
 # Packages — aoneahsan.com docs
 
-Last Updated: 2026-11-27
+Last Updated: 2026-12-02
 
 Node 26.13.1 LTS (`.nvmrc`, `engines.node >=26.13.1`), Yarn 4.18.1 (`packageManager`), `node-modules` linker,
 `npmMinimalAgeGate: 0`. Upgraded with `npx -y npm-check-updates -u`, latest stable. This file is excluded from the
@@ -15,8 +15,8 @@ published site (`docusaurus.config.ts` → docs `exclude`).
 | `prism-react-renderer` | ^2.4.1 | runtime | Code highlighting |
 | `react` / `react-dom` | ^19.3.1 | runtime | The UI runtime |
 | `@docusaurus/module-type-aliases`, `theme-classic`, `tsconfig`, `types` | 3.10.2 | dev | Types and the base tsconfig for `yarn typecheck` |
-| `@types/node` | ^26.6.6 | dev | Node types for the config and the feed plugin |
-| `@types/react` | ^19.3.0 | dev | React types |
+| `@types/node` | ^26.6.11 | dev | Node types for the config and the feed plugin |
+| `@types/react` | ^19.3.3 | dev | React types |
 | `typescript` | ~6.0.3 | dev | `yarn typecheck` (`tsc -b`) |
 
 ## Pins and workarounds
@@ -28,6 +28,7 @@ published site (`docusaurus.config.ts` → docs `exclude`).
 
 ## History
 
+- 2026-12-02 — Direct dependency audit found only the two type-package patch updates above. Forced TypeScript build and Docusaurus build passed; the SEO contract verified 44 pages, 35 sitemap URLs and 7 redirects. Added `typecheck:clean` and `gates` so dependency changes cannot pass on stale TypeScript build state. Browser render and publication remain pending the controlled browser gate.
 - 2026-11-27 — `@docusaurus/plugin-client-redirects` 3.10.2 added (same release as core) for the retired tag pages; `build` now ends with `yarn seo:contract`.
 - 2026-11-16 — Node 26.13.1 LTS pass: `.nvmrc` created at 26.13.1, `engines.node` `>=22` → `>=26.13.1`,
   `@types/node` ^24.10.0 → ^26.6.6. Every other package was already on its latest stable.
