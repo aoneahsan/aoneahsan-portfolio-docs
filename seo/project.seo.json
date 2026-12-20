@@ -1,0 +1,98 @@
+{
+  "id": "aoneahsan-portfolio",
+  "name": "Ahsan Mahmood",
+  "alternateNames": [
+    "aoneahsan",
+    "Ahsan Mahmood Portfolio"
+  ],
+  "kind": "portfolio",
+  "tagline": "I finish things, and finished means it runs without me.",
+  "definition": "Ahsan Mahmood is a full-stack developer in Lahore, Pakistan, who builds, ships and looks after web apps, Android apps and browser extensions.",
+  "description": "Ahsan Mahmood is a full-stack developer in Lahore with 8+ years of work behind him: web apps, Android apps and browser extensions. Open to client projects.",
+  "primaryKeyword": "full-stack developer in Lahore",
+  "secondaryKeywords": [
+    "Ahsan Mahmood",
+    "aoneahsan",
+    "React developer",
+    "TypeScript developer",
+    "Capacitor developer",
+    "browser extension developer"
+  ],
+  "audience": "People hiring a developer to build, finish or take over a web, Android or browser extension product.",
+  "category": "DeveloperApplication",
+  "platforms": [
+    "Web",
+    "Android"
+  ],
+  "pages": {
+    "pricing": "/pricing",
+    "features": "/services",
+    "download": "/apps",
+    "about": "/about",
+    "aboutDeveloper": "/about-developer",
+    "ecosystem": "/ecosystem",
+    "changelog": null,
+    "compare": "/compare",
+    "faq": "/#faq"
+  },
+  "pricing": [],
+  "releaseDate": "2026-08-21",
+  "version": "",
+  "themeColor": "#110b06",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan",
+      "https://zaions.com"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/icon-512.png",
+    "og": "/og-images/home-og.png",
+    "screenshots": []
+  },
+  "alternatives": [],
+  "facts": [],
+  "related": [
+    "trizlink",
+    "ztools",
+    "native-update"
+  ],
+  "retired": [],
+  "privatePaths": [
+    "/admin",
+    "/profile",
+    "/my-queries",
+    "/auth",
+    "/jobs",
+    "/connect"
+  ],
+  "locales": [
+    "en"
+  ],
+  "socials": [
+    "https://www.npmjs.com/~aoneahsan",
+    "https://orcid.org/0009-0006-2311-8687"
+  ],
+  "sites": {
+    "product": {
+      "origin": "https://aoneahsan.com",
+      "indexNowKey": "bf65675429d3dafb8936aaf688636972",
+      "touchIcon": "/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://docs.aoneahsan.com",
+      "indexNowKey": "bf65675429d3dafb8936aaf688636972",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-20"
+}

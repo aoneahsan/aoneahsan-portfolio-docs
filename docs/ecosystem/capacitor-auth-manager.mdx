@@ -1,6 +1,7 @@
 ---
-title: "Capacitor Auth Manager — a released Zaions product"
-description: "One Google sign-in call across web, Android and iOS, without a Firebase dependency."
+title: "Capacitor Auth Manager: where to start"
+sidebar_label: "Capacitor Auth Manager"
+description: "Capacitor Auth Manager is an npm package that puts Google sign-in on the web, Android and iOS behind one call, with other providers and no Firebase needed."
 slug: /ecosystem/capacitor-auth-manager
 ---
 
@@ -8,38 +9,26 @@ import EcosystemStructuredData from '@site/src/components/EcosystemStructuredDat
 
 <EcosystemStructuredData id="capacitor-auth-manager" />
 
-![Capacitor Auth Manager mark](/img/ecosystem/capacitor-auth-manager.svg)
+<img src="/img/ecosystem/capacitor-auth-manager.svg" alt="Capacitor Auth Manager logo" width="72" height="72" />
 
-Capacitor Auth Manager is a package I can inspect as code and on npm. Its current public contract offers one Google sign-in call for web, Android and iOS.
+Capacitor Auth Manager is an npm package that puts Google sign-in on the web, Android and iOS behind one call, with other providers and no Firebase needed.
 
-**The question:** How much sign-in code should three app targets share?
+## Pages to open first
 
-## What does the package put behind one call?
+- [Quick start](https://capacitor-auth-manager-docs.aoneahsan.com/getting-started/quick-start/): a working sign-in button.
+- [Android setup](https://capacitor-auth-manager-docs.aoneahsan.com/platforms/android/): the Google console settings it needs.
+- [iOS setup](https://capacitor-auth-manager-docs.aoneahsan.com/platforms/ios/): URL schemes and the client id.
+- [Errors](https://capacitor-auth-manager-docs.aoneahsan.com/api/errors/): each code and what usually causes it.
 
-The package spans a browser and two native app targets. That gives a product team one public entry point for Google sign-in while the platform behaviour remains inside the package.
+## Know this before you begin
 
-## What dependency does it avoid?
+The package hands you a token and does not verify it. Your own server has to do that.
 
-Firebase is not required as a dependency. That is a concrete integration boundary, not a promise about every application that might use the package.
+## Open it
 
-## Which provider is actually present?
+- [Capacitor Auth Manager](https://www.npmjs.com/package/capacitor-auth-manager)
+- [All of its documentation](https://capacitor-auth-manager-docs.aoneahsan.com/)
+- [What it does, in more detail](https://aoneahsan.com/ecosystem/capacitor-auth-manager)
+- [The other products](/ecosystem/)
 
-Google is the only enabled provider in version 3.x. I would rather name the available path than imply a menu of providers that the release does not contain.
-
-## How would I judge this package?
-
-I would start with the public Google sign-in call and follow it on web, Android and iOS, rather than infer platform support from one successful browser demo. The release says Firebase is not required as a dependency and that Google is the only enabled provider in version 3.x. Those are useful, testable limits. A team adopting the package still has to configure its own application and inspect the returned session on each target. The package is responsible for a consistent entry point; the consuming product remains responsible for its sign-in experience, account rules and what happens after authentication succeeds.
-
-## From the release record
-
-- Capacitor Auth Manager offers one Google sign-in call for web, Android and iOS.
-- It does not require Firebase as a dependency.
-- Google is the only enabled provider in version 3.x.
-
-## Open the release
-
-[Visit Capacitor Auth Manager](https://www.npmjs.com/package/capacitor-auth-manager)
-
-[Read Capacitor Auth Manager documentation](https://capacitor-auth-manager-docs.aoneahsan.com)
-
-[See all released Zaions products](/ecosystem/)
+Last checked 20 December 2026

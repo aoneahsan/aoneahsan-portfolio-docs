@@ -1,6 +1,7 @@
 import type {Config} from '@docusaurus/types';
+import type * as Preset from '@docusaurus/preset-classic';
 import feedPlugin from './plugins/feed';
-import {OTHER_PLATFORMS} from './src/data/platforms';
+import {APPS_LASTMOD, OTHER_PLATFORMS} from './src/data/platforms';
 import {SEO_REDIRECTS} from './plugins/seo-redirects.mts';
 import ownerProfile from './src/data/owner-profile.json';
 
@@ -8,6 +9,11 @@ const siteUrl = 'https://docs.aoneahsan.com';
 
 const config: Config = {
   headTags: [
+    {tagName: 'link', attributes: {rel: 'alternate', type: 'application/rss+xml', title: 'Ahsan Mahmood: comparison guide', href: `${siteUrl}/feed.xml`}},
+    {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/apple-touch-icon.png'}},
+    {tagName: 'link', attributes: {rel: 'manifest', href: '/site.webmanifest'}},
+    {tagName: 'meta', attributes: {name: 'theme-color', content: '#110b06'}},
+    {tagName: 'meta', attributes: {property: 'og:site_name', content: 'Ahsan Mahmood'}},
     {tagName: 'meta', attributes: {name: 'yandex-verification', content: 'bfb02722189028cf'}},
     // The publisher entity on every page (aoneahsan-portfolio-docs#1, owner 2026-11-27): the owner's Person under the
     // one @id every site of his uses, and the Zaions Organization, both from
@@ -97,16 +103,28 @@ const config: Config = {
         showLastUpdateAuthor: true,
       },
       blog: false,
-      sitemap: {lastmod: 'date', changefreq: null, priority: null, ignorePatterns: ['/search', '/search/', '/search/**', '/tags', '/tags/', '/tags/**']},
+      sitemap: {
+        lastmod: 'date',
+        changefreq: null,
+        priority: null,
+        ignorePatterns: ['/search', '/search/', '/search/**', '/tags', '/tags/', '/tags/**'],
+        // Two pages are components with no date of their own: /apps/ takes the newest proof date of the places it
+        // lists, /ecosystem/ the newest date among the product pages it links.
+        createSitemapItems: async ({defaultCreateSitemapItems, ...params}) => {
+          const items = await defaultCreateSitemapItems(params);
+          const newest = items.filter((item) => item.url.includes('/ecosystem/')).map((item) => item.lastmod ?? '').sort().at(-1);
+          return items.map((item) => item.lastmod ? item : {...item, lastmod: item.url.endsWith('/apps/') ? APPS_LASTMOD : newest});
+        },
+      },
       theme: {customCss: './src/css/custom.css'},
-    }],
+    } satisfies Preset.Options],
   ],
   themeConfig: {
     image: 'img/og.png',
     colorMode: {defaultMode: 'dark', disableSwitch: false, respectPrefersColorScheme: true},
     navbar: {
       title: '',
-      logo: {alt: 'Ahsan Mahmood', src: 'img/logo-horizontal.svg', srcDark: 'img/logo-horizontal-reversed.svg'},
+      logo: {alt: 'Ahsan Mahmood', src: 'img/logo-horizontal.svg', srcDark: 'img/logo-horizontal-reversed.svg', width: 191, height: 35},
       items: [
         {to: '/compare', label: 'Compare', position: 'left'},
         {to: '/ecosystem/', label: 'Zaions products', position: 'left'},

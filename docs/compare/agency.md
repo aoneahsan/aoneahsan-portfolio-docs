@@ -1,6 +1,6 @@
 ---
-title: "Agency hiring checklist for a software build"
-description: "What to ask an agency about staffing, handovers, support and price before putting a multi-person build under one contract."
+title: "What to ask an agency before you sign"
+description: "What to ask a software agency before you sign: who will build it, how a handover works, what the price leaves out and who answers on the day after launch."
 slug: /compare/agency
 ---
 

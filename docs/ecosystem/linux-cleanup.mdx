@@ -1,6 +1,7 @@
 ---
-title: "linux-cleanup — a released Zaions product"
-description: "Inspect cache paths and run a dry run before Linux cleanup removes anything."
+title: "linux-cleanup: where to start"
+sidebar_label: "linux-cleanup"
+description: "linux-cleanup is a terminal and desktop tool for Linux that shows which caches and logs take up space, rehearses the cleanup, and removes them when you ask."
 slug: /ecosystem/linux-cleanup
 ---
 
@@ -8,39 +9,26 @@ import EcosystemStructuredData from '@site/src/components/EcosystemStructuredDat
 
 <EcosystemStructuredData id="linux-cleanup" />
 
-![linux-cleanup mark](/img/ecosystem/linux-cleanup.svg)
+<img src="/img/ecosystem/linux-cleanup.svg" alt="linux-cleanup logo" width="72" height="72" />
 
-linux-cleanup names the paths it can remove, exposes its limits and runs a dry run before a real removal. The point I would inspect is the decision before the destructive action.
+linux-cleanup is a terminal and desktop tool for Linux that shows which caches and logs take up space, rehearses the cleanup, and removes them when you ask.
 
-**The question:** What can a cleanup tool show before deletion?
+## Pages to open first
 
-## What can be previewed?
+- [Quick start](https://linux-cleanup-docs.aoneahsan.com/getting-started/quick-start/): scan, rehearse, then run.
+- [All the modes](https://linux-cleanup-docs.aoneahsan.com/modes/overview/): from a single folder to every safe step.
+- [Reclaim the most space](https://linux-cleanup-docs.aoneahsan.com/guides/reclaim-the-most-space/): where the big folders usually are.
+- [Your distribution](https://linux-cleanup-docs.aoneahsan.com/distro-support/): what has been tested where.
 
-The desktop app shows cache paths and its boundaries before a person runs a removal. The command line has scan and dry-run commands that never delete.
+## Know this before you begin
 
-## What ships on Linux?
+A real run is permanent: nothing goes to a trash folder and no backup is made.
 
-The roster records an x86_64 desktop app distributed as AppImage and .deb, plus an MIT-licensed command line available through npx. A real removal produces a receipt.
+## Open it
 
-## Which promise is deliberately narrow?
+- [linux-cleanup](https://linux-cleanup.aoneahsan.com/)
+- [All of its documentation](https://linux-cleanup-docs.aoneahsan.com/)
+- [What it does, in more detail](https://aoneahsan.com/ecosystem/linux-cleanup)
+- [The other products](/ecosystem/)
 
-The dry run is a preview, not permission to delete personal files. A cleanup product is credible when the exact path and consequence are visible before a click.
-
-## What should a dry run earn?
-
-A readable account of the paths that a real run would touch. The desktop app names cache paths and limits, while its command line provides scan and dry-run commands that do not delete. After a real run, a receipt records what happened. I would inspect a dry run before choosing any removal, then compare its promised paths with the receipt rather than relying on a broad word such as cleanup. The x86_64 AppImage, .deb and npx command line are all recorded release routes. None of those formats changes the central rule: a preview must be useful before an irreversible action.
-
-## From the release record
-
-- See what stays before anything goes.
-- Preview the cache paths it can remove, inspect the limits and run a dry run before a real removal.
-- A desktop app for x86_64 Linux (AppImage and .deb) with a dry run before every real run and a receipt after it.
-- The MIT-licensed command line runs with npx; scan and dry run never delete.
-
-## Open the release
-
-[Visit linux-cleanup](https://linux-cleanup.aoneahsan.com/)
-
-[Read linux-cleanup documentation](https://linux-cleanup-docs.aoneahsan.com/)
-
-[See all released Zaions products](/ecosystem/)
+Last checked 20 December 2026

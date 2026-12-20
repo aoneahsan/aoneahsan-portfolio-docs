@@ -37,12 +37,12 @@ export default function Ecosystem(): ReactNode {
     window.history.replaceState(window.history.state, '', url);
   };
 
-  return <Layout title="Released Zaions products" description="Released Zaions products Ahsan Mahmood has worked on, with a direct link and a portfolio note for each one.">
+  return <Layout title="Released Zaions products" description="The twenty-four products Ahsan Mahmood has built with Zaions, each with a direct link, what it is for and which page of its documentation to open first.">
     <EcosystemStructuredData />
     <main className={`container margin-vert--xl ${styles.page}`}>
       <p className={styles.eyebrow}>Ahsan Mahmood · Zaions</p>
       <Heading as="h1">Work you can open</Heading>
-      <p className={styles.lead}>These are released products I have worked on with Zaions. Open the product itself, or read the choice behind it. The list comes from the release record, so a private or unfinished project is not here.</p>
+      <p className={styles.lead}>These are released products I have worked on with Zaions. Open the product itself, or read where to start with it. Waylock is still in testing; the others are out.</p>
       <Link to="/about-developer/">How I build and check the work</Link>
       <div className={styles.toolbar}>
         <label>Find a product <input type="search" value={query} onChange={(event) => setQuery(event.target.value)} /></label>
@@ -51,13 +51,13 @@ export default function Ecosystem(): ReactNode {
         </div>
       </div>
       <p aria-live="polite">{filtered.length} of {ECOSYSTEM_PRODUCTS.length} releases</p>
-      {view === 'table' ? <div className={styles.tableWrap}><table className={styles.table}><caption>Released Zaions products</caption><thead><tr><th scope="col">Product</th><th scope="col">Question</th><th scope="col">Open</th></tr></thead><tbody>
+      {view === 'table' ? <div className={styles.tableWrap}><table className={styles.table}><caption>Released Zaions products, checked on 20 December 2026</caption><thead><tr><th scope="col">Product</th><th scope="col">Question</th><th scope="col">Open</th></tr></thead><tbody>
         {filtered.map((product) => <tr key={product.id}><th scope="row">{product.name}</th><td>{product.question}</td><td><Actions product={product} /></td></tr>)}
       </tbody></table></div> : <div className={`${styles.collection} ${view === 'list' ? styles.list : ''}`}>
         {filtered.map((product) => <article key={product.id} className={styles.card}><div className={styles.cardHead}><img src={product.logo} width="48" height="48" alt="" loading="lazy" /><Heading as="h2">{product.name}</Heading></div><p>{product.card}</p><Actions product={product} /></article>)}
       </div>}
       {filtered.length === 0 && <p>No products match that search. Clear the field to see all releases.</p>}
-      <p className={styles.attribution}>The release record names these products. <a href="https://zaions.com" target="_blank" rel="noopener">Visit Zaions</a> to see the team behind them.</p>
+      <p className={styles.attribution}><a href="https://zaions.com" target="_blank" rel="noopener">Visit Zaions</a> to see the team behind them.</p>
     </main>
   </Layout>;
 }

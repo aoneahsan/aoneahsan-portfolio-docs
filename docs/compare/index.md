@@ -1,6 +1,6 @@
 ---
-title: "Choose a way to build your software — a route checklist"
-description: "A decision checklist for choosing an agency, a newer developer, an AI-led prototype, a marketplace freelancer, an in-house team or Ahsan Mahmood."
+title: "Which way should your software get built?"
+description: "Five questions that decide between an agency, a newer developer, an AI-led prototype, a marketplace freelancer, your own team and one developer like me."
 slug: /compare
 ---
 

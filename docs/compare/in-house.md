@@ -1,6 +1,6 @@
 ---
-title: "Plan an in-house team for a product you will keep"
-description: "Questions about hiring, knowledge transfer and software ownership when a business needs its own engineers for years."
+title: "Planning your own development team"
+description: "What to settle before you employ your own engineers: who to hire first, how the knowledge moves across and who owns the software in the years that follow it."
 slug: /compare/in-house
 ---
 

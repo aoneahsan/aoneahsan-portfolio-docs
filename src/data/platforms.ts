@@ -25,8 +25,8 @@ export const PLATFORMS: readonly Platform[] = [
 ];
 
 export const APPS_PAGE = {
-  title: 'Get Ahsan Mahmood',
-  description: 'Where to find Ahsan Mahmood\'s work: aoneahsan.com, the Android app on Google Play, and these pages.',
+  title: 'Get Ahsan Mahmood on web and Android',
+  description: 'Every place Ahsan Mahmood publishes his work: the website at aoneahsan.com, the same portfolio as an Android app on Google Play, and this longer written guide.',
   lead: 'My website, the same portfolio as an Android app, and these longer pages.',
 } as const;
 

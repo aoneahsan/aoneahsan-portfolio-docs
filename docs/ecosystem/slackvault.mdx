@@ -1,6 +1,7 @@
 ---
-title: "SlackVault — a released Zaions product"
-description: "Copy a team’s Slack history into a Firebase project the team owns."
+title: "SlackVault: where to start"
+sidebar_label: "SlackVault"
+description: "SlackVault copies the Slack messages and files you can still see into storage your own team owns, so you can search and export them later when you need them."
 slug: /ecosystem/slackvault
 ---
 
@@ -8,36 +9,26 @@ import EcosystemStructuredData from '@site/src/components/EcosystemStructuredDat
 
 <EcosystemStructuredData id="slackvault" />
 
-![SlackVault mark](/img/ecosystem/slackvault.svg)
+<img src="/img/ecosystem/slackvault.svg" alt="SlackVault logo" width="72" height="72" />
 
-SlackVault is a browser extension that reads a team’s Slack and writes a copy into Firebase. The team owns both ends: the workspace it reads and the project it writes to.
+SlackVault copies the Slack messages and files you can still see into storage your own team owns, so you can search and export them later when you need them.
 
-**The question:** Where does a Slack conversation go if the team wants its own copy?
+## Pages to open first
 
-## What does it copy?
+- [Quick start](https://slackvault-docs.aoneahsan.com/getting-started/quick-start/): from nothing to a first sync.
+- [Set up Firebase](https://slackvault-docs.aoneahsan.com/guides/firebase-setup/): the project that will hold your archive.
+- [Set up the Slack app](https://slackvault-docs.aoneahsan.com/guides/slack-app-setup/): the scopes it asks for.
+- [Search and export](https://slackvault-docs.aoneahsan.com/guides/search-and-export/): finding a message and taking a copy.
 
-The messages, threads and reactions the team’s Slack plan still returns. If Slack no longer hands an older message over, SlackVault can’t copy it. An official Slack export can be imported, which is the way to bring in history from before the first sync.
+## Know this before you begin
 
-## Who holds the copy?
+It can't bring back what Slack already hides, so the best day to start is before you need it.
 
-The team does. It goes into a Firebase project they own, so the archive sits under their account and their access rules. They set that project up themselves.
+## Open it
 
-## What can it change in Slack?
+- [SlackVault](https://slackvault.aoneahsan.com)
+- [All of its documentation](https://slackvault-docs.aoneahsan.com/)
+- [What it does, in more detail](https://aoneahsan.com/ecosystem/slackvault)
+- [The other products](/ecosystem/)
 
-Nothing. Every permission it asks for is read-only, so it can’t post, edit or delete. That is worth checking on Slack’s own permission screen before you approve the app.
-
-## When does it run?
-
-Every 15 minutes while the browser is open. Close the browser and it stops; the next run picks up what it missed. I’d open it after a long break, before relying on the archive being current.
-
-## How does the copy get out?
-
-One channel or the whole archive exports as JSON, CSV, HTML or Markdown. There is one plan and it costs \$0, with no trial and no seat count.
-
-## Open the release
-
-[Visit SlackVault](https://slackvault.aoneahsan.com)
-
-[Read SlackVault documentation](https://slackvault-docs.aoneahsan.com)
-
-[See all released Zaions products](/ecosystem/)
+Last checked 20 December 2026

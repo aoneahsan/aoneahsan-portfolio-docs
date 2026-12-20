@@ -1,6 +1,6 @@
 ---
-title: "Choose a marketplace freelancer for a bounded job"
-description: "How to write a small software brief, compare bids and use marketplace escrow without mistaking a rating for technical proof."
+title: "Hiring a freelancer for one clear job"
+description: "How to write a small software brief for a freelance marketplace, compare the bids you get, and use escrow without reading a star rating as technical proof."
 slug: /compare/freelancer-marketplace
 ---
 

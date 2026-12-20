@@ -8,8 +8,6 @@ export interface EcosystemProduct {
   readonly docsUrl: string | null;
   readonly card: string;
   readonly question: string;
-  readonly intro: string;
-  readonly sections: readonly {readonly heading: string; readonly body: string}[];
   readonly logo: string;
 }
 

@@ -3,6 +3,18 @@
 Newest first. One section per filed issue or verified defect. `live-verified` is ours; `indexed` belongs to Google. Not published:
 `docusaurus.config.ts` excludes `search-consoles/**`. Procedure: skill `aoneahsan-cccs-search-issue-remediation`.
 
+## SEO and AEO checks across every page · 2026-12-20
+
+Status: pending
+
+The checker read all 36 pages: 13 SEO and 7 AEO findings before, none in this build.
+
+- **Home:** opens with one definition sentence, then Start here, the five guides, five questions with answers and a date.
+- **Product pages:** all 24 were rewritten. Each says what the product is, which of its documentation pages to open first, one limit worth knowing and where to open it. The old text described a record instead of the product.
+- **Titles and descriptions:** 9 titles and 35 descriptions brought to 30-60 and 140-160 characters.
+- **Files and head:** `llms-full.txt`, `.well-known/security.txt`, web manifest, touch icon, theme colour, feed link, site name, Article and breadcrumb data, heading ids. `seo/finish.mjs` runs in `yarn build` and adds what the pages lack.
+- **Dates:** `/apps/` and `/ecosystem/` now carry real sitemap dates.
+
 ## Comparison guides have distinct copy · 2026-11-28 · `main@9dadd77`, `gh-pages@a96b3d5`
 
 SA-P32 found that the six docs comparison pages repeated 74.7–80.3% of the matching app page's rendered five-word sequences. The docs pages now help a reader choose and brief a build route, while linking to the app's full argument. Measured overlap is 0.9–3.5% of the smaller page for all six pairs (`search-audit-owner-handoff` evidence `compare-duplicate-probes.json`). The approved prices and dated sources remain; external sources are `nofollow` and portfolio links are followed.

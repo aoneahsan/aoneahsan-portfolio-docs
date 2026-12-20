@@ -1,6 +1,7 @@
 ---
-title: "macleanup — a released Zaions product"
-description: "See a macOS cleanup dry run while personal folders remain outside its reach."
+title: "macleanup: where to start"
+sidebar_label: "macleanup"
+description: "macleanup is a command-line and desktop cleaner for macOS that splits caches, logs and old build files into numbered sections, so you can run one at a time."
 slug: /ecosystem/macleanup
 ---
 
@@ -8,39 +9,26 @@ import EcosystemStructuredData from '@site/src/components/EcosystemStructuredDat
 
 <EcosystemStructuredData id="macleanup" />
 
-![macleanup mark](/img/ecosystem/macleanup.svg)
+<img src="/img/ecosystem/macleanup.svg" alt="macleanup logo" width="72" height="72" />
 
-macleanup carries a macOS section catalogue and a real dry run. Its published boundary is unusually clear: personal folders are refused unconditionally.
+macleanup is a command-line and desktop cleaner for macOS that splits caches, logs and old build files into numbered sections, so you can run one at a time.
 
-**The question:** Which folders should a maintenance tool refuse?
+## Pages to open first
 
-## What appears before removal?
+- [First run](https://macleanup-docs.aoneahsan.com/getting-started/first-run/): a dry run before anything else.
+- [What gets deleted](https://macleanup-docs.aoneahsan.com/before-you-run/what-gets-deleted/): section by section, in plain words.
+- [The safety model](https://macleanup-docs.aoneahsan.com/before-you-run/safety-model/): what it will never touch.
+- [Recovery](https://macleanup-docs.aoneahsan.com/recovery/): what can come back from the Trash and what cannot.
 
-A person can preview the sections and run a dry run before changing the machine. That gives them a chance to read the proposed work.
+## Know this before you begin
 
-## What is excluded?
+Some sections move files to the Trash and others delete them for good. Read that page before the first real run.
 
-Personal folders are outside the tool’s permitted targets. I would treat that as an implementation rule to verify, not a line of reassuring copy.
+## Open it
 
-## Where can it be inspected?
+- [macleanup](https://macleanup.aoneahsan.com)
+- [All of its documentation](https://macleanup-docs.aoneahsan.com/)
+- [What it does, in more detail](https://aoneahsan.com/ecosystem/macleanup)
+- [The other products](/ecosystem/)
 
-The public repository shows the current macOS tool.
-
-## How would I test its narrow promise?
-
-I would inspect the current section catalogue, run a dry run and look at the paths it proposes. Personal folders are outside the permitted targets unconditionally, so that exclusion is a behaviour to prove, not a reassuring label to add after the fact. The product is for macOS, and the public repository is a place to read how its current release handles those decisions. A preview also gives a person time to stop before any removal. The portfolio should not imply that every file called a cache is disposable. The useful promise is the specific boundary the tool enforces.
-
-The real test is whether a proposed path outside that boundary is refused, even when a section name makes it look routine.
-
-## From the release record
-
-- Safe-by-default macOS cleanup and maintenance.
-- The same section catalogue, for macOS
-- Refuses personal folders unconditionally
-- A real dry-run before anything is removed
-
-## Open the release
-
-[Visit macleanup](https://github.com/aoneahsan/macleanup)
-
-[See all released Zaions products](/ecosystem/)
+Last checked 20 December 2026

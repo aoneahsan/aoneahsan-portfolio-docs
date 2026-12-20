@@ -1,6 +1,7 @@
 ---
-title: "SMS App — a released Zaions product"
-description: "Send single, batch or scheduled SMS from a registered Android device."
+title: "SMS App: where to start"
+sidebar_label: "SMS App"
+description: "SMS App sends a text to many people from your own Android phone and SIM. You write it once in the browser, check the final count, and then release the job."
 slug: /ecosystem/smsapp
 ---
 
@@ -8,39 +9,26 @@ import EcosystemStructuredData from '@site/src/components/EcosystemStructuredDat
 
 <EcosystemStructuredData id="smsapp" />
 
-![SMS App mark](/img/ecosystem/smsapp.svg)
+<img src="/img/ecosystem/smsapp.svg" alt="SMS App logo" width="72" height="72" />
 
-SMS App uses a person’s own Android device to send messages. The published flows include single, batch and scheduled sends, with device registration and volunteer-pool management.
+SMS App sends a text to many people from your own Android phone and SIM. You write it once in the browser, check the final count, and then release the job.
 
-**The question:** Where does a scheduled SMS actually leave from?
+## Pages to open first
 
-## What is the sending device?
+- [Register your phone](https://smsapp-docs.aoneahsan.com/how-to/auth-and-devices/register-your-android-device/): linking the phone that will send.
+- [Import contacts](https://smsapp-docs.aoneahsan.com/how-to/auth-and-devices/import-contacts-from-csv/): a CSV file, with duplicates removed.
+- [Send a batch](https://smsapp-docs.aoneahsan.com/how-to/sending-sms/send-a-silent-batch-sms/): the review screen and what follows it.
+- [Retry failed messages](https://smsapp-docs.aoneahsan.com/how-to/sending-sms/retry-failed-messages/): why one fails and how to send it again.
 
-The Android phone is the sending endpoint. That is a concrete architecture choice, and it changes what a user should check before relying on a scheduled send.
+## Know this before you begin
 
-## Which workflows are public?
+It accepts ordinary Pakistani mobile numbers only, and your network's own charges apply.
 
-Single messages, batches and schedules are in the roster. Device registration and volunteer-pool management are also recorded, but this page does not invent delivery guarantees.
+## Open it
 
-## Where can the route be inspected?
+- [SMS App](https://smsapp.aoneahsan.com)
+- [All of its documentation](https://smsapp-docs.aoneahsan.com/)
+- [What it does, in more detail](https://aoneahsan.com/ecosystem/smsapp)
+- [The other products](/ecosystem/)
 
-The live product is linked here. I would verify a send against its actual Android receipt, not treat a queued status as proof that a phone sent the message.
-
-## Where does a send become evidence?
-
-At the registered Android device, not at the moment a web page says a job was queued. The published product has single, batch and scheduled messages, plus device registration and volunteer-pool management. Those are meaningful workflows, but they do not by themselves establish delivery to a recipient. I would inspect the device status, a scheduled item and the resulting send record before describing a message as sent. The architecture makes the phone an active endpoint. That gives a user control over the sending device and gives the product a responsibility to distinguish a planned send from an actual one.
-
-## From the release record
-
-- Send SMS at scale from your own Android device.
-- Single, batch and scheduled messages
-- Device registration and volunteer-pool management
-- Android-native and privacy-first
-
-## Open the release
-
-[Visit SMS App](https://smsapp.aoneahsan.com)
-
-[Read SMS App documentation](https://smsapp-docs.aoneahsan.com)
-
-[See all released Zaions products](/ecosystem/)
+Last checked 20 December 2026

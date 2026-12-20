@@ -1,6 +1,6 @@
 ---
-title: "Use an AI-generated prototype, then decide what to keep"
-description: "A checklist for testing an idea quickly with an AI app builder and deciding when a prototype needs engineering review."
+title: "Keep or rebuild an AI-made prototype?"
+description: "How to test an idea with an AI app builder in a week, what to check before real people use it, and how to decide if the prototype is kept or built again."
 slug: /compare/vibe-coder
 ---
 

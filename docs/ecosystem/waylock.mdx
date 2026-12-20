@@ -1,6 +1,7 @@
 ---
-title: "Waylock — a released Zaions product"
-description: "Keep chosen stops fixed while the rest of an Android route is reordered."
+title: "Waylock: where to start"
+sidebar_label: "Waylock"
+description: "Waylock is an Android route planner in testing, built on one idea: the stops you fix stay where you put them while the app reorders the others around each one."
 slug: /ecosystem/waylock
 ---
 
@@ -8,38 +9,25 @@ import EcosystemStructuredData from '@site/src/components/EcosystemStructuredDat
 
 <EcosystemStructuredData id="waylock" />
 
-![Waylock mark](/img/ecosystem/waylock.svg)
+<img src="/img/ecosystem/waylock.svg" alt="Waylock logo" width="72" height="72" />
 
-Waylock sits over Google Maps for drivers and couriers. A driver can hold chosen stops in place, order the rest and keep the chosen route visible after a wrong turn.
+Waylock is an Android route planner in testing, built on one idea: the stops you fix stay where you put them while the app reorders the others around each one.
 
-**The question:** What happens to a planned route after a wrong turn?
+## Pages to open first
 
-## What is fixed before departure?
+- [Release status](https://waylock-docs.aoneahsan.com/guide/release-status/): whether you can install it yet.
+- [Route controls](https://waylock-docs.aoneahsan.com/guide/route-controls/): fixed stops and the order of the rest.
+- [Account and data](https://waylock-docs.aoneahsan.com/guide/account-and-data/): what is stored and how to remove it.
 
-Chosen stops can stay in place while other stops are ordered around them. That lets a driver protect a commitment without freezing every part of the day.
+## Know this before you begin
 
-## What appears after a detour?
+You can't install it publicly yet. It is in internal testing, and the release status page will carry the link when that changes.
 
-The chosen route remains visible beside an option to return or take a new route. A wrong turn does not silently erase the plan the driver made.
+## Open it
 
-## Where is the platform boundary?
+- [Waylock](https://waylock.aoneahsan.com)
+- [All of its documentation](https://waylock-docs.aoneahsan.com/)
+- [What it does, in more detail](https://aoneahsan.com/ecosystem/waylock)
+- [The other products](/ecosystem/)
 
-It is a planning layer over Google Maps, not a replacement for it.
-
-## What survives a wrong turn?
-
-The chosen route remains visible. Waylock lets a driver or courier hold selected stops in place while ordering the rest around them, then presents a choice to return to the old route or take a new one after a detour. I would inspect how those fixed stops are shown before departure and how the alternative appears when the road changes. The product is a planning layer over Google Maps, which is an important limit: it does not replace the underlying map service. Its value is in preserving a driver's decision while still allowing a new decision when the route changes.
-
-## From the release record
-
-- Waylock is an Android planning layer over Google Maps for drivers and couriers.
-- A driver can hold chosen stops in place and order the rest around them.
-- After a wrong turn, the chosen route stays visible beside the option to return or take a new route.
-
-## Open the release
-
-[Visit Waylock](https://waylock.aoneahsan.com)
-
-[Read Waylock documentation](https://waylock-docs.aoneahsan.com)
-
-[See all released Zaions products](/ecosystem/)
+Last checked 20 December 2026

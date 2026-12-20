@@ -1,6 +1,6 @@
 ---
 title: "When to hire a newer developer"
-description: "A practical checklist for deciding whether a newer developer has enough review, scope and time to deliver a small software job."
+description: "A checklist for deciding whether a newer developer has the review, the clear scope and the time to deliver a small software job, and when to look elsewhere."
 slug: /compare/inexperienced-developer
 ---
 

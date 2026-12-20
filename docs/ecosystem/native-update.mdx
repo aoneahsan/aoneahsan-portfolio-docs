@@ -1,6 +1,7 @@
 ---
-title: "Native Update — a released Zaions product"
-description: "A Capacitor web-bundle correction can ship while the next store build is prepared."
+title: "Native Update: where to start"
+sidebar_label: "Native Update"
+description: "Native Update sends a signed fix for the web part of a Capacitor app straight to the phones that have it installed, without waiting for a new store review."
 slug: /ecosystem/native-update
 ---
 
@@ -8,39 +9,26 @@ import EcosystemStructuredData from '@site/src/components/EcosystemStructuredDat
 
 <EcosystemStructuredData id="native-update" />
 
-![Native Update mark](/img/ecosystem/native-update.svg)
+<img src="/img/ecosystem/native-update.svg" alt="Native Update logo" width="72" height="72" />
 
-Native Update gives a Capacitor app a route for updating its web bundle over the air. It also covers store-update and review prompts; native code still requires a store build.
+Native Update sends a signed fix for the web part of a Capacitor app straight to the phones that have it installed, without waiting for a new store review.
 
-**The question:** Which app changes can ship while store review waits?
+## Pages to open first
 
-## What changes without a store release?
+- [Quick start](https://nativeupdate-docs.aoneahsan.com/getting-started/quick-start/): from install to a first update on a test phone.
+- [How an update travels](https://nativeupdate-docs.aoneahsan.com/concepts/how-ota-updates-work/): download, check, apply and the way back.
+- [Signing](https://nativeupdate-docs.aoneahsan.com/concepts/bundle-integrity-and-signing/): why the private key stays with you.
+- [Moving from CodePush](https://nativeupdate-docs.aoneahsan.com/how-to/migrate-from-codepush/): what maps across and what does not.
 
-JavaScript, HTML, CSS and assets in a supported bundle can be delivered to an installed app. A native plugin or manifest change remains a new binary. That line decides which release path a developer can safely use.
+## Know this before you begin
 
-## How does a team manage a release?
+Kotlin, Java and Swift code can't travel this way. A new native plugin or permission still needs a store build.
 
-The hosted dashboard and management API accompany the open-source self-hostable backend.
+## Open it
 
-## What matters after delivery?
+- [Native Update](https://nativeupdate.aoneahsan.com)
+- [All of its documentation](https://nativeupdate-docs.aoneahsan.com/)
+- [What it does, in more detail](https://aoneahsan.com/ecosystem/native-update)
+- [The other products](/ecosystem/)
 
-An update path has to verify what it downloads and recover if a bundle fails. Fast delivery is useful only when the app can still start after the change.
-
-## Which release path does a change need?
-
-A supported web-bundle change can move through an over-the-air update; a native plugin or manifest change still needs a store build. That distinction is the first thing I would ask a team to identify before it publishes a correction. Native Update also includes store-update and review prompts, and the release record names both a hosted dashboard and an open-source self-hostable backend. I would inspect how an installed app receives and verifies a bundle and what it does if that bundle fails to start. A fast upload is not a complete update flow. The installed app needs a path back to a working release.
-
-## From the release record
-
-- Ship Capacitor app updates without the store wait.
-- Live over-the-air bundle updates
-- In-app store-update and review prompts
-- Self-hostable backend, open-source
-
-## Open the release
-
-[Visit Native Update](https://nativeupdate.aoneahsan.com)
-
-[Read Native Update documentation](https://nativeupdate-docs.aoneahsan.com)
-
-[See all released Zaions products](/ecosystem/)
+Last checked 20 December 2026
