@@ -5,7 +5,8 @@ Newest first. One section per filed issue or verified defect. `live-verified` is
 
 ## SEO and AEO checks across every page · 2026-12-20
 
-Status: pending
+Status: live since 2026-12-20, commit `aa4b7b9`, gh-pages `51880fec`. Seen at 1440 and 390; live pages match the build; IndexNow 200.
+pending.
 
 The checker read all 36 pages: 13 SEO and 7 AEO findings before, none in this build.
 
