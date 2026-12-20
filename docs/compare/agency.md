@@ -26,4 +26,4 @@ I work as one developer directing AI agents, so I cannot promise several people 
 
 [Compare the other routes](/compare/)
 
-Last checked 28 November 2026
+Last checked 20 December 2026

@@ -30,4 +30,4 @@ Those links let you inspect what shipped. They do not tell me the scope or date 
 
 A short brief is enough to begin: what a user must be able to do, what already exists, which accounts and data are involved, and what deadline is real. [Write to me](https://aoneahsan.com/contact) if one developer owning the build and handover fits. The first call is free and lasts thirty minutes; I will say if another route fits better.
 
-Last checked 28 November 2026
+Last checked 20 December 2026

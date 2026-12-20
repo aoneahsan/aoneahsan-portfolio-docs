@@ -24,4 +24,4 @@ I use AI agents too. I decide what they build, read the code and run the result.
 
 [Compare the other routes](/compare/)
 
-Last checked 28 November 2026
+Last checked 20 December 2026

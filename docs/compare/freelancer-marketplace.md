@@ -26,4 +26,4 @@ A direct call and written scope take longer than selecting a bid. For one bounde
 
 [Compare the other routes](/compare/)
 
-Last checked 28 November 2026
+Last checked 20 December 2026
