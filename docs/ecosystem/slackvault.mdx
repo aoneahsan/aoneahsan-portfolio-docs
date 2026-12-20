@@ -1,0 +1,43 @@
+---
+title: "SlackVault — a released Zaions product"
+description: "Copy a team’s Slack history into a Firebase project the team owns."
+slug: /ecosystem/slackvault
+---
+
+import EcosystemStructuredData from '@site/src/components/EcosystemStructuredData';
+
+<EcosystemStructuredData id="slackvault" />
+
+![SlackVault mark](/img/ecosystem/slackvault.svg)
+
+SlackVault is a browser extension that reads a team’s Slack and writes a copy into Firebase. The team owns both ends: the workspace it reads and the project it writes to.
+
+**The question:** Where does a Slack conversation go if the team wants its own copy?
+
+## What does it copy?
+
+The messages, threads and reactions the team’s Slack plan still returns. If Slack no longer hands an older message over, SlackVault can’t copy it. An official Slack export can be imported, which is the way to bring in history from before the first sync.
+
+## Who holds the copy?
+
+The team does. It goes into a Firebase project they own, so the archive sits under their account and their access rules. They set that project up themselves.
+
+## What can it change in Slack?
+
+Nothing. Every permission it asks for is read-only, so it can’t post, edit or delete. That is worth checking on Slack’s own permission screen before you approve the app.
+
+## When does it run?
+
+Every 15 minutes while the browser is open. Close the browser and it stops; the next run picks up what it missed. I’d open it after a long break, before relying on the archive being current.
+
+## How does the copy get out?
+
+One channel or the whole archive exports as JSON, CSV, HTML or Markdown. There is one plan and it costs \$0, with no trial and no seat count.
+
+## Open the release
+
+[Visit SlackVault](https://slackvault.aoneahsan.com)
+
+[Read SlackVault documentation](https://slackvault-docs.aoneahsan.com)
+
+[See all released Zaions products](/ecosystem/)

@@ -438,6 +438,39 @@
       "logo": "/img/ecosystem/rentparty.svg"
     },
     {
+      "id": "slackvault",
+      "name": "SlackVault",
+      "category": "browser-extension",
+      "liveUrl": "https://slackvault.aoneahsan.com",
+      "docsUrl": "https://slackvault-docs.aoneahsan.com",
+      "card": "Copy a team’s Slack history into a Firebase project the team owns.",
+      "question": "Where does a Slack conversation go if the team wants its own copy?",
+      "intro": "SlackVault is a browser extension that reads a team’s Slack and writes a copy into Firebase. The team owns both ends: the workspace it reads and the project it writes to.",
+      "sections": [
+        {
+          "heading": "What does it copy?",
+          "body": "The messages, threads and reactions the team’s Slack plan still returns. If Slack no longer hands an older message over, SlackVault can’t copy it. An official Slack export can be imported, which is the way to bring in history from before the first sync."
+        },
+        {
+          "heading": "Who holds the copy?",
+          "body": "The team does. It goes into a Firebase project they own, so the archive sits under their account and their access rules. They set that project up themselves."
+        },
+        {
+          "heading": "What can it change in Slack?",
+          "body": "Nothing. Every permission it asks for is read-only, so it can’t post, edit or delete. That is worth checking on Slack’s own permission screen before you approve the app."
+        },
+        {
+          "heading": "When does it run?",
+          "body": "Every 15 minutes while the browser is open. Close the browser and it stops; the next run picks up what it missed. I’d open it after a long break, before relying on the archive being current."
+        },
+        {
+          "heading": "How does the copy get out?",
+          "body": "One channel or the whole archive exports as JSON, CSV, HTML or Markdown. There is one plan and it costs $0, with no trial and no seat count."
+        }
+      ],
+      "logo": "/img/ecosystem/slackvault.svg"
+    },
+    {
       "id": "smsapp",
       "name": "SMS App",
       "category": "mobile-app",
