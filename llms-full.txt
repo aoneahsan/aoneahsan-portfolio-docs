@@ -1,0 +1,1180 @@
+# Ahsan Mahmood docs
+
+> Ahsan Mahmood is a full-stack developer in Lahore, Pakistan, who builds, ships and looks after web apps, Android apps and browser extensions.
+
+# Ahsan Mahmood
+
+Source: https://docs.aoneahsan.com/
+
+Ahsan Mahmood is a full-stack developer in Lahore, Pakistan, who builds, ships and looks after web apps, Android apps and browser extensions. I am that person, and these are the longer notes beside my site : how I work, when somebody else is the better choice, and where to begin with each of my products.
+
+Find my work: aoneahsan.com · the Android app on Google Play · every place my work is published
+
+## Start here
+
+- Work out which route fits. Five questions sort an agency, a freelancer, your own team and one developer.
+
+- Open something I shipped. Pick a product and use it before you read what I say about it.
+
+- See how I work. About the developer has the dates and the way I check what AI agents write for me.
+
+- Look at plans and rates. The pricing page lists every account limit and engagement rate.
+
+- Send me the brief. Write to me with what a user must be able to do and any deadline that is real.
+
+## Guides
+
+None of these five is the wrong answer. Each one fits some jobs better than I do, and its page says which.
+
+- An agency : choose it when the work needs several people at the same hour.
+
+- A newer developer : choose one when the job is small and the mistakes are cheap.
+
+- An AI-made prototype : choose it when you want to test an idea on real people this week.
+
+- A freelancer from a large marketplace : choose one for a small job with a clear finish.
+
+- Your own team : choose it when the software is the business and needs someone every day for years.
+
+## How I work now
+
+I can write all of this by hand, and for most of my career I did. I work through AI agents now because they produce code far faster than I can. I decide what gets built and how, I tell them, and I review what comes back. Nothing is finished until I have confirmed it is correct.
+
+What took me a month now takes a day or a week, and I would put the change at 10 to 100 times. That is my own statement from doing the work rather than a measurement, so read it beside the dates here.
+
+## Questions people ask first
+
+### Do you work alone?
+
+Yes. One person, me, makes the decisions and answers for the result. AI agents write much of the code, and I review it. If you need several people at the same hour, an agency fits better.
+
+### What does a project cost?
+
+It depends on the job, so you get a fixed quote for each project after a free call of thirty minutes. The engagement rates are on the pricing page .
+
+### Where are you, and which hours do you work?
+
+Lahore, Pakistan, on Pakistan Standard Time (UTC+5). I work remotely with clients worldwide, and the address page shows the hours that overlap with yours.
+
+### Can I look at your work before we talk?
+
+Yes. The projects page links to products that are live now, and this list tells you which page to open first for each one.
+
+### Will you take over software somebody else started?
+
+Yes, if I can read the code and run it first. Send the repository details and what is going wrong, and I will say what I found before you commit to anything.
+
+Last updated 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# About the developer behind these pages
+
+Source: https://docs.aoneahsan.com/about-developer/
+
+I am Ahsan Mahmood, a full-stack developer in Lahore. This guide sits beside my portfolio : the projects I can show, the work I take on, and the released products I have built with Zaions. I have more than eight years of hands-on development experience. I can write the code myself. Today I also direct AI agents, read what they produce and check the result against the product people will actually use.
+
+The difference matters at both ends of a build. Choosing what to make, setting boundaries and deciding whether the finished work is correct still take experience. An agent can move quickly through an implementation; it cannot take responsibility for the decision to ship it. That remains mine.
+
+## Why this portfolio exists
+
+I want the working product to carry more weight than a claim about it. A client project I can show belongs here. So do my skills and the products that are live. Each release in the ecosystem has a direct destination; you can leave this guide and inspect it yourself. A private or unfinished project does not join that list because a polished description would tell you less than a working page.
+
+The comparison pages in this guide describe ways of getting software built. They do not compare other people's profiles. They explain the decisions a buyer will face when choosing an agency, a marketplace, an early-career developer or one person who can carry the work from scope to release. The answer depends on the job. The dates, prices and limits on the main site are there so you can decide with more than a slogan.
+
+## This portfolio's journey
+
+These dates describe this site, not a delivery promise for somebody else's project.
+
+- 31 July 2026: Planning and the first design pages began.
+
+- 16 August 2026: The rebuilt app received its first commit.
+
+- 21 August 2026: The rebuild took over aoneahsan.com.
+
+- 5 November 2026: The site moved to a new host.
+
+The design pages came before the rebuilt app. The live site then gave the work a harder test: pages had to render, links had to arrive at the right place, and the build had to keep serving after I stopped looking at it. The guide you are reading is part of the same record. It explains the work without requiring someone to sign in first.
+
+## How I work
+
+I decide what gets built. Then I check it. Agents help me move through implementation, but the code, browser behaviour and handover still need review. A green build is one piece of evidence; it does not tell me whether a person can finish the task on a phone, whether a link leads to a live release, or whether an answer on a public page is true.
+
+If you have a project in mind, contact me through the portfolio . Tell me what it needs to do. I will look at the work and say where I fit. You can also browse the released Zaions products or visit Zaions to see the team around them.
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Get Ahsan Mahmood on web and Android
+
+Source: https://docs.aoneahsan.com/apps/
+
+aoneahsan.com
+
+## My website
+
+The projects I have shipped, how I work now, and how to reach me.
+Open aoneahsan.com
+
+---
+
+# Which way should your software get built?
+
+Source: https://docs.aoneahsan.com/compare/
+
+A hiring route is easier to choose once you name who will own the decisions after the first release. A demo needs one kind of help. A product with accounts, data and a store listing needs another.
+
+I am Ahsan Mahmood. I build web and Android products, and I direct AI agents as part of that work. These notes are for deciding whether to call me at all. The fuller comparison on my site shows the shipped work behind each route.
+
+## Start with the job
+
+Write down the smallest outcome you can check in a browser or on a device. Then answer these questions before choosing a supplier:
+
+- Does the work need several people at once? If design, engineering and support must run in parallel under one contract, read the agency checklist .
+
+- Can someone already on your team review the code? A newer developer can be the right hire for bounded work when a senior can make the technical calls. Use the newer-developer checklist .
+
+- Are you still testing whether anyone wants the idea? A generated prototype can answer that without a production build. The AI-prototype checklist names what must be checked before you keep it.
+
+- Is there one clear deliverable and a short finish line? A marketplace freelancer can be a sensible route, especially when escrow matters.
+
+- Will the software need daily attention for years? Plan for your own team . An outside developer can build the first release, but should not become the only person who can run it.
+
+The routes can overlap. A founder may use a prototype to test the idea, hire an agency for a fixed date, then employ engineers to own the product. Decide who checks each handover; a change of supplier does not make an untested feature work.
+
+## What I can show before a call
+
+My projects are the evidence for my side of this choice. Rent Party shows a product with rules, computer players and online rooms. The portfolio rebuild records the work behind this site. CallVault shows an Android app and web dashboard, with the limitation that it is not on Google Play.
+
+Those links let you inspect what shipped. They do not tell me the scope or date for your job. I would need to hear that first.
+
+## Send the brief
+
+A short brief is enough to begin: what a user must be able to do, what already exists, which accounts and data are involved, and what deadline is real. Write to me if one developer owning the build and handover fits. The first call is free and lasts thirty minutes; I will say if another route fits better.
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# What to ask an agency before you sign
+
+Source: https://docs.aoneahsan.com/compare/agency/
+
+An agency is a good choice when your deadline needs several specialists working at the same time. It can put design, development and support under one contract. The useful question is who will do each job after the proposal is signed.
+
+## Ask who will actually build it
+
+A proposal can name a team without telling you who is allocated to your work. Ask for the roles, the expected time from each role and the person who can answer a technical question without routing it through an account manager. If a designer and developer need to settle a decision together, find out how that happens.
+
+An agency's bench can protect a schedule when someone leaves or falls ill. Ask how a replacement learns the code and who checks a handover. That is a fair reason to choose a team over one developer.
+
+## Compare the written scopes
+
+Give each agency the same brief. Ask each to name the first release, the work outside the quote, how changes are priced and what support begins after launch. A cheaper number with a smaller release is not the same offer.
+
+Clutch's 2026 software development pricing guide reports that projects reviewed on its directory typically cost $10,000–$49,999. That range describes its reviewed projects, not an agency quote for your brief. Clutch's pricing guide was checked on 28 November 2026; open the source before using the range in a budget.
+
+## Check the day after launch
+
+Ask where the repository, domain and service accounts will live. Ask who can deploy a fix, who receives an error report, and what happens if the agency changes the people assigned to you. A handover is useful only if somebody outside the original team can follow it.
+
+I work as one developer directing AI agents, so I cannot promise several people at the same hour or a support rota. My full agency comparison explains that trade and links to Rent Party and the portfolio rebuild as work you can open. If you want one person to own the decisions from data model through release, send me the brief . If parallel staffing is the requirement, an agency is the clearer fit.
+
+Compare the other routes
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Hiring a freelancer for one clear job
+
+Source: https://docs.aoneahsan.com/compare/freelancer-marketplace/
+
+A marketplace is useful when one task has a clear end and you want payment held until you approve it. A bug fix, a single screen from an existing design or a landing page can fit. The brief should make acceptance visible to both sides.
+
+## Make the job small enough to quote
+
+Show the current page or error, describe the exact change and say how you will test it. Name the files or account access you can provide. Ask bidders what they need before they begin. If a bid depends on assumptions about data or existing code, settle those assumptions before choosing the lowest figure.
+
+A profile rating records earlier buyers' experience with earlier jobs. Look for an example close to yours, then ask the bidder to explain one decision in that work. That tells you more than a star count alone.
+
+## Understand what escrow covers
+
+The platform can hold a payment and provide a dispute route. It does not inspect your code, run your release or maintain your service afterward. Put the review and handover in the agreed deliverable: repository access, a way to run the work and a short record of what changed.
+
+Freelancer.com lists an employer fee of 3% or $3, whichever is greater, when a fixed-price project is awarded; hourly projects carry 3% of each payment. The freelancer's own rate is separate. That is one platform's published fee. Its fees and charges page was checked on 28 November 2026.
+
+## When to use a direct arrangement
+
+I can show ClearHire and LifeWell as products rather than ask you to rely on a marketplace rating. My full comparison explains why I scope a product before giving a fixed number.
+
+A direct call and written scope take longer than selecting a bid. For one bounded change, that overhead may not earn its place. For a product whose build, data and release need one owner, send me the brief and I will tell you whether the scope fits.
+
+Compare the other routes
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Planning your own development team
+
+Source: https://docs.aoneahsan.com/compare/in-house/
+
+Build your own team when the software is central to the business and needs attention every day. An employee can stay close to the people using it, learn why decisions were made and keep that knowledge after a first release.
+
+## Map the work that continues
+
+List what happens after launch: user support, feature requests, security fixes, provider changes and releases. If those jobs never stop, a one-off contract does not replace an internal owner. Name the person who will decide priorities and the person who can ship an urgent correction.
+
+Hiring takes time. While the team is forming, decide who maintains the existing service and who reviews the first engineer's work. A vacant senior role cannot be hidden inside a junior hire's job description.
+
+## Read the wage figure correctly
+
+The US Bureau of Labor Statistics reports a May 2025 median wage of $135,980 a year for US software developers. Its lowest-paid tenth earned less than $82,460; its highest-paid tenth earned more than $214,670. These are wages, not a whole team's cost. Recruiting, benefits and equipment are additional. The BLS occupation page was checked on 28 November 2026.
+
+Use the figure to frame a US hiring conversation, not to decide a contractor's quote or a salary in another country.
+
+## Put the first release in your own hands
+
+An outside developer can help before the permanent team exists. Agree in advance where the repository, domain, database and release accounts will live. Require a build that a new engineer can run, a record of decisions and a release process the team can repeat.
+
+I can work on that stretch or on an existing codebase that needs an audit. LabFlow and this portfolio rebuild are open examples. My full in-house comparison explains the handover I expect. I am also open to remote roles when a business wants a senior engineer inside the team.
+
+If you need ongoing daily ownership, hire for it. If you need the first release while that team is being assembled, tell me what exists now .
+
+Compare the other routes
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# When to hire a newer developer
+
+Source: https://docs.aoneahsan.com/compare/inexperienced-developer/
+
+Hire a newer developer when the task has a small boundary and somebody experienced can review the result. A brochure site, an internal script or a prototype that you expect to replace can fit. The reviewer is part of the plan, even if that person is not writing the code.
+
+## Give the task a finish line
+
+Write the deliverable as a behavior you can try, rather than a technology list. Include the input, the expected output and one failure case. A task that keeps gaining accounts, payments or sensitive data has moved beyond the small job you first described.
+
+Set aside time for review before the release date. If there is no senior on your side, ask the developer who will decide the architecture and inspect the changes. Energy and a low rate do not create that missing role.
+
+## Ask for evidence of the work
+
+Have the developer show the feature running with a real example. Check who owns the repository and how the next person will start the project. A written note about one awkward decision is more useful than a large document assembled after delivery.
+
+The US Bureau of Labor Statistics does not label an entry-level software developer wage. Its May 2025 figure says the lowest-paid tenth of US software developers earned less than $82,460 a year. That is an employee wage in the United States, not a freelance quote or a rate for every newer developer. The BLS occupation page was checked on 28 November 2026; read the source if you are using it for a hiring budget.
+
+## Where my experience changes the choice
+
+I have shipped production software since January 2018. Video Controls Plus and LabFlow show different kinds of work that stayed in development well beyond a first commit. My full comparison explains what I check when AI agents write code and why I can take over a wrong turn by hand.
+
+For a bounded job with a reviewer already in place, that experience may be more than you need. For a product whose failures will be expensive to undo, tell me what you are building and who will own it after launch.
+
+Compare the other routes
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Keep or rebuild an AI-made prototype?
+
+Source: https://docs.aoneahsan.com/compare/vibe-coder/
+
+Use an AI app builder when the question is whether people want the idea. A working screen can be enough to put in front of a few users this week. You do not need to commission a production system to learn whether they can complete the first task.
+
+## Decide what the prototype must prove
+
+Pick one user action and watch someone try it. If they cannot find the action or do not value the result, change the idea before adding infrastructure. Save the prompt, the generated code and the feedback so the next build begins from what you learned.
+
+Do not use the first visual finish as a security review. When the prototype will hold real accounts, payments or private records, someone has to inspect authorization, error paths, quotas and deployment. The generated app cannot certify those conditions by saying it is ready.
+
+## Budget for the tool and the person checking it
+
+Bolt lists Pro at $25 a month with monthly billing. Lovable lists Pro at $25 a month with 100 monthly credits. Replit publishes separate plans and allowances. Those are tool prices, not the cost of maintaining the resulting app. Sources checked on 28 November 2026: Bolt pricing , Lovable pricing and Replit pricing . Read the current limits before choosing one.
+
+## If the test works
+
+Decide whether to harden the prototype or rebuild from the findings. Ask whoever takes it on to show a non-admin sign-in, one forbidden data read, a failed network request and the route after a fresh load. Those checks expose a different class of problem from a screenshot.
+
+I use AI agents too. I decide what they build, read the code and run the result. The full comparison shows how defects slipped past automated checks during my portfolio rebuild , and CallVault is an Android and web example. If the idea has passed its first user test and now needs a release, send me the brief . If the idea is still untested, build the prototype first.
+
+Compare the other routes
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Work you can open
+
+Source: https://docs.aoneahsan.com/ecosystem/
+
+## AchatAI
+
+AchatAI is a web and Android messenger you can join with a username, plus rooms anyone can enter from a link with only a display name and no account at all. Details Visit AchatAI
+
+---
+
+# AchatAI: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/achat/
+
+AchatAI is a web and Android messenger you can join with a username, plus rooms anyone can enter from a link with only a display name and no account at all.
+
+## Pages to open first
+
+- How it works : accounts, rooms and what is kept.
+
+- Anonymous rooms : open one, share the link, close it.
+
+- Passwords and encryption : what a locked room protects.
+
+- Chat on your own site : the widget and its settings.
+
+## Know this before you begin
+
+A room is only encrypted when it has a password. Without one, treat it like a public noticeboard.
+
+## Open it
+
+- AchatAI
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# CallVault: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/callvault/
+
+CallVault is an Android app that records the calls your phone lets it hear, keeps them on the device, and makes them easy to find again later by name or note.
+
+## Pages to open first
+
+- Install : where to get it, since it is not on Google Play.
+
+- Permissions : each one and what stops working without it.
+
+- Recording : sources, quality and speakerphone.
+
+- When a recording is silent : the settings to try.
+
+## Know this before you begin
+
+Android limits what an ordinary app can hear, so results differ between phones. Check the law where you live before you record anybody.
+
+## Open it
+
+- CallVault
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Capacitor Auth Manager: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/capacitor-auth-manager/
+
+Capacitor Auth Manager is an npm package that puts Google sign-in on the web, Android and iOS behind one call, with other providers and no Firebase needed.
+
+## Pages to open first
+
+- Quick start : a working sign-in button.
+
+- Android setup : the Google console settings it needs.
+
+- iOS setup : URL schemes and the client id.
+
+- Errors : each code and what usually causes it.
+
+## Know this before you begin
+
+The package hands you a token and does not verify it. Your own server has to do that.
+
+## Open it
+
+- Capacitor Auth Manager
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# ClearHire: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/clearhire/
+
+ClearHire builds a resume from one profile and lets a verified account at a past employer confirm the job and its dates, so a reader need not take your word.
+
+## Pages to open first
+
+- Quick start : profile first, resume second.
+
+- Build a resume : from the profile to a file you can send.
+
+- Confirmed jobs : what a company sees and how it answers.
+
+- Check your resume : how a hiring system will read it.
+
+## Know this before you begin
+
+A confirmation says you held that job between those dates. It is not a background check.
+
+## Open it
+
+- ClearHire
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Eat This: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/eatthis/
+
+Eat This answers which food to eat for a nutrient, a feeling or the time of day, and ranks every answer by an ordinary serving, not by a hundred grams of it.
+
+## Pages to open first
+
+- Start here : the three ways to ask.
+
+- How foods are ranked : why a serving beats 100 g.
+
+- Filters : diet, budget and what you avoid.
+
+- Evidence and safety : where the numbers come from.
+
+## Know this before you begin
+
+Prices were checked in Pakistan, so read them as a rough guide elsewhere. It is food information, not medical advice.
+
+## Open it
+
+- Eat This
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Empora: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/empora/
+
+Empora is a WordPress plugin that gives a WooCommerce shop one install for the features it would otherwise collect from a dozen plugins, each switched on alone.
+
+## Pages to open first
+
+- Installation : what your site needs first.
+
+- The free modules : eight that work without a licence.
+
+- All modules : what each one adds to a shop.
+
+- Dynamic pricing : a worked example from rule to checkout.
+
+## Know this before you begin
+
+Switch on only what the shop uses. A module that is off adds nothing to the page.
+
+## Open it
+
+- Empora
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# HabitForge: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/habitforge/
+
+HabitForge shows each habit as a rope that thickens with every check-in and frays where you missed a day, instead of a streak that drops to zero after one.
+
+## Pages to open first
+
+- Getting started : a first habit in a few minutes.
+
+- How the rope works : what thickens it and what a missed day costs.
+
+- Creating a habit : cue, routine and reward.
+
+- Reminders : setting one, and what to check when it stays silent.
+
+## Know this before you begin
+
+A missed day leaves a mark. It doesn't wipe the work that came before it.
+
+## Open it
+
+- HabitForge
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# LabFlow: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/labflow/
+
+LabFlow is laboratory software that follows a patient's sample from the order to the released result, with a second person approving each result on the way.
+
+## Pages to open first
+
+- Introduction : what it covers, written for someone who runs a laboratory.
+
+- Quick start : a first patient, order and result.
+
+- Receiving samples : labels, tubes and what to do with a rejected one.
+
+- Records and trails : who changed what, and how a correction is kept.
+
+## Know this before you begin
+
+It flags a value that looks wrong. The person who approves it still makes the decision.
+
+## Open it
+
+- LabFlow
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# LifeWell: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/lifewell/
+
+LifeWell keeps one private record of a person's life: health readings, medicines, moods, family, memories and plans, on the web and in an Android app too.
+
+## Pages to open first
+
+- What the record covers : every area, so you can skip the ones you don't want.
+
+- Your first run : what to fill in on day one and what can wait.
+
+- Health : readings, medicines and appointments.
+
+- Sharing : how one part can be shown to one person.
+
+## Know this before you begin
+
+LifeWell stores what you enter. It does not diagnose, and it is no substitute for a doctor.
+
+## Open it
+
+- LifeWell
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# linux-cleanup: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/linux-cleanup/
+
+linux-cleanup is a terminal and desktop tool for Linux that shows which caches and logs take up space, rehearses the cleanup, and removes them when you ask.
+
+## Pages to open first
+
+- Quick start : scan, rehearse, then run.
+
+- All the modes : from a single folder to every safe step.
+
+- Reclaim the most space : where the big folders usually are.
+
+- Your distribution : what has been tested where.
+
+## Know this before you begin
+
+A real run is permanent: nothing goes to a trash folder and no backup is made.
+
+## Open it
+
+- linux-cleanup
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# macleanup: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/macleanup/
+
+macleanup is a command-line and desktop cleaner for macOS that splits caches, logs and old build files into numbered sections, so you can run one at a time.
+
+## Pages to open first
+
+- First run : a dry run before anything else.
+
+- What gets deleted : section by section, in plain words.
+
+- The safety model : what it will never touch.
+
+- Recovery : what can come back from the Trash and what cannot.
+
+## Know this before you begin
+
+Some sections move files to the Trash and others delete them for good. Read that page before the first real run.
+
+## Open it
+
+- macleanup
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Native Update: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/native-update/
+
+Native Update sends a signed fix for the web part of a Capacitor app straight to the phones that have it installed, without waiting for a new store review.
+
+## Pages to open first
+
+- Quick start : from install to a first update on a test phone.
+
+- How an update travels : download, check, apply and the way back.
+
+- Signing : why the private key stays with you.
+
+- Moving from CodePush : what maps across and what does not.
+
+## Know this before you begin
+
+Kotlin, Java and Swift code can't travel this way. A new native plugin or permission still needs a store build.
+
+## Open it
+
+- Native Update
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# NetCage: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/netcage/
+
+NetCage is an Android app that blocks Wi-Fi or mobile data for the apps you choose, by hand or on a schedule, while the rest of the phone stays connected.
+
+## Pages to open first
+
+- Install and set up : the one permission it needs and why.
+
+- Caging an app : Wi-Fi, mobile data or both.
+
+- Schedules and day passes : rules for school nights, and exceptions.
+
+- Limits : what Android does not let it do.
+
+## Know this before you begin
+
+It uses Android's VPN slot on the phone itself, so another VPN can't run beside it.
+
+## Open it
+
+- NetCage
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# PregnancyPal: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/pregnancypal/
+
+PregnancyPal is a pregnancy diary for the web and Android that keeps daily notes, kick counts, medicines and questions for the doctor in one private place.
+
+## Pages to open first
+
+- The Today page : what a normal day's entry looks like.
+
+- Logging : kicks, water, weight and symptoms.
+
+- Doctor visits : dates, notes and the questions to bring.
+
+- Your data : taking a copy and deleting everything.
+
+## Know this before you begin
+
+It records what you tell it. For pain, bleeding or worry, call your doctor or midwife.
+
+## Open it
+
+- PregnancyPal
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Rent Party: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/rentparty/
+
+Rent Party is a property-trading board game for two to eight people on one shared phone, against computer characters, or online with friends who join by link.
+
+## Pages to open first
+
+- The rules : how a turn runs, what rent costs and how a game ends.
+
+- House rules : what a table can change before the first roll.
+
+- Playing online : opening a room and getting friends into it.
+
+- Pausing a game : how an online table agrees to stop and come back.
+
+## Know this before you begin
+
+Coins stay inside the game: they have no cash value and can't be exchanged for money.
+
+## Open it
+
+- Rent Party
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# SlackVault: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/slackvault/
+
+SlackVault copies the Slack messages and files you can still see into storage your own team owns, so you can search and export them later when you need them.
+
+## Pages to open first
+
+- Quick start : from nothing to a first sync.
+
+- Set up Firebase : the project that will hold your archive.
+
+- Set up the Slack app : the scopes it asks for.
+
+- Search and export : finding a message and taking a copy.
+
+## Know this before you begin
+
+It can't bring back what Slack already hides, so the best day to start is before you need it.
+
+## Open it
+
+- SlackVault
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# SMS App: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/smsapp/
+
+SMS App sends a text to many people from your own Android phone and SIM. You write it once in the browser, check the final count, and then release the job.
+
+## Pages to open first
+
+- Register your phone : linking the phone that will send.
+
+- Import contacts : a CSV file, with duplicates removed.
+
+- Send a batch : the review screen and what follows it.
+
+- Retry failed messages : why one fails and how to send it again.
+
+## Know this before you begin
+
+It accepts ordinary Pakistani mobile numbers only, and your network's own charges apply.
+
+## Open it
+
+- SMS App
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Strata Storage: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/strata-storage/
+
+Strata Storage is an npm package with one API for browser storage, SQLite, files and the phone's own secure store, and no dependencies of its own to install.
+
+## Pages to open first
+
+- The main class : get, set and the options they share.
+
+- Secure storage : Keychain and encrypted preferences.
+
+- Expiry : values that remove themselves.
+
+- Examples : small pieces to copy.
+
+## Know this before you begin
+
+You still choose where a value lives. The package makes the call the same, and the stores stay as different as they were.
+
+## Open it
+
+- Strata Storage
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Tilawah: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/tilawah/
+
+Tilawah teaches Tajweed and Tafseer through recorded video courses taken at your own pace, with live one-to-one sessions you can book with a teacher online.
+
+## Know this before you begin
+
+A recorded lesson can't hear you recite. That is what the live session is for, and its times are shown in your own timezone.
+
+## Open it
+
+- Tilawah
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Trizlink: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/trizlink/
+
+Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages, QR codes and click reports in one workspace.
+
+## Pages to open first
+
+- Quick start : a first short link in about five minutes.
+
+- Short links : names, passwords, end dates and split tests.
+
+- Bio pages : one page for the profile that allows one link.
+
+- Analytics : what a click report can and cannot tell you.
+
+## Know this before you begin
+
+A custom domain can be added and verified, but it does not serve links yet.
+
+## Open it
+
+- Trizlink
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Video Controls Plus: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/video-controls-plus/
+
+Video Controls Plus is a browser extension that loops a section, steps frame by frame, boosts quiet sound and changes speed on the videos you already watch.
+
+## Pages to open first
+
+- Install it : Chrome, Firefox and Edge.
+
+- Loop a section : mark a start and an end and let it repeat.
+
+- Default shortcuts : the keys that work from the first minute.
+
+- YouTube : what it can do there and what it leaves alone.
+
+## Know this before you begin
+
+It changes how you see and hear a video. The video itself stays as it was, and a site can still limit what an extension reaches.
+
+## Open it
+
+- Video Controls Plus
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# Waylock: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/waylock/
+
+Waylock is an Android route planner in testing, built on one idea: the stops you fix stay where you put them while the app reorders the others around each one.
+
+## Pages to open first
+
+- Release status : whether you can install it yet.
+
+- Route controls : fixed stops and the order of the rest.
+
+- Account and data : what is stored and how to remove it.
+
+## Know this before you begin
+
+You can't install it publicly yet. It is in internal testing, and the release status page will carry the link when that changes.
+
+## Open it
+
+- Waylock
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# windowsweep: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/windowsweep/
+
+windowsweep clears caches and leftovers from a Windows PC in three steps: a scan that only measures, a dry run that lists each path, and then the real run.
+
+## Pages to open first
+
+- Quick start : a first scan without removing anything.
+
+- The safety model : the folders it refuses to touch.
+
+- What each section cleans : pick one number and ignore the rest.
+
+- The desktop app : the same cleaner with buttons.
+
+## Know this before you begin
+
+Personal folders, saved passwords and SSH keys are off limits, and no option lifts that.
+
+## Open it
+
+- windowsweep
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+
+---
+
+# ZTools: where to start
+
+Source: https://docs.aoneahsan.com/ecosystem/ztools/
+
+ZTools is a searchable set of small online tools for jobs of two minutes: resize a photo, convert a file, read a block of JSON, or make a QR code to print out.
+
+## Pages to open first
+
+- Getting started : finding a tool and using it.
+
+- All the tools : the full list by category.
+
+- Browser extension : the same tools one click from any page.
+
+- Android app : installing it and what differs on a phone.
+
+## Know this before you begin
+
+Many tools work on your own device. Some, such as background removal, send the file to a server, and the tool's page says so.
+
+## Open it
+
+- ZTools
+
+- All of its documentation
+
+- What it does, in more detail
+
+- The other products
+
+Last checked 20 December 2026
+
+Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
