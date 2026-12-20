@@ -1,4 +1,4 @@
-.band { padding: clamp(2.5rem, 5vw, 5rem) 0; background: #241608; color: #fff5df; border-top: 1px solid #ab731c; }
+.band { --ifm-link-color: #ffd47f; --ifm-link-hover-color: #ffd47f; padding: clamp(2.5rem, 5vw, 5rem) 0; background: #241608; color: #fff5df; border-top: 1px solid #ab731c; }
 .heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1.5rem; margin-bottom: 1.5rem; }
 .heading h2 { margin: 0 0 .4rem; color: #fff5df; font-size: clamp(1.8rem, 3vw, 2.8rem); }
 .heading p { margin: 0; }
@@ -12,6 +12,6 @@
 .cardHead h3 { color: #fff5df; font-size: 1.25rem; margin: 0; }
 .card p { margin: 0; }
 .actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: auto; }
-.band .actions a:any-link, .band .all:any-link { color: #ffd47f; font-weight: 700; }
+.actions a, .all { font-weight: 700; }
 .all { display: inline-block; margin-top: 1rem; }
 @media (prefers-reduced-motion: reduce) { .track { scroll-behavior: auto; } }

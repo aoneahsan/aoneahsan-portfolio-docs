@@ -58,5 +58,5 @@ html[data-theme='dark'] {
 .markdown h1, .markdown h2 { letter-spacing: -.025em; }
 .markdown h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.05; }
 .markdown { max-width: 780px; }
-.markdown :is(p, li) a { text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+.markdown :is(p, li) { --ifm-link-decoration: underline; }
 @media (max-width: 996px) { .navbar-sidebar { z-index: 20; } }
