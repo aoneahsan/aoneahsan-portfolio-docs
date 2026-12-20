@@ -49,7 +49,7 @@ html[data-theme='dark'] {
 
 .navbar__logo { height: 35px; }
 .navbar__logo img { width: auto; height: 100%; }
-@media (max-width: 480px) { .navbar__logo { height: 27px; } }
+@media (max-width: 480px) { .navbar .navbar__brand .navbar__logo, .navbar .navbar__brand .navbar__logo img { height: 27px; } }
 .navbar__brand { min-width: 0; }
 .navbar { border-bottom: 1px solid rgba(241, 150, 0, .16); }
 .theme-doc-sidebar-item-link-level-1.menu__list-item-collapsible--active,
