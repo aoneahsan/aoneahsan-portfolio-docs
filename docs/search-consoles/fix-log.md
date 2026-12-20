@@ -15,6 +15,7 @@ The checker read all 36 pages: 13 SEO and 7 AEO findings before, none in this bu
 - **Titles and descriptions:** 9 titles and 35 descriptions brought to 30-60 and 140-160 characters.
 - **Files and head:** `llms-full.txt`, `.well-known/security.txt`, web manifest, touch icon, theme colour, feed link, site name, Article and breadcrumb data, heading ids. `seo/finish.mjs` runs in `yarn build` and adds what the pages lack.
 - **Links you can see:** links on the dark product cards were brown on brown (contrast 2.4) and links in text had no underline. Both fixed; accessibility went from 93 to 100.
+- **Still open:** on a phone profile the live home blocks the main thread for 271 ms (median of three runs; limit 200). It is the docs framework starting up. Laying out the product band later was tried and measured, and did not help.
 - **Dates:** `/apps/` and `/ecosystem/` now carry real sitemap dates.
 
 ## Comparison guides have distinct copy · 2026-11-28 · `main@9dadd77`, `gh-pages@a96b3d5`
