@@ -4,7 +4,7 @@
  "checklist": "1.0.0",
  "runs": {
   "docs-live": {
-   "verdict": "GATE SEO: NOT FINISHED (0 open, 0 waived, 3 not run, 10 waiting on consoles)",
+   "verdict": "GATE SEO: FAIL (1 open, 0 waived, 0 not run, 10 waiting on consoles)",
    "pages": 36,
    "of": 36,
    "results": [
@@ -83,8 +83,8 @@
     {
      "id": "SEO-13",
      "severity": "major",
-     "status": "unmeasured",
-     "why": "run with --live --lighthouse"
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-14",
@@ -203,14 +203,21 @@
     {
      "id": "SEO-33",
      "severity": "major",
-     "status": "unmeasured",
-     "why": "run with --live --lighthouse"
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-34",
      "severity": "major",
-     "status": "unmeasured",
-     "why": "run with --live --lighthouse"
+     "status": "fail",
+     "count": 1,
+     "evidence": [
+      {
+       "url": "https://docs.aoneahsan.com/",
+       "measured": "TBT 216",
+       "expected": "LCP 2.5 s, TBT 200 ms"
+      }
+     ]
     },
     {
      "id": "SEO-35",
