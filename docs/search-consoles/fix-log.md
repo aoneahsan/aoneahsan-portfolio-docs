@@ -123,3 +123,10 @@ for t in '' comparison navigation portfolio services updates work; do printf '/t
 curl -s $D/sitemap.xml | grep -c '/tags/'                               # 0
 for u in $(curl -s $D/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//'); do curl -s "$u" | grep -c 'noindex'; done | sort | uniq -c   # all 0
 ```
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 36 addresses, 200
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
