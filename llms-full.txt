@@ -42,6 +42,166 @@ I can write all of this by hand, and for most of my career I did. I work through
 
 What took me a month now takes a day or a week, and I would put the change at 10 to 100 times. That is my own statement from doing the work rather than a measurement, so read it beside the dates here.
 
+## The work I take on
+
+Most of what I build is one of three things: a web app, an Android app made from the same code with Capacitor, or a browser extension for Chrome, Firefox and Edge. Around them sits the work a product needs to run: the backend, the admin screens a team uses every day, sign-in, payments, the store listings and the documentation.
+
+I have done this for more than eight years, since January 2018, across five companies before I went independent in March 2026. I started on pixel-perfect front ends at NetRoots Technologies, built custom WordPress themes and plugins at OSO Software Solutions, then spent a year and a half at PNY Trainings on a Laravel and Angular management system for educational content, where I added PWA features to the Angular side. From March 2020 to June 2022 I was a team lead at Zaions, delivering client products in React, Angular, Node.js and Laravel, mobile apps in React Native, and a Manifest V3 extension that controls Udemy playback. From July 2022 to February 2026 I was a senior developer at Perkforce, where I owned SaaS features on the web and in mobile apps released through the stores with Capacitor, built its Slack and Microsoft Teams integrations, and led planning and code review.
+
+Since March 2026 I build and look after my own products full time, and I take client projects and contracts beside them. That is why the ecosystem exists: it is the work I can show without asking anyone's permission.
+
+## How an engagement runs
+
+It starts with a free call of thirty minutes, to work out what you actually need. If I am not the right person for the job, I will say so on that call, and I would rather lose the work there than halfway through.
+
+You get the price in writing after that call, never before it. I do not quote from a brief alone, because the numbers that come from a brief alone are the ones that get revised upward later. The quote comes from the scope, the integrations and the timeline, and it names one of four ways to structure the work:
+
+- Fixed price , where the scope is tight enough to hold one. You know the number before I start.
+
+- Milestone , split across demos you sign off one at a time. You can stop after any of them.
+
+- Retainer , a set number of days a month for ongoing work. You can cancel it, and it does not renew on its own.
+
+- Fractional , part time inside your team, on your tools and in your standups.
+
+An NDA is signed before you share anything sensitive, and full ownership of the code I deliver moves to you on final payment. The contract covers confidentiality, deliverables, payment terms and support after launch.
+
+While the work runs, you see it running. Progress is a demo against a milestone each week, not a status report. Small features usually take one to two weeks, a first version you can put in front of users four to eight, and a full production app eight to sixteen. Those are ranges I have hit on work of that shape before. Something I have genuinely never built gets a range and a short trial build first, not a confident date.
+
+At the end you get the repository, the deployment, the store listings and the documentation. Nothing stays on my machine.
+
+## After launch
+
+The first thirty days of bug fixes cost nothing. After that nothing is automatic. Maintenance, new features and on-call cover are a retainer you choose to start and can end. I would rather you leave because you no longer need me than stay because cancelling felt awkward.
+
+## What I will not take on
+
+Some answers lose me work, and they are worth reading first.
+
+- Visual design as a deliverable on its own. I design the screens of what I build, but I am not the person to hire for a brand or a design system by itself.
+
+- Native iOS apps. I have no Apple Developer account, so I will not claim a platform I cannot ship to. An iPhone user can still use the web app.
+
+- Blockchain work.
+
+- Copywriting and content as a separate job.
+
+Third-party subscriptions and domain costs are yours, billed to your own accounts. If an architecture would need a paid service, I say so in the quote so you can decide before it is built.
+
+## Taking over code somebody else started
+
+I will, and it begins with an audit rather than a feature. You get a written read on the code's quality, security and performance, and a list in order of what to fix, which includes the parts I would leave alone. A rewrite is a recommendation I have to earn, not where I start. Send the repository details and what is going wrong, and I will tell you what I found before you commit to anything.
+
+## Time zones and replies
+
+I work on Pakistan Standard Time, UTC+5, and regularly take meetings in US, UK, EU and Australian hours. Writing is the default: updates in text and demos you can watch when it suits you, so a call is something we book rather than something the project waits on. I reply within one business day.
+
+## Paying
+
+Invoices are written in US dollars, so there is one number both of us are looking at. You can also pay in PKR, EUR, GBP or AUD, converted at the rate on the day we agree the work. There is no card form on my site. You pay through a method we agreed, I confirm that it arrived, and that is the end of it.
+
+## Choosing a route before you choose a person
+
+The comparison pages ask one thing first: who will own the decisions after the first release? A demo needs one kind of help, and a product with accounts, data and a store listing needs another.
+
+Write down the smallest outcome you could check in a browser or on a phone, then go through the five routes in order. If design, engineering and support have to run at the same hour under one contract, an agency fits, and the useful question is who will actually build it once the proposal is signed. If somebody on your side can already review code, a newer developer can do bounded work well, with that reviewer as part of the plan. If you are still testing whether anyone wants the idea, an AI-made prototype can answer that this week, as long as nobody mistakes its first visual finish for a security review. If there is one clear deliverable with a short finish line, a marketplace freelancer with payment held in escrow is sensible. And if the software will need someone every day for years, plan for your own team; an outside developer can build the first release but should never be the only person who can run it.
+
+I fit between those: one experienced person, working through AI agents, who decides, checks and answers for the result. Each comparison page ends by saying where that changes the choice and where it does not.
+
+## Where to begin with each product
+
+Every product below is one I built and still run. Its page in the ecosystem names the one question it answers and the page to open first.
+
+On Android, and on the web beside it
+
+- AchatAI is a messenger you join with a username, with rooms anyone can enter from a link using only a display name.
+
+- CallVault records the calls your phone lets it hear, keeps them on the device, and finds them again by name or note.
+
+- LifeWell keeps one private record of a life: readings, medicines, moods, family, memories and plans.
+
+- PregnancyPal is a pregnancy diary for daily notes, kick counts, medicines and questions for the doctor.
+
+- NetCage blocks Wi-Fi or mobile data for the apps you pick, by hand or on a schedule.
+
+- SMS App sends one text to many people from your own phone and SIM, written once in the browser.
+
+- Waylock is a route planner, still in testing, that keeps the stops you fix where you put them.
+
+- Rent Party is a property-trading board game for two to eight people on one phone or online.
+
+On the web
+
+- Trizlink puts short links, bio pages, QR codes and click reports in one workspace.
+
+- ClearHire builds a resume from one profile and lets a past employer confirm the job and its dates.
+
+- Eat This ranks foods for a nutrient, a feeling or the time of day by an ordinary serving.
+
+- HabitForge draws each habit as a rope that frays where you missed a day instead of resetting to zero.
+
+- LabFlow follows a lab sample from the order to the released result, with a second person approving each result.
+
+- SlackVault copies the Slack messages and files you can still see into storage your team owns.
+
+- Tilawah teaches Tajweed and Tafseer through recorded courses, with live sessions you can book.
+
+- ZTools is a searchable set of small online tools for two-minute jobs.
+
+- Empora is a WordPress plugin that gives a WooCommerce shop one install in place of a dozen plugins.
+
+In your browser and on your desktop
+
+- Video Controls Plus loops a section, steps frame by frame and boosts quiet sound on the videos you watch.
+
+- windowsweep , macleanup and linux-cleanup clear caches and build leftovers on Windows, macOS and Linux, each showing what it would remove before it removes anything.
+
+For developers
+
+- Capacitor Auth Manager puts Google sign-in on the web, Android and iOS behind one call, with no Firebase needed.
+
+- Native Update sends a signed fix for the web part of a Capacitor app straight to installed phones.
+
+- Strata Storage gives one API for browser storage, SQLite, files and the phone's secure store.
+
+If you are deciding whether to hire me, open the one closest to your own project and use it for five minutes. That will tell you more than this page can.
+
+## Before you write to me
+
+The brief that gets the most useful reply is short and concrete. Say what a user must be able to do when the work is finished, in the words you would use to describe it to that user. "A customer books a slot and gets a reminder the day before" is something I can plan; "a booking platform" is a category. Say who the users are, and whether they will be on a phone, at a desk, or both.
+
+Then add what already exists. If there is code, say where it lives and whether I can read it before we talk. If there are accounts already, such as a domain, a hosting account, a Play Console or a Supabase project, list them, because a project that has to work inside them is planned differently from one that starts clean. If something is broken, say what you see, not what you think is causing it.
+
+Finally, give the deadline if it is real: a launch, an event or a contract date. A real date changes the order of the milestones. An invented one only makes the first quote less honest.
+
+Send it through the contact page . You will hear back within one business day, with questions or a time for the free call.
+
+## What an account on my site is for
+
+You need no account and no payment to read anything on aoneahsan.com. An account adds the two things that are yours: a thread for a question you asked, and a vote on what gets built next.
+
+The paid plans are what happens while I am working for you. The limits move, and your thread stops waiting behind everybody else's. You do not need a paid plan to hire me; it works the other way round, and the plan follows the engagement. When a plan's end date passes, the account falls back to the plan below it that same day, because the expiry is worked out each time the plan is read rather than by a nightly job that could fail and leave someone on a plan they stopped paying for. On a team retainer each person gets their own sign-in, threads and limits, with three seats as the minimum. Every limit is on the pricing page .
+
+The same page lists the engagement rates. A fractional retainer, for example, starts from $2,400 a month: around thirty hours of work, a monthly architecture review, priority bug fixes and direct access to me, on thirty days' notice. Project work is quoted on its own after the free call, as above.
+
+## Education, courses and languages
+
+I hold a BSc in Software Engineering from the Virtual University of Pakistan, studied from 2018 to 2022 while I was already working. Before that I took FSc Pre-Engineering at Govt. Shalimar Graduate College in Lahore.
+
+I have also completed Udemy courses: React Native and Flutter with Dart from Academind, and Unity game development in 2D and 3D from GameDev.tv. They are course certificates, and I list them as that, not as accreditations.
+
+I work in English at full professional level, and Urdu is my first language.
+
+## Where else to find my work
+
+Everything is under one handle, aoneahsan: the code on GitHub , the packages I maintain on npm , my history on LinkedIn , and my published software on ORCID . The portfolio app on Google Play carries the same projects as the site, and every place my work is published is listed in one page here.
+
+## What I check before I call something done
+
+A green build is one piece of evidence. It tells me the code compiles and the tests I wrote pass; it does not tell me that a person can do the job the brief described. So before a milestone reaches you I open the build myself and use it the way your users will, and I read what the agents wrote before I accept it. When I say something is finished, I have seen it work, not only seen the checks pass.
+
+The same habit shows in the products I run. Each one in the ecosystem is live, and the page for each tells you where to begin, so you can judge the work by using it rather than by reading my account of it.
+
 ## Questions people ask first
 
 ### Do you work alone?
@@ -64,7 +224,7 @@ Yes. The projects page links to products that are live now, and this list tells 
 
 Yes, if I can read the code and run it first. Send the repository details and what is going wrong, and I will say what I found before you commit to anything.
 
-Last updated 20 December 2026
+Last updated 22 December 2026
 
 Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
 
@@ -112,12 +272,22 @@ Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
 
 Source: https://docs.aoneahsan.com/apps/
 
-aoneahsan.com
+My website, the same portfolio as an Android app, and these longer pages. aoneahsan.com
 
 ## My website
 
 The projects I have shipped, how I work now, and how to reach me.
-Open aoneahsan.com
+Open aoneahsan.com Google Play
+
+## The Android app
+
+The same portfolio on your phone.
+Get it on Google Play These pages
+
+## These pages
+
+The longer write-ups: how I work and how I compare with the other ways to get software made.
+You are reading them
 
 ---
 
@@ -325,9 +495,108 @@ Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
 
 Source: https://docs.aoneahsan.com/ecosystem/
 
+Ahsan Mahmood · Zaions These are released products I have worked on with Zaions. Open the product itself, or read where to start with it. Waylock is still in testing; the others are out.
+How I build and check the work Find a product
+
+24 of 24 releases
+
 ## AchatAI
 
 AchatAI is a web and Android messenger you can join with a username, plus rooms anyone can enter from a link with only a display name and no account at all. Details Visit AchatAI
+
+## CallVault
+
+CallVault is an Android app that records the calls your phone lets it hear, keeps them on the device, and makes them easy to find again later by name or note. Details Visit CallVault
+
+## Capacitor Auth Manager
+
+Capacitor Auth Manager is an npm package that puts Google sign-in on the web, Android and iOS behind one call, with other providers and no Firebase needed. Details Visit Capacitor Auth Manager
+
+## ClearHire
+
+ClearHire builds a resume from one profile and lets a verified account at a past employer confirm the job and its dates, so a reader need not take your word. Details Visit ClearHire
+
+## Eat This
+
+Eat This answers which food to eat for a nutrient, a feeling or the time of day, and ranks every answer by an ordinary serving, not by a hundred grams of it. Details Visit Eat This
+
+## Empora
+
+Empora is a WordPress plugin that gives a WooCommerce shop one install for the features it would otherwise collect from a dozen plugins, each switched on alone. Details Visit Empora
+
+## HabitForge
+
+HabitForge shows each habit as a rope that thickens with every check-in and frays where you missed a day, instead of a streak that drops to zero after one. Details Visit HabitForge
+
+## LabFlow
+
+LabFlow is laboratory software that follows a patient's sample from the order to the released result, with a second person approving each result on the way. Details Visit LabFlow
+
+## LifeWell
+
+LifeWell keeps one private record of a person's life: health readings, medicines, moods, family, memories and plans, on the web and in an Android app too. Details Visit LifeWell
+
+## linux-cleanup
+
+linux-cleanup is a terminal and desktop tool for Linux that shows which caches and logs take up space, rehearses the cleanup, and removes them when you ask. Details Visit linux-cleanup
+
+## macleanup
+
+macleanup is a command-line and desktop cleaner for macOS that splits caches, logs and old build files into numbered sections, so you can run one at a time. Details Visit macleanup
+
+## Native Update
+
+Native Update sends a signed fix for the web part of a Capacitor app straight to the phones that have it installed, without waiting for a new store review. Details Visit Native Update
+
+## NetCage
+
+NetCage is an Android app that blocks Wi-Fi or mobile data for the apps you choose, by hand or on a schedule, while the rest of the phone stays connected. Details Visit NetCage
+
+## PregnancyPal
+
+PregnancyPal is a pregnancy diary for the web and Android that keeps daily notes, kick counts, medicines and questions for the doctor in one private place. Details Visit PregnancyPal
+
+## Rent Party
+
+Rent Party is a property-trading board game for two to eight people on one shared phone, against computer characters, or online with friends who join by link. Details Visit Rent Party
+
+## SlackVault
+
+SlackVault copies the Slack messages and files you can still see into storage your own team owns, so you can search and export them later when you need them. Details Visit SlackVault
+
+## SMS App
+
+SMS App sends a text to many people from your own Android phone and SIM. You write it once in the browser, check the final count, and then release the job. Details Visit SMS App
+
+## Strata Storage
+
+Strata Storage is an npm package with one API for browser storage, SQLite, files and the phone's own secure store, and no dependencies of its own to install. Details Visit Strata Storage
+
+## Tilawah
+
+Tilawah teaches Tajweed and Tafseer through recorded video courses taken at your own pace, with live one-to-one sessions you can book with a teacher online. Details Visit Tilawah
+
+## Trizlink
+
+Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages, QR codes and click reports in one workspace. Details Visit Trizlink
+
+## Video Controls Plus
+
+Video Controls Plus is a browser extension that loops a section, steps frame by frame, boosts quiet sound and changes speed on the videos you already watch. Details Visit Video Controls Plus
+
+## Waylock
+
+Waylock is an Android route planner in testing, built on one idea: the stops you fix stay where you put them while the app reorders the others around each one. Details Visit Waylock
+
+## windowsweep
+
+windowsweep clears caches and leftovers from a Windows PC in three steps: a scan that only measures, a dry run that lists each path, and then the real run. Details Visit windowsweep
+
+## ZTools
+
+ZTools is a searchable set of small online tools for jobs of two minutes: resize a photo, convert a file, read a block of JSON, or make a QR code to print out. Details Visit ZTools
+
+Visit Zaions to see the team behind them.
 
 ---
 
