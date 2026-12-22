@@ -8,7 +8,7 @@ slug: /compare
 
 我是 Ahsan Mahmood，开发 Web 和 Android 产品，带领 AI 代理是这份工作的一部分。这些笔记帮您判断有没有必要给我打电话。[我网站上更详细的对比](https://aoneahsan.com/zh-Hans/compare)列出了每条路背后已经发布的作品。
 
-## 从工作本身开始 {/* #start-with-the-job */}
+## 从工作本身开始 <!-- #start-with-the-job -->
 
 写下您能在浏览器或设备上检查的最小结果。然后在选人之前，先回答这些问题：
 
@@ -20,13 +20,13 @@ slug: /compare
 
 这些路可以组合。创始人可能先用原型验证想法，再为一个固定日期请代理公司，之后招聘工程师来维护产品。请决定每次交接由谁检查；没人测试过的东西，换个人来做也不会变好。
 
-## 通话之前，我能给您看什么 {/* #what-i-can-show-before-a-call */}
+## 通话之前，我能给您看什么 <!-- #what-i-can-show-before-a-call -->
 
 我的[项目](https://aoneahsan.com/zh-Hans/projects)是选择我这一边的证据。[Rent Party](https://aoneahsan.com/zh-Hans/projects/com.aoneahsan.rentparty) 展示了一个有规则、有电脑对手、有在线房间的产品。[作品集重建](https://aoneahsan.com/zh-Hans/projects/com.aoneahsan.app)讲述了这个网站背后的工作。[CallVault](https://aoneahsan.com/zh-Hans/projects/com.aoneahsan.callvault) 展示了一个 Android 应用和一个网页面板，但有一个限制：它不在 Google Play 上。
 
 这些链接让您查看我发布过什么。它们不会告诉我您的工作有多大、需要多久。这要先听您说。
 
-## 把需求发给我 {/* #send-the-brief */}
+## 把需求发给我 <!-- #send-the-brief -->
 
 简短的描述就足够开始：用户应该能做什么、已经有什么、涉及哪些账户和数据，以及哪个日期是真的。如果由一位开发者同时负责开发和交接适合您，请[写信给我](https://aoneahsan.com/zh-Hans/contact)。第一次通话免费，时长半小时；如果别的路更合适，我会告诉您。
 

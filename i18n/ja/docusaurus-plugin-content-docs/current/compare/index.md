@@ -8,7 +8,7 @@ slug: /compare
 
 Ahsan Mahmood です。Web と Android のプロダクトを作っていて、AI エージェントの指揮もその仕事の一部です。ここにあるのは、そもそも私に電話すべきかどうかを決めるためのメモです。[私のサイトにある詳しい比較](https://aoneahsan.com/ja/compare)では、それぞれの方法で公開された仕事を見せています。
 
-## 仕事の中身から始める {/* #start-with-the-job */}
+## 仕事の中身から始める <!-- #start-with-the-job -->
 
 ブラウザーか端末で確かめられる、いちばん小さな結果を書き出してください。作る人を選ぶ前に、次の質問に答えます。
 
@@ -20,13 +20,13 @@ Ahsan Mahmood です。Web と Android のプロダクトを作っていて、AI
 
 方法は組み合わせられます。創業者がプロトタイプでアイデアを試し、決まった日付に向けて制作会社に頼み、そのあとプロダクトを育てるエンジニアを採る、という形です。引き継ぎのたびに、誰が確かめるかを決めてください。誰も試していないものは、作る人が替わっても動くようにはなりません。
 
-## 通話の前に見せられるもの {/* #what-i-can-show-before-a-call */}
+## 通話の前に見せられるもの <!-- #what-i-can-show-before-a-call -->
 
 この選択肢の中で、私の側の証拠は[プロジェクト](https://aoneahsan.com/ja/projects)です。[Rent Party](https://aoneahsan.com/ja/projects/com.aoneahsan.rentparty) は、ルールがあり、コンピューターの対戦相手がいて、オンラインのルームがあるプロダクトです。[ポートフォリオの作り直し](https://aoneahsan.com/ja/projects/com.aoneahsan.app)は、このサイトの裏側にある仕事の話です。[CallVault](https://aoneahsan.com/ja/projects/com.aoneahsan.callvault) は Android アプリと Web の管理画面で、1つ制限があります。Google Play にはありません。
 
 リンク先で、公開したものを確かめられます。あなたの仕事の大きさや期間は、そこからはわかりません。まず、話を聞かせてください。
 
-## 依頼内容を送る {/* #send-the-brief */}
+## 依頼内容を送る <!-- #send-the-brief -->
 
 始めるには短い説明で十分です。使う人が何をできるようになればよいか、今あるものは何か、どのアカウントとデータが関わるか、動かせない期限はいつか。作るところから引き渡しまで1人の開発者に任せるのが合うなら、[連絡してください](https://aoneahsan.com/ja/contact)。最初の通話は無料で、30分です。ほかの方法のほうが合うなら、そうお伝えします。
 

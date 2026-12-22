@@ -6,17 +6,17 @@ slug: /compare/vibe-coder
 
 Usa un creador de aplicaciones con IA cuando la pregunta sea si la gente quiere la idea. Una pantalla que funcione puede bastar para mostrarla a unos cuantos usuarios esta semana. No hace falta encargar un sistema de producción para saber si pueden completar la primera tarea.
 
-## Decide qué debe demostrar el prototipo {/* #decide-what-the-prototype-must-prove */}
+## Decide qué debe demostrar el prototipo <!-- #decide-what-the-prototype-must-prove -->
 
 Elige una acción del usuario y observa a alguien intentarla. Si no encuentra la acción o no valora el resultado, cambia la idea antes de añadir infraestructura. Guarda el prompt, el código generado y los comentarios, para que el siguiente desarrollo parta de lo que aprendiste.
 
 No tomes el primer acabado visual como una revisión de seguridad. Cuando el prototipo vaya a guardar cuentas, pagos o registros privados reales, alguien tiene que revisar los permisos, los caminos de error, las cuotas y el despliegue. La aplicación generada no puede certificar todo eso diciendo que está lista.
 
-## Presupuesta la herramienta y a quien la revisa {/* #budget-for-the-tool-and-the-person-checking-it */}
+## Presupuesta la herramienta y a quien la revisa <!-- #budget-for-the-tool-and-the-person-checking-it -->
 
 Bolt publica su plan Pro a $25 al mes con facturación mensual. Lovable publica su plan Pro a $25 al mes con 100 créditos mensuales. Replit publica planes y límites propios. Son precios de herramientas, no el costo de mantener la aplicación resultante. Fuentes consultadas el 28 de noviembre de 2026: <a href="https://bolt.new/pricing" target="_blank" rel="nofollow noopener noreferrer">precios de Bolt</a>, <a href="https://lovable.dev/pricing" target="_blank" rel="nofollow noopener noreferrer">precios de Lovable</a> y <a href="https://replit.com/pricing" target="_blank" rel="nofollow noopener noreferrer">precios de Replit</a>. Lee los límites vigentes antes de elegir una.
 
-## Si la prueba funciona {/* #if-the-test-works */}
+## Si la prueba funciona <!-- #if-the-test-works -->
 
 Decide si reforzar el prototipo o rehacerlo a partir de lo aprendido. Pide a quien lo tome que te muestre un inicio de sesión sin permisos de administrador, una lectura de datos prohibida, una petición de red fallida y la ruta después de recargar. Esas pruebas revelan otro tipo de problemas que una captura de pantalla.
 

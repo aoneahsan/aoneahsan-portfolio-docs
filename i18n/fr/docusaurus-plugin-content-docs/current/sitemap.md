@@ -4,7 +4,7 @@ description: "Toutes les pages publiques de ce guide sur un seul écran : les 
 slug: /sitemap
 ---
 
-## Commencer ici {/* #start-here */}
+## Commencer ici <!-- #start-here -->
 
 - [Ahsan Mahmood](/)
 - [Comparer les façons de construire](/compare)
@@ -12,7 +12,7 @@ slug: /sitemap
 - [Produits publiés de Zaions](/ecosystem/)
 - [À propos du développeur](/about-developer/)
 
-## Les cinq voies {/* #the-five-routes */}
+## Les cinq voies <!-- #the-five-routes -->
 
 - [Une agence](/compare/agency)
 - [Un développeur débutant](/compare/inexperienced-developer)
@@ -20,7 +20,7 @@ slug: /sitemap
 - [Un indépendant trouvé sur une grande plateforme](/compare/freelancer-marketplace)
 - [Le faire avec votre propre équipe](/compare/in-house)
 
-## Produits publiés : par où commencer {/* #released-products-where-to-start */}
+## Produits publiés : par où commencer <!-- #released-products-where-to-start -->
 
 - [AchatAI](/ecosystem/achat/)
 - [CallVault](/ecosystem/callvault/)
@@ -47,7 +47,7 @@ slug: /sitemap
 - [windowsweep](/ecosystem/windowsweep/)
 - [ZTools](/ecosystem/ztools/)
 
-## Fichiers destinés aux machines {/* #machine-readable-files */}
+## Fichiers destinés aux machines <!-- #machine-readable-files -->
 
 - [Plan du site XML](https://docs.aoneahsan.com/sitemap.xml)
 - [Flux RSS](https://docs.aoneahsan.com/feed.xml)

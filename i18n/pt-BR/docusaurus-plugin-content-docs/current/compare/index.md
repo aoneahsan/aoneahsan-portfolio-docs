@@ -8,7 +8,7 @@ Fica mais fácil escolher o caminho quando você diz quem vai tomar as decisões
 
 Sou Ahsan Mahmood. Crio produtos para a web e para Android e dirijo agentes de IA como parte desse trabalho. Estas notas servem para decidir se vale a pena me chamar. A [comparação no meu site](https://aoneahsan.com/pt-BR/compare), mais completa, mostra o trabalho publicado por trás de cada caminho.
 
-## Comece pelo trabalho {/* #start-with-the-job */}
+## Comece pelo trabalho <!-- #start-with-the-job -->
 
 Escreva o menor resultado que você consegue conferir em um navegador ou em um aparelho. Depois responda a estas perguntas antes de escolher um fornecedor:
 
@@ -20,13 +20,13 @@ Escreva o menor resultado que você consegue conferir em um navegador ou em um a
 
 Os caminhos podem se combinar. Quem está abrindo uma empresa pode usar um protótipo para testar a ideia, contratar uma agência para uma data fixa e depois empregar engenheiros para cuidar do produto. Decida quem confere cada entrega; trocar de fornecedor não faz funcionar o que ninguém testou.
 
-## O que eu posso mostrar antes de uma ligação {/* #what-i-can-show-before-a-call */}
+## O que eu posso mostrar antes de uma ligação <!-- #what-i-can-show-before-a-call -->
 
 Meus [projetos](https://aoneahsan.com/pt-BR/projects) são a evidência do meu lado dessa escolha. [Rent Party](https://aoneahsan.com/pt-BR/projects/com.aoneahsan.rentparty) mostra um produto com regras, jogadores do computador e salas online. A [reconstrução do portfólio](https://aoneahsan.com/pt-BR/projects/com.aoneahsan.app) registra o trabalho por trás deste site. [CallVault](https://aoneahsan.com/pt-BR/projects/com.aoneahsan.callvault) mostra um aplicativo Android e um painel web, com a limitação de não estar no Google Play.
 
 Esses links deixam você examinar o que foi lançado. Eles não me dizem o escopo nem a data do seu trabalho. Isso eu precisaria ouvir primeiro.
 
-## Mande o que você precisa {/* #send-the-brief */}
+## Mande o que você precisa <!-- #send-the-brief -->
 
 Uma descrição curta basta para começar: o que um usuário precisa conseguir fazer, o que já existe, quais contas e dados estão envolvidos e qual prazo é real. [Escreva para mim](https://aoneahsan.com/pt-BR/contact) se um desenvolvedor só, cuidando da construção e da entrega, serve para você. A primeira ligação é gratuita e dura trinta minutos; eu digo se outro caminho combina mais.
 

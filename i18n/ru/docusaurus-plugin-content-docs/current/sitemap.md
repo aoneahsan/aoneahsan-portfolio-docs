@@ -4,7 +4,7 @@ description: "Все открытые страницы этого руковод
 slug: /sitemap
 ---
 
-## Начните здесь {/* #start-here */}
+## Начните здесь <!-- #start-here -->
 
 - [Ahsan Mahmood](/)
 - [Сравнить способы разработки](/compare)
@@ -12,7 +12,7 @@ slug: /sitemap
 - [Выпущенные продукты Zaions](/ecosystem/)
 - [О разработчике](/about-developer/)
 
-## Пять путей {/* #the-five-routes */}
+## Пять путей <!-- #the-five-routes -->
 
 - [Агентство](/compare/agency)
 - [Неопытный разработчик](/compare/inexperienced-developer)
@@ -20,7 +20,7 @@ slug: /sitemap
 - [Фрилансер с крупной биржи](/compare/freelancer-marketplace)
 - [Сделать своей командой](/compare/in-house)
 
-## Выпущенные продукты: с чего начать {/* #released-products-where-to-start */}
+## Выпущенные продукты: с чего начать <!-- #released-products-where-to-start -->
 
 - [AchatAI](/ecosystem/achat/)
 - [CallVault](/ecosystem/callvault/)
@@ -47,7 +47,7 @@ slug: /sitemap
 - [windowsweep](/ecosystem/windowsweep/)
 - [ZTools](/ecosystem/ztools/)
 
-## Файлы для программ {/* #machine-readable-files */}
+## Файлы для программ <!-- #machine-readable-files -->
 
 - [Карта сайта в XML](https://docs.aoneahsan.com/sitemap.xml)
 - [RSS-лента](https://docs.aoneahsan.com/feed.xml)

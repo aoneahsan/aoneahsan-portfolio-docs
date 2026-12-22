@@ -11,7 +11,7 @@ Ahsan Mahmood es un desarrollador full-stack de Lahore, Pakistán, que crea, pub
 
 **Encuentra mi trabajo:** [aoneahsan.com](https://aoneahsan.com/es) · [la aplicación de Android en Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.app) · [todos los lugares donde publico mi trabajo](/apps/)
 
-## Empieza aquí {/* #start-here */}
+## Empieza aquí <!-- #start-here -->
 
 1. **Averigua qué camino te sirve.** [Cinco preguntas](/compare/) distinguen entre una agencia, un freelance, tu propio equipo y un solo desarrollador.
 2. **Abre algo que publiqué.** [Elige un producto](/ecosystem/) y úsalo antes de leer lo que digo de él.
@@ -19,7 +19,7 @@ Ahsan Mahmood es un desarrollador full-stack de Lahore, Pakistán, que crea, pub
 4. **Consulta planes y tarifas.** [La página de precios](https://aoneahsan.com/es/pricing) indica todos los límites de las cuentas y las tarifas de colaboración.
 5. **Envíame el encargo.** [Escríbeme](https://aoneahsan.com/es/contact) qué debe poder hacer un usuario y si hay alguna fecha límite real.
 
-## Guías {/* #guides */}
+## Guías <!-- #guides -->
 
 Ninguna de estas cinco es la respuesta equivocada. Cada una encaja en algunos trabajos mejor que yo, y su página dice en cuáles.
 
@@ -29,13 +29,13 @@ Ninguna de estas cinco es la respuesta equivocada. Cada una encaja en algunos tr
 - [Un freelance de una gran plataforma](/compare/freelancer-marketplace/): elígelo para un trabajo pequeño con un final claro.
 - [Tu propio equipo](/compare/in-house/): elígelo cuando el software sea el negocio y necesite a alguien todos los días durante años.
 
-## Cómo trabajo ahora {/* #how-i-work-now */}
+## Cómo trabajo ahora <!-- #how-i-work-now -->
 
 Puedo escribir todo esto a mano, y así lo hice durante la mayor parte de mi carrera. Ahora trabajo con agentes de IA porque producen código mucho más rápido que yo. Yo decido qué se construye y cómo, se lo indico y reviso lo que entregan. Nada está terminado hasta que confirmo que es correcto.
 
 Lo que antes me llevaba un mes ahora me lleva un día o una semana; calculo que el cambio es de 10 a 100 veces. Es lo que afirmo por mi experiencia, no una medición, así que léelo junto con las fechas que hay aquí.
 
-## El trabajo que acepto {/* #the-work-i-take-on */}
+## El trabajo que acepto <!-- #the-work-i-take-on -->
 
 Casi todo lo que hago es una de tres cosas: una aplicación web, una aplicación de Android hecha con el mismo código mediante Capacitor, o una extensión para Chrome, Firefox y Edge. Alrededor está lo que un producto necesita para funcionar: el backend, las pantallas de administración que un equipo usa a diario, el inicio de sesión, los pagos, las fichas de las tiendas y la documentación.
 
@@ -43,7 +43,7 @@ Llevo más de ocho años en esto, desde enero de 2018, en cinco empresas antes d
 
 Desde marzo de 2026 creo y mantengo mis propios productos a tiempo completo, y además acepto proyectos y contratos de clientes. Por eso existe el [ecosistema](/ecosystem/): es el trabajo que puedo mostrar sin pedir permiso a nadie.
 
-## Cómo se desarrolla una colaboración {/* #how-an-engagement-runs */}
+## Cómo se desarrolla una colaboración <!-- #how-an-engagement-runs -->
 
 Empieza con una llamada gratuita de treinta minutos para averiguar qué necesitas de verdad. Si no soy la persona adecuada, lo diré en esa llamada: prefiero perder el trabajo ahí que a mitad de camino.
 
@@ -60,11 +60,11 @@ Mientras el trabajo avanza, lo ves funcionar. El avance es una demostración sem
 
 Al final recibes el repositorio, el despliegue, las fichas de las tiendas y la documentación. Nada se queda en mi computadora.
 
-## Después del lanzamiento {/* #after-launch */}
+## Después del lanzamiento <!-- #after-launch -->
 
 Los primeros treinta días de corrección de errores no cuestan nada. Después, nada es automático. El mantenimiento, las funciones nuevas y la atención de guardia son un contrato mensual que decides empezar y puedes terminar. Prefiero que te vayas porque ya no me necesitas a que te quedes porque cancelar te resultaba incómodo.
 
-## Lo que no acepto {/* #what-i-will-not-take-on */}
+## Lo que no acepto <!-- #what-i-will-not-take-on -->
 
 Algunas respuestas me cuestan trabajo, y vale la pena leerlas primero.
 
@@ -75,19 +75,19 @@ Algunas respuestas me cuestan trabajo, y vale la pena leerlas primero.
 
 Las suscripciones de terceros y los costos del dominio son tuyos y se facturan a tus propias cuentas. Si una arquitectura necesitara un servicio de pago, lo digo en el presupuesto para que decidas antes de construirla.
 
-## Continuar código que empezó otra persona {/* #taking-over-code-somebody-else-started */}
+## Continuar código que empezó otra persona <!-- #taking-over-code-somebody-else-started -->
 
 Lo hago, y empieza con una auditoría, no con una función nueva. Recibes por escrito una valoración de la calidad, la seguridad y el rendimiento del código, y una lista ordenada de lo que hay que corregir, incluidas las partes que yo no tocaría. Reescribirlo es una recomendación que tengo que justificar, no mi punto de partida. Envíame los datos del repositorio y lo que está fallando, y te diré qué encontré antes de que te comprometas a nada.
 
-## Zonas horarias y respuestas {/* #time-zones-and-replies */}
+## Zonas horarias y respuestas <!-- #time-zones-and-replies -->
 
 Trabajo en la hora estándar de Pakistán, UTC+5, y suelo tener reuniones en horarios de EE. UU., Reino Unido, la UE y Australia. Lo normal es escribir: avances en texto y demostraciones que ves cuando te conviene, así que una llamada es algo que agendamos y no algo que el proyecto tenga que esperar. Respondo en un día hábil.
 
-## El pago {/* #paying */}
+## El pago <!-- #paying -->
 
 Las facturas van en dólares estadounidenses, para que los dos miremos una sola cifra. También puedes pagar en PKR, EUR, GBP o AUD, convertidos al tipo de cambio del día en que acordamos el trabajo. En mi sitio no hay formulario de tarjeta. Pagas por el método acordado, confirmo que llegó y ahí termina.
 
-## Elegir un camino antes que a una persona {/* #choosing-a-route-before-you-choose-a-person */}
+## Elegir un camino antes que a una persona <!-- #choosing-a-route-before-you-choose-a-person -->
 
 Las páginas de comparación preguntan primero una cosa: ¿quién tomará las decisiones después de la primera versión? Una demostración necesita un tipo de ayuda; un producto con cuentas, datos y ficha en una tienda necesita otro.
 
@@ -95,7 +95,7 @@ Escribe el resultado más pequeño que podrías comprobar en un navegador o en u
 
 Yo encajo entre esas opciones: una persona con experiencia que trabaja con agentes de IA, y que decide, revisa y responde por el resultado. Cada página de comparación termina diciendo dónde eso cambia la elección y dónde no.
 
-## Por dónde empezar con cada producto {/* #where-to-begin-with-each-product */}
+## Por dónde empezar con cada producto <!-- #where-to-begin-with-each-product -->
 
 Todos los productos de abajo los creé yo y siguen en marcha. Su página en [el ecosistema](/ecosystem/) indica la pregunta que responde y la página que conviene abrir primero.
 
@@ -135,7 +135,7 @@ Todos los productos de abajo los creé yo y siguen en marcha. Su página en [el 
 
 Si estás decidiendo si contratarme, abre el que más se parezca a tu proyecto y úsalo cinco minutos. Te dirá más que esta página.
 
-## Antes de escribirme {/* #before-you-write-to-me */}
+## Antes de escribirme <!-- #before-you-write-to-me -->
 
 El encargo que recibe la respuesta más útil es corto y concreto. Di qué debe poder hacer un usuario cuando el trabajo esté terminado, con las palabras que usarías para explicárselo a esa persona. «Un cliente reserva un turno y recibe un recordatorio el día anterior» es algo que puedo planificar; «una plataforma de reservas» es una categoría. Di quiénes son los usuarios y si estarán en un teléfono, en un escritorio o en ambos.
 
@@ -145,7 +145,7 @@ Por último, da la fecha límite si es real: un lanzamiento, un evento o la fech
 
 Envíalo desde [la página de contacto](https://aoneahsan.com/es/contact). Tendrás respuesta en un día hábil, con preguntas o con una hora para la llamada gratuita.
 
-## Para qué sirve una cuenta en mi sitio {/* #what-an-account-on-my-site-is-for */}
+## Para qué sirve una cuenta en mi sitio <!-- #what-an-account-on-my-site-is-for -->
 
 No necesitas cuenta ni pago para leer nada en aoneahsan.com. Una cuenta añade las dos cosas que son tuyas: una conversación por la pregunta que hiciste y un voto sobre lo que se construye después.
 
@@ -153,7 +153,7 @@ Los planes de pago son lo que ocurre mientras trabajo para ti. Los límites camb
 
 En esa misma página están las tarifas de colaboración. Un contrato de dedicación parcial, por ejemplo, empieza en $2,400 al mes: unas treinta horas de trabajo, una revisión mensual de la arquitectura, corrección prioritaria de errores y acceso directo a mí, con treinta días de aviso. Los proyectos se presupuestan aparte después de la llamada gratuita, como se explica arriba.
 
-## Estudios, cursos e idiomas {/* #education-courses-and-languages */}
+## Estudios, cursos e idiomas <!-- #education-courses-and-languages -->
 
 Tengo una licenciatura (BSc) en Ingeniería de Software de la Virtual University of Pakistan, que estudié de 2018 a 2022 mientras ya trabajaba. Antes cursé FSc Pre-Engineering en el Govt. Shalimar Graduate College de Lahore.
 
@@ -161,35 +161,35 @@ También completé cursos de Udemy: React Native y Flutter con Dart, de Academin
 
 Trabajo en inglés con nivel profesional completo, y el urdu es mi lengua materna.
 
-## Dónde más encontrar mi trabajo {/* #where-else-to-find-my-work */}
+## Dónde más encontrar mi trabajo <!-- #where-else-to-find-my-work -->
 
 Todo está bajo un mismo nombre, aoneahsan: el código en [GitHub](https://github.com/aoneahsan), los paquetes que mantengo en [npm](https://www.npmjs.com/~aoneahsan), mi trayectoria en [LinkedIn](https://www.linkedin.com/in/aoneahsan) y mi software publicado en [ORCID](https://orcid.org/0009-0006-2311-8687). La [aplicación del portafolio en Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.app) muestra los mismos proyectos que el sitio, y [todos los lugares donde publico mi trabajo](/apps/) están reunidos aquí en una página.
 
-## Lo que compruebo antes de dar algo por terminado {/* #what-i-check-before-i-call-something-done */}
+## Lo que compruebo antes de dar algo por terminado <!-- #what-i-check-before-i-call-something-done -->
 
 Que la compilación pase es solo una prueba. Me dice que el código compila y que pasan los tests que escribí; no me dice que una persona pueda hacer lo que describía el encargo. Por eso, antes de que te llegue un hito, abro yo mismo la versión y la uso como lo harán tus usuarios, y leo lo que escribieron los agentes antes de aceptarlo. Cuando digo que algo está terminado, lo he visto funcionar, no solo he visto pasar las comprobaciones.
 
 La misma costumbre se nota en los productos que mantengo. Todos los de [el ecosistema](/ecosystem/) están en línea, y la página de cada uno te dice por dónde empezar, para que juzgues el trabajo usándolo y no leyendo lo que yo cuento.
 
-## Lo primero que suelen preguntar {/* #questions-people-ask-first */}
+## Lo primero que suelen preguntar <!-- #questions-people-ask-first -->
 
-### ¿Trabajas solo? {/* #do-you-work-alone */}
+### ¿Trabajas solo? <!-- #do-you-work-alone -->
 
 Sí. Una persona, yo, toma las decisiones y responde por el resultado. Los agentes de IA escriben gran parte del código y yo lo reviso. Si necesitas varias personas a la misma hora, encaja mejor una agencia.
 
-### ¿Cuánto cuesta un proyecto? {/* #what-does-a-project-cost */}
+### ¿Cuánto cuesta un proyecto? <!-- #what-does-a-project-cost -->
 
 Depende del trabajo, así que recibes un presupuesto fijo para cada proyecto después de una llamada gratuita de treinta minutos. Las tarifas de colaboración están en [la página de precios](https://aoneahsan.com/es/pricing).
 
-### ¿Dónde estás y en qué horario trabajas? {/* #where-are-you-and-which-hours-do-you-work */}
+### ¿Dónde estás y en qué horario trabajas? <!-- #where-are-you-and-which-hours-do-you-work -->
 
 En Lahore, Pakistán, con la hora estándar de Pakistán (UTC+5). Trabajo a distancia con clientes de todo el mundo, y [la página de dirección](https://aoneahsan.com/es/address) muestra las horas que coinciden con las tuyas.
 
-### ¿Puedo ver tu trabajo antes de hablar? {/* #can-i-look-at-your-work-before-we-talk */}
+### ¿Puedo ver tu trabajo antes de hablar? <!-- #can-i-look-at-your-work-before-we-talk -->
 
 Sí. [La página de proyectos](https://aoneahsan.com/es/projects) enlaza productos que ya están en línea, y [esta lista](/ecosystem/) te dice qué página abrir primero en cada uno.
 
-### ¿Continúas software que empezó otra persona? {/* #will-you-take-over-software-somebody-else-started */}
+### ¿Continúas software que empezó otra persona? <!-- #will-you-take-over-software-somebody-else-started -->
 
 Sí, si antes puedo leer el código y ejecutarlo. Envíame los datos del repositorio y lo que está fallando, y te diré qué encontré antes de que te comprometas a nada.
 

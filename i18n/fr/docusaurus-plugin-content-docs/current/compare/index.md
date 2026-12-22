@@ -8,7 +8,7 @@ Une voie est plus facile à choisir quand vous avez nommé qui prendra les déci
 
 Je suis Ahsan Mahmood. Je crée des produits web et Android, et diriger des agents IA fait partie de ce travail. Ces notes servent à décider s’il faut m’appeler ou non. La [comparaison sur mon site](https://aoneahsan.com/fr/compare), plus complète, montre le travail publié derrière chaque voie.
 
-## Partez du travail à faire {/* #start-with-the-job */}
+## Partez du travail à faire <!-- #start-with-the-job -->
 
 Notez le plus petit résultat que vous pouvez vérifier dans un navigateur ou sur un appareil. Répondez ensuite à ces questions avant de choisir un prestataire :
 
@@ -20,13 +20,13 @@ Notez le plus petit résultat que vous pouvez vérifier dans un navigateur ou su
 
 Les voies peuvent se combiner. Une personne qui crée son entreprise peut tester l’idée avec un prototype, prendre une agence pour une date fixe, puis employer des ingénieurs pour porter le produit. Décidez qui contrôle chaque remise ; changer de prestataire ne fait pas fonctionner ce que personne n’a testé.
 
-## Ce que je peux montrer avant un appel {/* #what-i-can-show-before-a-call */}
+## Ce que je peux montrer avant un appel <!-- #what-i-can-show-before-a-call -->
 
 Mes [projets](https://aoneahsan.com/fr/projects) sont la preuve de mon côté de ce choix. [Rent Party](https://aoneahsan.com/fr/projects/com.aoneahsan.rentparty) montre un produit avec des règles, des joueurs simulés et des salons en ligne. La [refonte du portfolio](https://aoneahsan.com/fr/projects/com.aoneahsan.app) raconte le travail derrière ce site. [CallVault](https://aoneahsan.com/fr/projects/com.aoneahsan.callvault) montre une application Android et un tableau de bord web, avec une limite : elle n’est pas sur Google Play.
 
 Ces liens vous permettent d’examiner ce qui a été publié. Ils ne me disent ni le périmètre ni la date de votre projet. Il faudrait d’abord que je vous écoute.
 
-## Envoyez le besoin {/* #send-the-brief */}
+## Envoyez le besoin <!-- #send-the-brief -->
 
 Un court message suffit pour commencer : ce qu’un utilisateur doit pouvoir faire, ce qui existe déjà, les comptes et les données concernés, et l’échéance réelle. [Écrivez-moi](https://aoneahsan.com/fr/contact) si un seul développeur chargé de la construction et de la remise vous convient. Le premier appel est gratuit et dure trente minutes ; je vous dirai si une autre voie convient mieux.
 

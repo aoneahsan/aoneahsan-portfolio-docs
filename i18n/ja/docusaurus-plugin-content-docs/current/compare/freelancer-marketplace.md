@@ -6,19 +6,19 @@ slug: /compare/freelancer-marketplace
 
 作業の終わりがはっきりしていて、承認するまで支払いを預けておきたいなら、マーケットプレイスは便利です。不具合の修正、デザイン済みの1画面、ランディングページなどが向いています。何をもって完了とするかが、依頼文からお互いにわかるようにしてください。
 
-## 見積もれる大きさまで小さくする {/* #make-the-job-small-enough-to-quote */}
+## 見積もれる大きさまで小さくする <!-- #make-the-job-small-enough-to-quote -->
 
 今のページかエラーを見せ、変えたいことを正確に書き、どう確かめるかを伝えます。渡せるファイルと権限も書きます。始める前に何が要るかを、応募者に聞いてください。データや今のコードを推測した提案なら、いちばん低い金額を選ぶ前に、そこをはっきりさせてください。
 
 プロフィールの評価は、以前の依頼主が以前の仕事をどう感じたかです。自分の依頼に近い例を探し、その仕事で決めたことを1つ説明してもらってください。星の数だけを見るより、ずっと多くのことがわかります。
 
-## 支払い保護で守られるもの {/* #understand-what-escrow-covers */}
+## 支払い保護で守られるもの <!-- #understand-what-escrow-covers -->
 
 マーケットプレイスは、支払いを預かり、もめごとを審査できます。コードのレビューも、版の公開も、そのあとのサービスの保守もしません。確認と引き渡しを、約束する成果に入れてください。リポジトリの権限、動かし方、何が変わったかの短いメモです。
 
 Freelancer.com の案内では、固定価格のプロジェクトで相手を選んだとき、依頼主に3%か $3 の高いほうがかかります。時給制のプロジェクトでは、支払いごとに3%です。フリーランスの金額は別です。これは1つのマーケットプレイスが公開している手数料です。<a href="https://www.freelancer.com/feesandcharges" target="_blank" rel="nofollow noopener noreferrer">手数料のページ</a>は2026年11月28日に確認しました。
 
-## 直接頼むほうがよいとき {/* #when-to-use-a-direct-arrangement */}
+## 直接頼むほうがよいとき <!-- #when-to-use-a-direct-arrangement -->
 
 マーケットプレイスの評価を信じてもらう代わりに、私は [ClearHire](https://aoneahsan.com/ja/projects/com.aoneahsan.clearhire) と [LifeWell](https://aoneahsan.com/ja/projects/com.aoneahsan.lifewell) を完成したプロダクトとして見せられます。固定の金額を出す前に、なぜ範囲を決めるのかは、[詳しい比較](https://aoneahsan.com/ja/compare/freelancer-marketplace)に書いています。
 

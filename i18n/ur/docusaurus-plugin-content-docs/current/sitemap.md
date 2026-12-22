@@ -4,7 +4,7 @@ description: "اس رہنما کے تمام کھلے صفحات ایک ہی اس
 slug: /sitemap
 ---
 
-## یہاں سے شروع کریں {/* #start-here */}
+## یہاں سے شروع کریں <!-- #start-here -->
 
 - [Ahsan Mahmood](/)
 - [سافٹ ویئر بنانے کے طریقوں کا موازنہ کریں](/compare)
@@ -12,7 +12,7 @@ slug: /sitemap
 - [Zaions کے جاری پروڈکٹس](/ecosystem/)
 - [ڈویلپر کے بارے میں](/about-developer/)
 
-## پانچ راستے {/* #the-five-routes */}
+## پانچ راستے <!-- #the-five-routes -->
 
 - [ایجنسی](/compare/agency)
 - [کم تجربہ کار ڈویلپر](/compare/inexperienced-developer)
@@ -20,7 +20,7 @@ slug: /sitemap
 - [کسی بڑی مارکیٹ پلیس کا فری لانسر](/compare/freelancer-marketplace)
 - [اپنی ٹیم سے بنوانا](/compare/in-house)
 
-## جاری پروڈکٹس: کہاں سے شروع کریں {/* #released-products-where-to-start */}
+## جاری پروڈکٹس: کہاں سے شروع کریں <!-- #released-products-where-to-start -->
 
 - [AchatAI](/ecosystem/achat/)
 - [CallVault](/ecosystem/callvault/)
@@ -47,7 +47,7 @@ slug: /sitemap
 - [windowsweep](/ecosystem/windowsweep/)
 - [ZTools](/ecosystem/ztools/)
 
-## پروگراموں کے پڑھنے کی فائلیں {/* #machine-readable-files */}
+## پروگراموں کے پڑھنے کی فائلیں <!-- #machine-readable-files -->
 
 - [XML سائٹ میپ](https://docs.aoneahsan.com/sitemap.xml)
 - [RSS فیڈ](https://docs.aoneahsan.com/feed.xml)

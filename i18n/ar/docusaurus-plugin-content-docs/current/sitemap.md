@@ -4,7 +4,7 @@ description: "كل صفحات هذا الدليل العامة على شاشة �
 slug: /sitemap
 ---
 
-## ابدأ من هنا {/* #start-here */}
+## ابدأ من هنا <!-- #start-here -->
 
 - [Ahsan Mahmood](/)
 - [قارن طرق بناء البرمجيات](/compare)
@@ -12,7 +12,7 @@ slug: /sitemap
 - [منتجات Zaions المنشورة](/ecosystem/)
 - [عن المطوّر](/about-developer/)
 
-## خمس طرق {/* #the-five-routes */}
+## خمس طرق <!-- #the-five-routes -->
 
 - [وكالة تطوير](/compare/agency)
 - [مطوّر قليل الخبرة](/compare/inexperienced-developer)
@@ -20,7 +20,7 @@ slug: /sitemap
 - [مستقل من منصة كبيرة](/compare/freelancer-marketplace)
 - [البناء بفريق خاص بك](/compare/in-house)
 
-## المنتجات المنشورة: من أين تبدأ {/* #released-products-where-to-start */}
+## المنتجات المنشورة: من أين تبدأ <!-- #released-products-where-to-start -->
 
 - [AchatAI](/ecosystem/achat/)
 - [CallVault](/ecosystem/callvault/)
@@ -47,7 +47,7 @@ slug: /sitemap
 - [windowsweep](/ecosystem/windowsweep/)
 - [ZTools](/ecosystem/ztools/)
 
-## ملفات تقرؤها البرامج {/* #machine-readable-files */}
+## ملفات تقرؤها البرامج <!-- #machine-readable-files -->
 
 - [خريطة الموقع بصيغة XML](https://docs.aoneahsan.com/sitemap.xml)
 - [موجز RSS](https://docs.aoneahsan.com/feed.xml)

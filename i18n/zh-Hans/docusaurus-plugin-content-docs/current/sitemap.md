@@ -4,7 +4,7 @@ description: "这份指南的所有公开页面都在一个屏幕上：五种委
 slug: /sitemap
 ---
 
-## 从这里开始 {/* #start-here */}
+## 从这里开始 <!-- #start-here -->
 
 - [Ahsan Mahmood](/)
 - [对比做软件的几种方式](/compare)
@@ -12,7 +12,7 @@ slug: /sitemap
 - [Zaions 已发布的产品](/ecosystem/)
 - [关于开发者](/about-developer/)
 
-## 五条路 {/* #the-five-routes */}
+## 五条路 <!-- #the-five-routes -->
 
 - [代理公司](/compare/agency)
 - [经验不足的开发者](/compare/inexperienced-developer)
@@ -20,7 +20,7 @@ slug: /sitemap
 - [大型自由职业平台上的自由职业者](/compare/freelancer-marketplace)
 - [自己团队来做](/compare/in-house)
 
-## 已发布的产品：从哪里开始 {/* #released-products-where-to-start */}
+## 已发布的产品：从哪里开始 <!-- #released-products-where-to-start -->
 
 - [AchatAI](/ecosystem/achat/)
 - [CallVault](/ecosystem/callvault/)
@@ -47,7 +47,7 @@ slug: /sitemap
 - [windowsweep](/ecosystem/windowsweep/)
 - [ZTools](/ecosystem/ztools/)
 
-## 给程序读的文件 {/* #machine-readable-files */}
+## 给程序读的文件 <!-- #machine-readable-files -->
 
 - [XML 网站地图](https://docs.aoneahsan.com/sitemap.xml)
 - [RSS 订阅源](https://docs.aoneahsan.com/feed.xml)

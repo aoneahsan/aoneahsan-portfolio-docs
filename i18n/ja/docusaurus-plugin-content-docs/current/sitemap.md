@@ -4,7 +4,7 @@ description: "このガイドの公開ページを1画面にまとめました�
 slug: /sitemap
 ---
 
-## ここから始める {/* #start-here */}
+## ここから始める <!-- #start-here -->
 
 - [Ahsan Mahmood](/)
 - [ソフトウェアを作る方法を比べる](/compare)
@@ -12,7 +12,7 @@ slug: /sitemap
 - [公開中の Zaions プロダクト](/ecosystem/)
 - [開発者について](/about-developer/)
 
-## 5つの方法 {/* #the-five-routes */}
+## 5つの方法 <!-- #the-five-routes -->
 
 - [制作会社](/compare/agency)
 - [経験の浅い開発者](/compare/inexperienced-developer)
@@ -20,7 +20,7 @@ slug: /sitemap
 - [大手マーケットプレイスのフリーランス](/compare/freelancer-marketplace)
 - [自社で作る](/compare/in-house)
 
-## 公開中のプロダクト：どこから始めるか {/* #released-products-where-to-start */}
+## 公開中のプロダクト：どこから始めるか <!-- #released-products-where-to-start -->
 
 - [AchatAI](/ecosystem/achat/)
 - [CallVault](/ecosystem/callvault/)
@@ -47,7 +47,7 @@ slug: /sitemap
 - [windowsweep](/ecosystem/windowsweep/)
 - [ZTools](/ecosystem/ztools/)
 
-## プログラム向けのファイル {/* #machine-readable-files */}
+## プログラム向けのファイル <!-- #machine-readable-files -->
 
 - [XML サイトマップ](https://docs.aoneahsan.com/sitemap.xml)
 - [RSS フィード](https://docs.aoneahsan.com/feed.xml)
