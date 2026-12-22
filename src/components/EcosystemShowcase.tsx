@@ -40,7 +40,7 @@ export default function EcosystemShowcase(): ReactNode {
 
   return <section className={styles.band} aria-label={text('showcase.title')} onMouseEnter={() => setInteracting(true)} onMouseLeave={() => setInteracting(false)} onFocusCapture={() => setInteracting(true)} onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setInteracting(false); }}>
     <div className="container">
-      <div className={styles.heading}><div><p className={styles.eyebrow}>{text('showcase.eyebrow')}</p><h2>{text('showcase.title')}</h2><p>{text('showcase.lead')}</p></div>
+      <div className={styles.heading}><div><p className={styles.eyebrow}>{text('showcase.eyebrow')}</p><h2 id="more-from-zaions">{text('showcase.title')}</h2><p>{text('showcase.lead')}</p></div>
         <div className={styles.controls}><button type="button" aria-label={text('showcase.previous')} onClick={() => setIndex((current) => (current - 1 + ECOSYSTEM_PRODUCTS.length) % ECOSYSTEM_PRODUCTS.length)}><span className={styles.dir} aria-hidden="true">←</span></button><button type="button" aria-pressed={paused} onClick={() => setPaused((value) => !value)}>{paused ? text('showcase.play') : text('showcase.pause')}</button><button type="button" aria-label={text('showcase.next')} onClick={() => setIndex((current) => (current + 1) % ECOSYSTEM_PRODUCTS.length)}><span className={styles.dir} aria-hidden="true">→</span></button></div>
       </div>
       <div className={styles.track} ref={track}>
