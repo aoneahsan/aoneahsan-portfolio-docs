@@ -21,6 +21,15 @@ Use Node 26.13.1 LTS (`.nvmrc`), Yarn 4, `yarn install --immutable`, `yarn typec
 | Method | Verified the guide pair, current live domain and bounded startup routing |
 | Fleet record | `/home/ahsan/Documents/01-code/docs/tracking/project-context-budget-tracker.json` |
 
+## Ten languages (2026-12-23)
+
+English is the source; the other nine live in `i18n/<code>/`, written by hand (glossary: `../aoneahsan-portfolio/docs/i18n/GLOSSARY.md`), never by a translation service.
+
+- Change an English page, `src/i18n/en.json`, a nav or footer label, or a product's `card` or `question` in `src/data/ecosystem.json` → change all nine in the same commit. `yarn seo:contract` fails on a missing string, page, placeholder or `hreflang`, or a long line left in English.
+- Translated pages keep the English page's line count and its heading anchors: `<!-- #slug -->` in `.md`, `{/* #slug */}` in `.mdx`.
+- The languages are listed in `src/i18n/languages.json`. `yarn build` builds each in its own process, because the search plugin keeps the first language's rules for a whole process; `plugins/locales-finish.mts` then joins them into one `sitemap.xml`.
+- `future.v4.useCssCascadeLayers` stays `false`: with it on, `custom.css` and the site's fonts lose to the theme.
+
 ## Owner-typed exceptions
 
 | Date | His words (verbatim) | Thing | Exception |

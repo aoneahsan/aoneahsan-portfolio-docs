@@ -16,3 +16,17 @@ The main portfolio and current product pages are at https://aoneahsan.com/. The 
 - [All places](https://docs.aoneahsan.com/apps/): every place Ahsan Mahmood's portfolio is published.
 - [aoneahsan.com](https://aoneahsan.com)
 - [Android app on Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.app)
+
+## Languages
+
+Every page is also published in Simplified Chinese, Hindi, Spanish, Arabic, French, Brazilian Portuguese, Russian, Japanese and Urdu, at the same path after a language code:
+
+- [简体中文](https://docs.aoneahsan.com/zh-Hans/)
+- [हिन्दी](https://docs.aoneahsan.com/hi/)
+- [Español](https://docs.aoneahsan.com/es/)
+- [العربية](https://docs.aoneahsan.com/ar/)
+- [Français](https://docs.aoneahsan.com/fr/)
+- [Português (Brasil)](https://docs.aoneahsan.com/pt-BR/)
+- [Русский](https://docs.aoneahsan.com/ru/)
+- [日本語](https://docs.aoneahsan.com/ja/)
+- [اردو](https://docs.aoneahsan.com/ur/)
