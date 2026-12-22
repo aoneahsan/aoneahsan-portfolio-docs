@@ -136,3 +136,10 @@ for u in $(curl -s $D/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//'); do 
 - Every page now exists in ten languages at `/<code>/`, each with its own title, description, feed, `lang`, `dir`, canonical and `hreflang` links.
 - `sitemap.xml` went from 36 to 360 addresses, each listing its ten translations and `x-default`.
 - The site's own fonts and styles apply again: the v4 cascade-layer flag had let the theme override them.
+
+### 2026-12-22 · seo-submit · docs
+
+- IndexNow: 360 new or changed addresses in groups of 100, 200
+- Google sitemap: not sent, no service account
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
