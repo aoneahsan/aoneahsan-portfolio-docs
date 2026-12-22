@@ -1,0 +1,35 @@
+{
+  "link.title.Get Ahsan Mahmood": {
+    "message": "Accéder à Ahsan Mahmood"
+  },
+  "link.title.Guide": {
+    "message": "Guide"
+  },
+  "link.item.label.All places": {
+    "message": "Tous les endroits"
+  },
+  "link.item.label.Compare": {
+    "message": "Comparer"
+  },
+  "link.item.label.Zaions products": {
+    "message": "Produits Zaions"
+  },
+  "link.item.label.Sitemap": {
+    "message": "Plan du site"
+  },
+  "link.item.label.Feed": {
+    "message": "Fil"
+  },
+  "link.item.label.About the developer": {
+    "message": "À propos du développeur"
+  },
+  "link.item.label.Projects": {
+    "message": "Projets"
+  },
+  "link.item.label.Contact": {
+    "message": "Contact"
+  },
+  "copyright": {
+    "message": "Ahsan Mahmood — développé avec amour par l’équipe Zaions"
+  }
+}

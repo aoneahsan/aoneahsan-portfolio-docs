@@ -1,0 +1,365 @@
+{
+  "site.tagline": {
+    "message": "全栈开发者。我会把工作做完；做完的意思是，没有我它也能正常运行。"
+  },
+  "feed.title": {
+    "message": "Ahsan Mahmood：对比指南"
+  },
+  "feed.description": {
+    "message": "五种做软件的途径，和 Ahsan Mahmood 的工作放在一起看。"
+  },
+  "feed.category": {
+    "message": "对比"
+  },
+  "crumb.guide": {
+    "message": "作品集指南"
+  },
+  "crumb.about": {
+    "message": "关于开发者"
+  },
+  "language.label": {
+    "message": "语言"
+  },
+  "showcase.eyebrow": {
+    "message": "已发布的作品"
+  },
+  "showcase.title": {
+    "message": "Zaions 的更多产品"
+  },
+  "showcase.lead": {
+    "message": "可以打开的产品，每个都有自己的故事。"
+  },
+  "showcase.previous": {
+    "message": "上一个产品"
+  },
+  "showcase.play": {
+    "message": "播放"
+  },
+  "showcase.pause": {
+    "message": "暂停"
+  },
+  "showcase.next": {
+    "message": "下一个产品"
+  },
+  "showcase.all": {
+    "message": "Zaions 的全部产品"
+  },
+  "product.details": {
+    "message": "查看详情"
+  },
+  "product.visit": {
+    "message": "打开 {name}"
+  },
+  "ecosystem.title": {
+    "message": "Zaions 已发布的产品"
+  },
+  "ecosystem.description": {
+    "message": "Ahsan Mahmood 和 Zaions 一起做的二十四个产品，每个都附有直接链接、用途和文档的第一页。"
+  },
+  "ecosystem.heading": {
+    "message": "可以打开的作品"
+  },
+  "ecosystem.lead": {
+    "message": "这些是我和 Zaions 一起做的已发布产品。打开产品本身，或者先读从哪里开始。Waylock 仍在测试中，其余的都能打开。"
+  },
+  "ecosystem.how": {
+    "message": "我怎样开发和检查工作"
+  },
+  "ecosystem.find": {
+    "message": "查找产品"
+  },
+  "ecosystem.views": {
+    "message": "产品的显示方式"
+  },
+  "ecosystem.view.grid": {
+    "message": "网格"
+  },
+  "ecosystem.view.list": {
+    "message": "列表"
+  },
+  "ecosystem.view.table": {
+    "message": "表格"
+  },
+  "ecosystem.count": {
+    "message": "显示 {count} 个，共 {total} 个"
+  },
+  "ecosystem.caption": {
+    "message": "Zaions 已发布的产品，核对于 2026 年 12 月 20 日"
+  },
+  "ecosystem.column.product": {
+    "message": "产品"
+  },
+  "ecosystem.column.question": {
+    "message": "问题"
+  },
+  "ecosystem.column.open": {
+    "message": "打开"
+  },
+  "ecosystem.none": {
+    "message": "没有符合这次搜索的产品。清空搜索框即可看到全部。"
+  },
+  "ecosystem.zaions": {
+    "message": "Zaions 网站"
+  },
+  "ecosystem.team": {
+    "message": "{link}：认识产品背后的团队。"
+  },
+  "platform.web.title": {
+    "message": "我的网站"
+  },
+  "platform.web.text": {
+    "message": "我发布过的项目、我现在怎么工作，以及怎样联系我。"
+  },
+  "platform.web.cta": {
+    "message": "打开 aoneahsan.com"
+  },
+  "platform.android.title": {
+    "message": "Android 应用"
+  },
+  "platform.android.text": {
+    "message": "同样的作品集，装在您的手机里。"
+  },
+  "platform.android.cta": {
+    "message": "在 Google Play 获取"
+  },
+  "platform.docs.title": {
+    "message": "这些页面"
+  },
+  "platform.docs.text": {
+    "message": "更长的内容：我怎么工作，和其他委托开发的方式相比又如何。"
+  },
+  "platform.docs.cta": {
+    "message": "阅读"
+  },
+  "platform.here": {
+    "message": "您正在这里阅读"
+  },
+  "apps.title": {
+    "message": "在 Web 和 Android 上找到 Ahsan Mahmood"
+  },
+  "apps.description": {
+    "message": "Ahsan Mahmood 发布作品的所有地方：网站 aoneahsan.com、Google Play 上的同一作品集 Android 应用，以及这份更长的指南。"
+  },
+  "apps.lead": {
+    "message": "我的网站、装着同一作品集的 Android 应用，还有这些更长的页面。"
+  },
+  "product.achat.card": {
+    "message": "AchatAI 是 Web 和 Android 上的聊天应用，用用户名登录，还有任何人都能凭链接进入的房间，只需要显示名称，不需要账户。"
+  },
+  "product.achat.question": {
+    "message": "不给出电话号码，怎样聊天？"
+  },
+  "product.callvault.card": {
+    "message": "CallVault 是一款 Android 应用，录下手机允许它听到的通话，存放在设备上，并帮您日后按姓名或备注找到。"
+  },
+  "product.callvault.question": {
+    "message": "通话录音什么时候会离开手机？"
+  },
+  "product.capacitor-auth-manager.card": {
+    "message": "Capacitor Auth Manager 是一个 npm 包，让 Web、Android 和 iOS 上的 Google 登录只用一次调用；也支持其他登录方式，不需要 Firebase。"
+  },
+  "product.capacitor-auth-manager.question": {
+    "message": "三个平台应该共用多少登录代码？"
+  },
+  "product.clearhire.card": {
+    "message": "ClearHire 用个人资料生成简历，并让以前雇主经过验证的账户确认职位和日期，这样谁都不必只听一面之词。"
+  },
+  "product.clearhire.question": {
+    "message": "一份简历背后可以有什么证明？"
+  },
+  "product.eatthis.card": {
+    "message": "Eat This 告诉您为了某种营养素、某种感受或一天中的某个时段该吃什么，并按平常的一份排序，而不是按每百克。"
+  },
+  "product.eatthis.question": {
+    "message": "一份食物到底带来什么？"
+  },
+  "product.empora.card": {
+    "message": "Empora 是一款 WordPress 插件，装一次就给 WooCommerce 商店带来原本要靠一打插件才有的功能，每一项都有自己的开关。"
+  },
+  "product.empora.question": {
+    "message": "商店能只装一个插件，而不打开所有模块吗？"
+  },
+  "product.habitforge.card": {
+    "message": "HabitForge 把每个习惯画成一根绳子：每次打卡都会变粗，漏掉的那天会散开，而不是连续天数一下归零。"
+  },
+  "product.habitforge.question": {
+    "message": "连续记录中断时，习惯的历史显示什么？"
+  },
+  "product.labflow.card": {
+    "message": "LabFlow 是给实验室用的软件，跟踪患者的样本，从下单到发布结果，每个结果都由第二个人批准。"
+  },
+  "product.labflow.question": {
+    "message": "化验结果什么时候可以离开流程？"
+  },
+  "product.lifewell.card": {
+    "message": "LifeWell 保存一个人的私人生活记录：健康数据、用药、情绪、家人、回忆和目标，在 Web 和 Android 上都能用。"
+  },
+  "product.lifewell.question": {
+    "message": "哪些健康记录应该放在一起？"
+  },
+  "product.linux-cleanup.card": {
+    "message": "linux-cleanup 是 Linux 的终端和桌面程序：显示哪些缓存和日志占用磁盘，先试运行清理，再按您的指令删除。"
+  },
+  "product.linux-cleanup.question": {
+    "message": "清理工具在删除之前能显示什么？"
+  },
+  "product.macleanup.card": {
+    "message": "macleanup 是 macOS 的终端和桌面清理工具：缓存、日志和旧的构建残留分成带编号的部分，您可以逐个运行。"
+  },
+  "product.macleanup.question": {
+    "message": "维护工具应该避开哪些文件夹？"
+  },
+  "product.native-update.card": {
+    "message": "Native Update 把 Capacitor 应用 Web 部分的修复签名后，直接送到装有应用的手机上，不必再等一次商店审核。"
+  },
+  "product.native-update.question": {
+    "message": "商店审核期间，应用的哪些改动可以发布？"
+  },
+  "product.netcage.card": {
+    "message": "NetCage 是一款 Android 应用，按您选定的应用阻断 Wi-Fi 或移动数据，可以手动或按时间表，手机其余部分照常联网。"
+  },
+  "product.netcage.question": {
+    "message": "应用能断网，而手机不断网吗？"
+  },
+  "product.pregnancypal.card": {
+    "message": "PregnancyPal 是 Web 和 Android 上的孕期日记，把每日记录、胎动计数、用药和要问医生的问题，都放在一个私密的地方。"
+  },
+  "product.pregnancypal.question": {
+    "message": "孕期的记录怎样带到产检？"
+  },
+  "product.rentparty.card": {
+    "message": "Rent Party 是买卖地产的桌面游戏，两到八人参加：共用一部手机、对战电脑玩家，或者凭链接和朋友在线玩。"
+  },
+  "product.rentparty.question": {
+    "message": "地产游戏怎样记住您停在哪里？"
+  },
+  "product.slackvault.card": {
+    "message": "SlackVault 把您还能看到的 Slack 消息和文件复制到您团队的存储里，以后可以搜索，也可以导出。"
+  },
+  "product.slackvault.question": {
+    "message": "团队需要自己的副本时，Slack 的历史去了哪里？"
+  },
+  "product.smsapp.card": {
+    "message": "SMS App 用您的 Android 手机和 SIM 卡把一条消息发给很多人。在浏览器里写一次，检查总数，然后开始发送。"
+  },
+  "product.smsapp.question": {
+    "message": "定时短信到底从哪里发出？"
+  },
+  "product.strata-storage.card": {
+    "message": "Strata Storage 是一个 npm 包，用一个 API 管理浏览器存储、SQLite、文件和手机的安全存储，没有自己的依赖。"
+  },
+  "product.strata-storage.question": {
+    "message": "应用从 Web 变成原生时，什么保持不变？"
+  },
+  "product.tilawah.card": {
+    "message": "Tilawah 用视频课程教授 Tajweed 和 Tafseer，进度由您掌握；也有可以在线预约的一对一直播课。"
+  },
+  "product.tilawah.question": {
+    "message": "学习者怎样回到一节诵读课？"
+  },
+  "product.trizlink.card": {
+    "message": "Trizlink 是给创作者、营销人员和小团队用的链接平台：短链接、个人主页、二维码和点击报告都在一起。"
+  },
+  "product.trizlink.question": {
+    "message": "短链接分享出去之后会发生什么？"
+  },
+  "product.video-controls-plus.card": {
+    "message": "Video Controls Plus 是浏览器扩展程序，可以循环片段、逐帧移动、放大轻微的声音，并改变您正在看的视频的速度。"
+  },
+  "product.video-controls-plus.question": {
+    "message": "除了按播放，观众还能做什么？"
+  },
+  "product.waylock.card": {
+    "message": "Waylock 是 Android 上的路线规划应用，仍在测试中。它的想法是：固定的站点不动，由应用重新排列其他站点。"
+  },
+  "product.waylock.question": {
+    "message": "如果有一站必须留在原位呢？"
+  },
+  "product.windowsweep.card": {
+    "message": "windowsweep 分三步清理 Windows 电脑上的缓存和残留：分析只做测量，试运行列出每个路径，然后才正式清理。"
+  },
+  "product.windowsweep.question": {
+    "message": "Windows 清理报告应该告诉您什么？"
+  },
+  "product.ztools.card": {
+    "message": "ZTools 是一套可搜索的在线工具，用来做两分钟就能完成的事：调整照片大小、转换文件、查看 JSON、制作二维码。"
+  },
+  "product.ztools.question": {
+    "message": "一次性的开发者工具该放在哪里？"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "没有结果"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "查看全部结果"
+  },
+  "theme.SearchBar.label": {
+    "message": "搜索"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "“{query}”的搜索结果"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "搜索这份指南"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "找到 {count} 个页面"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "没有找到页面"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "（在新标签页中打开）"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "主导航"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "回到顶部"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "收起“{label}”"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "展开“{label}”"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "这个页面出错了。"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "重试"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "切换深色和浅色模式（当前为{mode}）"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "深色模式"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "浅色模式"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "跟随系统"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "指南目录"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "关闭导航栏"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "打开或关闭导航栏"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "首页"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "页面路径"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "收起菜单"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "展开菜单"
+  }
+}

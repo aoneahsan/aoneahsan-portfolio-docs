@@ -1,0 +1,35 @@
+{
+  "link.title.Get Ahsan Mahmood": {
+    "message": "Ahsan Mahmood कहाँ मिलेंगे"
+  },
+  "link.title.Guide": {
+    "message": "गाइड"
+  },
+  "link.item.label.All places": {
+    "message": "सारी जगहें"
+  },
+  "link.item.label.Compare": {
+    "message": "तुलना"
+  },
+  "link.item.label.Zaions products": {
+    "message": "Zaions के प्रोडक्ट"
+  },
+  "link.item.label.Sitemap": {
+    "message": "साइटमैप"
+  },
+  "link.item.label.Feed": {
+    "message": "फ़ीड"
+  },
+  "link.item.label.About the developer": {
+    "message": "डेवलपर के बारे में"
+  },
+  "link.item.label.Projects": {
+    "message": "प्रोजेक्ट"
+  },
+  "link.item.label.Contact": {
+    "message": "संपर्क"
+  },
+  "copyright": {
+    "message": "Ahsan Mahmood — Zaions टीम ने प्यार से बनाया"
+  }
+}

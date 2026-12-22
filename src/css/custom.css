@@ -53,10 +53,59 @@ html[data-theme='dark'] {
 .navbar__brand { min-width: 0; }
 .navbar { border-bottom: 1px solid rgba(241, 150, 0, .16); }
 .theme-doc-sidebar-item-link-level-1.menu__list-item-collapsible--active,
-.menu__link--active { border-left: 3px solid var(--ifm-color-primary); }
+.menu__link--active { border-inline-start: 3px solid var(--ifm-color-primary); }
 .table-wrapper, table { max-width: 100%; overflow-x: auto; }
 .markdown h1, .markdown h2 { letter-spacing: -.025em; }
 .markdown h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.05; }
 .markdown { max-width: 780px; }
 .markdown :is(p, li) { --ifm-link-decoration: underline; }
 @media (max-width: 996px) { .navbar-sidebar { z-index: 20; } }
+
+/* The bar: one line in every language. Projects and Contact are in the footer and the phone menu too, so they give way. */
+.navbar__item, .navbar__link { white-space: nowrap; }
+@media (min-width: 997px) and (max-width: 1379px) {
+  .navbar__inner .navbar-roomy { display: none; }
+  .navbar__search-input { width: 9.5rem; }
+}
+@media (min-width: 997px) and (max-width: 1199px) {
+  .navbar-search kbd { display: none; }
+  .navbar__inner .navbar__item { padding-inline: .5rem; }
+}
+/* On a phone the search is an icon beside the globe, and covers the bar only while someone types. */
+.navbar-search .navbar__search-input { background-image: none; }
+@media (max-width: 996px) {
+  .navbar__items--right > div:has(> .navbar-search) { position: static; }
+  .navbar-search > div { margin-inline-start: .25rem; }
+  .navbar__items--right > div:has(> .navbar-search input:focus) { position: absolute; inset-inline: auto var(--ifm-navbar-padding-horizontal); z-index: 2; background: var(--ifm-navbar-background-color); }
+}
+@media (max-width: 576px) {
+  .navbar-search .navbar__search-input { height: 44px; }
+  .navbar-search .navbar__search-input:not(:focus) { width: 44px; padding: 0; color: transparent; }
+  .navbar-search .navbar__search-input:not(:focus)::placeholder { color: transparent; }
+}
+/* A Latin product name inside a link stays inside it when two links sit side by side. */
+html[dir='rtl'] a { unicode-bidi: isolate; }
+html[dir='rtl'] .navbar-search .navbar__search-input { direction: rtl; }
+html[dir='rtl'] .navbar-search .navbar__search > svg { left: auto; right: .75rem; }
+
+/* The footer's last line: the language button, then the credit. */
+.footer-last { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; text-align: start; }
+
+/* What a language changes: its letters come from its own Noto face, product names stay in the site's. */
+html[lang='zh-Hans'] { --ifm-font-family-base: 'Public Sans', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; --ifm-heading-font-family: 'Bricolage Grotesque', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+html[lang='hi'] { --ifm-font-family-base: 'Public Sans', 'Noto Sans Devanagari', sans-serif; --ifm-heading-font-family: 'Bricolage Grotesque', 'Noto Sans Devanagari', sans-serif; }
+html[lang='ar'] { --ifm-font-family-base: 'Public Sans', 'Noto Sans Arabic', sans-serif; --ifm-heading-font-family: 'Bricolage Grotesque', 'Noto Sans Arabic', sans-serif; }
+html[lang='ja'] { --ifm-font-family-base: 'Public Sans', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; --ifm-heading-font-family: 'Bricolage Grotesque', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
+html[lang='ru'] { --ifm-font-family-base: 'Public Sans', 'Noto Sans', sans-serif; --ifm-heading-font-family: 'Bricolage Grotesque', 'Noto Sans', sans-serif; }
+html[lang='ur'] { --ifm-font-family-base: 'Public Sans', 'Noto Nastaliq Urdu', serif; --ifm-heading-font-family: 'Bricolage Grotesque', 'Noto Nastaliq Urdu', serif; }
+
+/* Joined letters come apart when spaced, and taller scripts need taller lines. */
+html:is([lang='ar'], [lang='ur'], [lang='hi']) * { letter-spacing: normal !important; }
+html:is([lang='zh-Hans'], [lang='ja'], [lang='ar'], [lang='hi']) { --ifm-line-height-base: 1.8; --ifm-heading-line-height: 1.45; }
+html:is([lang='zh-Hans'], [lang='ja'], [lang='ar'], [lang='hi']) .markdown h1 { line-height: 1.35; }
+html:is([lang='zh-Hans'], [lang='ja']) { line-break: strict; }
+html[lang='ur'] { --ifm-line-height-base: 2.15; --ifm-heading-line-height: 1.9; }
+html[lang='ur'] .markdown h1 { font-size: clamp(1.9rem, 5vw, 3.2rem); line-height: 1.85; }
+html[lang='ur'] :is(.menu__link, .navbar__link, .navbar__item, .dropdown__link, .table-of-contents__link, .breadcrumbs__link, .footer__title, .footer__link-item, button, summary, p, li, td, th, label) { line-height: 2; }
+html[lang='ur'] :is(h1, h2, h3, h4) { line-height: 1.9 !important; }
+html[lang='ru'] :is(h1, h2, h3, p, li) { hyphens: auto; overflow-wrap: break-word; }

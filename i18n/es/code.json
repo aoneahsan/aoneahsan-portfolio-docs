@@ -1,0 +1,365 @@
+{
+  "site.tagline": {
+    "message": "Desarrollador full-stack. Termino lo que empiezo, y terminar significa que funciona sin mí."
+  },
+  "feed.title": {
+    "message": "Ahsan Mahmood: guía de comparación"
+  },
+  "feed.description": {
+    "message": "Cinco caminos para crear software, contrastados con el trabajo de Ahsan Mahmood."
+  },
+  "feed.category": {
+    "message": "Comparación"
+  },
+  "crumb.guide": {
+    "message": "Guía del portafolio"
+  },
+  "crumb.about": {
+    "message": "Acerca del desarrollador"
+  },
+  "language.label": {
+    "message": "Idioma"
+  },
+  "showcase.eyebrow": {
+    "message": "Trabajo publicado"
+  },
+  "showcase.title": {
+    "message": "Más de Zaions"
+  },
+  "showcase.lead": {
+    "message": "Productos que puedes abrir, cada uno con su propia historia."
+  },
+  "showcase.previous": {
+    "message": "Producto anterior"
+  },
+  "showcase.play": {
+    "message": "Reproducir"
+  },
+  "showcase.pause": {
+    "message": "Pausar"
+  },
+  "showcase.next": {
+    "message": "Producto siguiente"
+  },
+  "showcase.all": {
+    "message": "Ver todos los productos de Zaions"
+  },
+  "product.details": {
+    "message": "Detalles"
+  },
+  "product.visit": {
+    "message": "Visitar {name}"
+  },
+  "ecosystem.title": {
+    "message": "Productos publicados de Zaions"
+  },
+  "ecosystem.description": {
+    "message": "Los veinticuatro productos que Ahsan Mahmood ha creado con Zaions, cada uno con su enlace directo, para qué sirve y qué página de su documentación abrir primero."
+  },
+  "ecosystem.heading": {
+    "message": "Trabajo que puedes abrir"
+  },
+  "ecosystem.lead": {
+    "message": "Estos son productos publicados en los que he trabajado con Zaions. Abre el producto o lee por dónde empezar con él. Waylock sigue en pruebas; los demás ya están disponibles."
+  },
+  "ecosystem.how": {
+    "message": "Cómo construyo y reviso el trabajo"
+  },
+  "ecosystem.find": {
+    "message": "Buscar un producto"
+  },
+  "ecosystem.views": {
+    "message": "Mostrar los productos"
+  },
+  "ecosystem.view.grid": {
+    "message": "cuadrícula"
+  },
+  "ecosystem.view.list": {
+    "message": "lista"
+  },
+  "ecosystem.view.table": {
+    "message": "tabla"
+  },
+  "ecosystem.count": {
+    "message": "{count} de {total} productos"
+  },
+  "ecosystem.caption": {
+    "message": "Productos publicados de Zaions, revisados el 20 de diciembre de 2026"
+  },
+  "ecosystem.column.product": {
+    "message": "Producto"
+  },
+  "ecosystem.column.question": {
+    "message": "Pregunta"
+  },
+  "ecosystem.column.open": {
+    "message": "Abrir"
+  },
+  "ecosystem.none": {
+    "message": "Ningún producto coincide con esa búsqueda. Borra el campo para verlos todos."
+  },
+  "ecosystem.zaions": {
+    "message": "Visita Zaions"
+  },
+  "ecosystem.team": {
+    "message": "{link} para conocer al equipo que está detrás."
+  },
+  "platform.web.title": {
+    "message": "Mi sitio web"
+  },
+  "platform.web.text": {
+    "message": "Los proyectos que he publicado, cómo trabajo ahora y cómo contactarme."
+  },
+  "platform.web.cta": {
+    "message": "Abrir aoneahsan.com"
+  },
+  "platform.android.title": {
+    "message": "La aplicación de Android"
+  },
+  "platform.android.text": {
+    "message": "El mismo portafolio en tu teléfono."
+  },
+  "platform.android.cta": {
+    "message": "Consíguela en Google Play"
+  },
+  "platform.docs.title": {
+    "message": "Estas páginas"
+  },
+  "platform.docs.text": {
+    "message": "Los textos más largos: cómo trabajo y cómo me comparo con las otras formas de encargar software."
+  },
+  "platform.docs.cta": {
+    "message": "Leerlas"
+  },
+  "platform.here": {
+    "message": "Las estás leyendo"
+  },
+  "apps.title": {
+    "message": "Ahsan Mahmood en la web y en Android"
+  },
+  "apps.description": {
+    "message": "Todos los lugares donde Ahsan Mahmood publica su trabajo: el sitio aoneahsan.com, el mismo portafolio como aplicación de Android en Google Play y esta guía más larga."
+  },
+  "apps.lead": {
+    "message": "Mi sitio web, el mismo portafolio como aplicación de Android y estas páginas más largas."
+  },
+  "product.achat.card": {
+    "message": "AchatAI es un mensajero para la web y Android al que te unes con un nombre de usuario, con salas a las que cualquiera entra desde un enlace con solo un nombre visible y sin cuenta."
+  },
+  "product.achat.question": {
+    "message": "¿Cómo puede conectarse la gente sin compartir un número de teléfono?"
+  },
+  "product.callvault.card": {
+    "message": "CallVault es una aplicación de Android que graba las llamadas que tu teléfono le permite oír, las guarda en el dispositivo y te ayuda a encontrarlas después por nombre o nota."
+  },
+  "product.callvault.question": {
+    "message": "¿Cuándo sale del teléfono la grabación de una llamada?"
+  },
+  "product.capacitor-auth-manager.card": {
+    "message": "Capacitor Auth Manager es un paquete npm que pone el inicio de sesión con Google en la web, Android e iOS detrás de una sola llamada, con otros proveedores y sin Firebase."
+  },
+  "product.capacitor-auth-manager.question": {
+    "message": "¿Cuánto código de inicio de sesión deberían compartir tres plataformas?"
+  },
+  "product.clearhire.card": {
+    "message": "ClearHire crea un currículum a partir de un perfil y deja que la cuenta verificada de un empleador anterior confirme el puesto y sus fechas, para que nadie dependa de tu palabra."
+  },
+  "product.clearhire.question": {
+    "message": "¿Qué pruebas puede haber detrás de un currículum?"
+  },
+  "product.eatthis.card": {
+    "message": "Eat This responde qué comer según un nutriente, una sensación o la hora del día, y ordena cada respuesta por una porción normal, no por cien gramos."
+  },
+  "product.eatthis.question": {
+    "message": "¿Qué aporta realmente una porción?"
+  },
+  "product.empora.card": {
+    "message": "Empora es un plugin de WordPress que da a una tienda WooCommerce una sola instalación para funciones que de otro modo sumaría con una docena de plugins, cada una activable por separado."
+  },
+  "product.empora.question": {
+    "message": "¿Puede una tienda instalar un solo plugin sin adoptar todos los módulos?"
+  },
+  "product.habitforge.card": {
+    "message": "HabitForge muestra cada hábito como una cuerda que engrosa con cada registro y se deshilacha donde faltaste un día, en vez de una racha que cae a cero."
+  },
+  "product.habitforge.question": {
+    "message": "¿Qué muestra el historial de un hábito cuando se rompe una racha?"
+  },
+  "product.labflow.card": {
+    "message": "LabFlow es un software de laboratorio que sigue la muestra de un paciente desde la orden hasta el resultado publicado, con una segunda persona que aprueba cada resultado."
+  },
+  "product.labflow.question": {
+    "message": "¿Cuándo está listo un resultado de laboratorio para salir del proceso?"
+  },
+  "product.lifewell.card": {
+    "message": "LifeWell guarda el registro privado de la vida de una persona: mediciones de salud, medicamentos, ánimo, familia, recuerdos y planes, en la web y en Android."
+  },
+  "product.lifewell.question": {
+    "message": "¿Qué notas de salud deben ir juntas?"
+  },
+  "product.linux-cleanup.card": {
+    "message": "linux-cleanup es una herramienta de terminal y escritorio para Linux que muestra qué cachés y registros ocupan espacio, ensaya la limpieza y los borra cuando lo pides."
+  },
+  "product.linux-cleanup.question": {
+    "message": "¿Qué puede mostrar una herramienta de limpieza antes de borrar?"
+  },
+  "product.macleanup.card": {
+    "message": "macleanup es un limpiador de terminal y escritorio para macOS que separa cachés, registros y compilaciones viejas en secciones numeradas, para que ejecutes una por una."
+  },
+  "product.macleanup.question": {
+    "message": "¿Qué carpetas debería rechazar una herramienta de mantenimiento?"
+  },
+  "product.native-update.card": {
+    "message": "Native Update envía una corrección firmada de la parte web de una aplicación Capacitor directamente a los teléfonos que la tienen, sin esperar otra revisión de la tienda."
+  },
+  "product.native-update.question": {
+    "message": "¿Qué cambios de una app pueden publicarse mientras la tienda revisa?"
+  },
+  "product.netcage.card": {
+    "message": "NetCage es una aplicación de Android que bloquea el Wi-Fi o los datos móviles en las aplicaciones que elijas, a mano o con horario, mientras el resto del teléfono sigue conectado."
+  },
+  "product.netcage.question": {
+    "message": "¿Puede una app quedarse sin conexión sin desconectar el teléfono?"
+  },
+  "product.pregnancypal.card": {
+    "message": "PregnancyPal es un diario de embarazo para la web y Android que guarda notas diarias, conteo de patadas, medicamentos y preguntas para el médico en un solo lugar privado."
+  },
+  "product.pregnancypal.question": {
+    "message": "¿Cómo llegan las notas del embarazo a una cita médica?"
+  },
+  "product.rentparty.card": {
+    "message": "Rent Party es un juego de mesa de compra de propiedades para dos a ocho personas en un mismo teléfono, contra personajes de la computadora o en línea con amigos por enlace."
+  },
+  "product.rentparty.question": {
+    "message": "¿Cómo conserva su lugar un juego de propiedades entre una sesión y otra?"
+  },
+  "product.slackvault.card": {
+    "message": "SlackVault copia los mensajes y archivos de Slack que aún puedes ver a un almacenamiento propiedad de tu equipo, para buscarlos y exportarlos cuando los necesites."
+  },
+  "product.slackvault.question": {
+    "message": "¿A dónde va una conversación de Slack si el equipo quiere su propia copia?"
+  },
+  "product.smsapp.card": {
+    "message": "SMS App envía un texto a muchas personas desde tu propio teléfono Android y tu SIM. Lo escribes una vez en el navegador, revisas el total y autorizas el envío."
+  },
+  "product.smsapp.question": {
+    "message": "¿Desde dónde sale realmente un SMS programado?"
+  },
+  "product.strata-storage.card": {
+    "message": "Strata Storage es un paquete npm con una sola API para el almacenamiento del navegador, SQLite, los archivos y el almacén seguro del teléfono, sin dependencias propias."
+  },
+  "product.strata-storage.question": {
+    "message": "¿Qué se mantiene igual cuando una app pasa de la web a nativa?"
+  },
+  "product.tilawah.card": {
+    "message": "Tilawah enseña Tajweed y Tafseer con cursos grabados en video que tomas a tu ritmo, y sesiones en vivo de uno a uno que puedes reservar en línea con un profesor."
+  },
+  "product.tilawah.question": {
+    "message": "¿Cómo vuelve un estudiante a una lección de recitación?"
+  },
+  "product.trizlink.card": {
+    "message": "Trizlink es una plataforma de gestión de enlaces para creadores, profesionales de marketing y equipos pequeños: enlaces cortos, páginas de biografía, códigos QR e informes de clics."
+  },
+  "product.trizlink.question": {
+    "message": "¿Qué ocurre después de compartir un enlace corto?"
+  },
+  "product.video-controls-plus.card": {
+    "message": "Video Controls Plus es una extensión de navegador que repite un fragmento, avanza cuadro por cuadro, sube el sonido bajo y cambia la velocidad de los videos que ya ves."
+  },
+  "product.video-controls-plus.question": {
+    "message": "¿Qué puede hacer quien mira un video, además de reproducirlo?"
+  },
+  "product.waylock.card": {
+    "message": "Waylock es un planificador de rutas para Android en pruebas, basado en una idea: las paradas que fijas se quedan donde las pusiste mientras la app reordena las demás."
+  },
+  "product.waylock.question": {
+    "message": "¿Y si una parada tiene que quedarse donde está?"
+  },
+  "product.windowsweep.card": {
+    "message": "windowsweep limpia cachés y restos de una PC con Windows en tres pasos: un análisis que solo mide, un ensayo que muestra cada ruta y, después, la ejecución real."
+  },
+  "product.windowsweep.question": {
+    "message": "¿Qué debería decirte el informe de una limpieza de Windows?"
+  },
+  "product.ztools.card": {
+    "message": "ZTools es una colección con buscador de herramientas en línea para tareas de dos minutos: cambiar el tamaño de una foto, convertir un archivo, leer JSON o crear un código QR."
+  },
+  "product.ztools.question": {
+    "message": "¿Dónde debería vivir una herramienta de un solo uso para desarrolladores?"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Sin resultados"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Ver todos los resultados"
+  },
+  "theme.SearchBar.label": {
+    "message": "Buscar"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Resultados de “{query}”"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Buscar en la guía"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count} página encontrada|{count} páginas encontradas"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "No se encontró ninguna página"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(se abre en una pestaña nueva)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Principal"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Volver arriba"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Contraer “{label}”"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Desplegar “{label}”"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Esta página falló."
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Intentar de nuevo"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Cambiar entre modo oscuro y claro (ahora: {mode})"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "modo oscuro"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "modo claro"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "modo del sistema"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Índice de la guía"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Cerrar la navegación"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Abrir o cerrar la navegación"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Inicio"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Ruta de la página"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Contraer el menú"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Desplegar el menú"
+  }
+}

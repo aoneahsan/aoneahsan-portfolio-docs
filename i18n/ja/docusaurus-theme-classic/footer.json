@@ -1,0 +1,35 @@
+{
+  "link.title.Get Ahsan Mahmood": {
+    "message": "Ahsan Mahmood を見る"
+  },
+  "link.title.Guide": {
+    "message": "ガイド"
+  },
+  "link.item.label.All places": {
+    "message": "すべての場所"
+  },
+  "link.item.label.Compare": {
+    "message": "比較"
+  },
+  "link.item.label.Zaions products": {
+    "message": "Zaions プロダクト"
+  },
+  "link.item.label.Sitemap": {
+    "message": "サイトマップ"
+  },
+  "link.item.label.Feed": {
+    "message": "フィード"
+  },
+  "link.item.label.About the developer": {
+    "message": "開発者について"
+  },
+  "link.item.label.Projects": {
+    "message": "プロジェクト"
+  },
+  "link.item.label.Contact": {
+    "message": "お問い合わせ"
+  },
+  "copyright": {
+    "message": "Ahsan Mahmood：Zaions チームが心を込めて開発"
+  }
+}

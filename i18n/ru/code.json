@@ -1,0 +1,365 @@
+{
+  "site.tagline": {
+    "message": "Full-stack разработчик. Я довожу дело до конца, а конец — это когда всё работает без меня."
+  },
+  "feed.title": {
+    "message": "Ahsan Mahmood: руководство по сравнению"
+  },
+  "feed.description": {
+    "message": "Пять путей создания программ рядом с работой, которую делает Ahsan Mahmood."
+  },
+  "feed.category": {
+    "message": "Сравнение"
+  },
+  "crumb.guide": {
+    "message": "Руководство по портфолио"
+  },
+  "crumb.about": {
+    "message": "О разработчике"
+  },
+  "language.label": {
+    "message": "Язык"
+  },
+  "showcase.eyebrow": {
+    "message": "Выпущенная работа"
+  },
+  "showcase.title": {
+    "message": "Другие продукты Zaions"
+  },
+  "showcase.lead": {
+    "message": "Продукты, которые можно открыть, у каждого своя история."
+  },
+  "showcase.previous": {
+    "message": "Предыдущий продукт"
+  },
+  "showcase.play": {
+    "message": "Запустить"
+  },
+  "showcase.pause": {
+    "message": "Приостановить"
+  },
+  "showcase.next": {
+    "message": "Следующий продукт"
+  },
+  "showcase.all": {
+    "message": "Все продукты Zaions"
+  },
+  "product.details": {
+    "message": "Подробнее"
+  },
+  "product.visit": {
+    "message": "Открыть {name}"
+  },
+  "ecosystem.title": {
+    "message": "Выпущенные продукты Zaions"
+  },
+  "ecosystem.description": {
+    "message": "Двадцать четыре продукта, которые Ahsan Mahmood создал вместе с Zaions: прямая ссылка, назначение и первая страница документации для каждого."
+  },
+  "ecosystem.heading": {
+    "message": "Работа, которую можно открыть"
+  },
+  "ecosystem.lead": {
+    "message": "Это выпущенные продукты, над которыми я работал вместе с Zaions. Откройте сам продукт или прочитайте, с чего начать. Waylock ещё в тестировании; остальные уже доступны."
+  },
+  "ecosystem.how": {
+    "message": "Как я создаю и проверяю работу"
+  },
+  "ecosystem.find": {
+    "message": "Найти продукт"
+  },
+  "ecosystem.views": {
+    "message": "Показать продукты"
+  },
+  "ecosystem.view.grid": {
+    "message": "сетка"
+  },
+  "ecosystem.view.list": {
+    "message": "список"
+  },
+  "ecosystem.view.table": {
+    "message": "таблица"
+  },
+  "ecosystem.count": {
+    "message": "Показано: {count} из {total}"
+  },
+  "ecosystem.caption": {
+    "message": "Выпущенные продукты Zaions, проверено 20 декабря 2026 года"
+  },
+  "ecosystem.column.product": {
+    "message": "Продукт"
+  },
+  "ecosystem.column.question": {
+    "message": "Вопрос"
+  },
+  "ecosystem.column.open": {
+    "message": "Открыть"
+  },
+  "ecosystem.none": {
+    "message": "По этому запросу продуктов нет. Очистите поле, чтобы увидеть все."
+  },
+  "ecosystem.zaions": {
+    "message": "Сайт Zaions"
+  },
+  "ecosystem.team": {
+    "message": "{link}: познакомьтесь с командой, которая стоит за продуктами."
+  },
+  "platform.web.title": {
+    "message": "Мой сайт"
+  },
+  "platform.web.text": {
+    "message": "Выпущенные мной проекты, как я работаю сейчас и как со мной связаться."
+  },
+  "platform.web.cta": {
+    "message": "Открыть aoneahsan.com"
+  },
+  "platform.android.title": {
+    "message": "Приложение для Android"
+  },
+  "platform.android.text": {
+    "message": "То же портфолио в вашем телефоне."
+  },
+  "platform.android.cta": {
+    "message": "Скачать в Google Play"
+  },
+  "platform.docs.title": {
+    "message": "Эти страницы"
+  },
+  "platform.docs.text": {
+    "message": "Тексты подлиннее: как я работаю и чем отличаюсь от других способов заказать разработку."
+  },
+  "platform.docs.cta": {
+    "message": "Читать"
+  },
+  "platform.here": {
+    "message": "Вы их читаете"
+  },
+  "apps.title": {
+    "message": "Ahsan Mahmood в вебе и на Android"
+  },
+  "apps.description": {
+    "message": "Все места, где Ahsan Mahmood публикует работу: сайт aoneahsan.com, то же портфолио в приложении для Android в Google Play и это подробное руководство."
+  },
+  "apps.lead": {
+    "message": "Мой сайт, то же портфолио в приложении для Android и эти страницы подлиннее."
+  },
+  "product.achat.card": {
+    "message": "AchatAI — мессенджер для веба и Android, куда входят по имени пользователя, с комнатами, в которые любой попадает по ссылке: только отображаемое имя, без аккаунта."
+  },
+  "product.achat.question": {
+    "message": "Как общаться, не давая номер телефона?"
+  },
+  "product.callvault.card": {
+    "message": "CallVault — приложение для Android, которое записывает звонки, доступные ему на телефоне, хранит их на устройстве и помогает потом найти по имени или заметке."
+  },
+  "product.callvault.question": {
+    "message": "Когда запись звонка покидает телефон?"
+  },
+  "product.capacitor-auth-manager.card": {
+    "message": "Capacitor Auth Manager — npm-пакет, который сводит вход через Google в вебе, на Android и iOS к одному вызову; есть и другие провайдеры, Firebase не нужен."
+  },
+  "product.capacitor-auth-manager.question": {
+    "message": "Сколько кода входа должны делить три платформы?"
+  },
+  "product.clearhire.card": {
+    "message": "ClearHire составляет резюме из профиля и даёт подтверждённому аккаунту бывшего работодателя удостоверить должность и даты, чтобы никому не приходилось верить на слово."
+  },
+  "product.clearhire.question": {
+    "message": "Какие доказательства могут стоять за резюме?"
+  },
+  "product.eatthis.card": {
+    "message": "Eat This подсказывает, что съесть ради питательного вещества, ощущения или по времени суток, и расставляет ответы по обычной порции, а не по ста граммам."
+  },
+  "product.eatthis.question": {
+    "message": "Что на самом деле даёт одна порция?"
+  },
+  "product.empora.card": {
+    "message": "Empora — плагин WordPress: одна установка даёт магазину на WooCommerce функции, ради которых обычно ставят десяток плагинов, и каждая включается отдельно."
+  },
+  "product.empora.question": {
+    "message": "Может ли магазин поставить один плагин, не включая все модули?"
+  },
+  "product.habitforge.card": {
+    "message": "HabitForge показывает каждую привычку верёвкой: она толще с каждой отметкой и распускается там, где пропущен день, вместо серии, которая падает до нуля."
+  },
+  "product.habitforge.question": {
+    "message": "Что показывает история привычки, когда серия прерывается?"
+  },
+  "product.labflow.card": {
+    "message": "LabFlow — программа для лабораторий, которая ведёт пробу пациента от заказа до выданного результата; каждый результат утверждает второй человек."
+  },
+  "product.labflow.question": {
+    "message": "Когда лабораторный результат готов покинуть процесс?"
+  },
+  "product.lifewell.card": {
+    "message": "LifeWell ведёт личную летопись жизни одного человека: показатели здоровья, лекарства, настроение, семью, воспоминания и планы, в вебе и на Android."
+  },
+  "product.lifewell.question": {
+    "message": "Каким заметкам о здоровье место рядом?"
+  },
+  "product.linux-cleanup.card": {
+    "message": "linux-cleanup — программа для терминала и рабочего стола Linux: показывает, какие кэши и журналы занимают место, пробует очистку вхолостую и удаляет по вашей команде."
+  },
+  "product.linux-cleanup.question": {
+    "message": "Что программа очистки может показать до удаления?"
+  },
+  "product.macleanup.card": {
+    "message": "macleanup — чистильщик для терминала и рабочего стола macOS: кэши, журналы и старые остатки сборок разложены по пронумерованным разделам, запускайте их по одному."
+  },
+  "product.macleanup.question": {
+    "message": "Какие папки программа обслуживания должна обходить?"
+  },
+  "product.native-update.card": {
+    "message": "Native Update отправляет подписанное исправление веб-части приложения на Capacitor прямо на телефоны, где оно стоит, не дожидаясь новой проверки в магазине."
+  },
+  "product.native-update.question": {
+    "message": "Какие изменения приложения можно выпустить, пока магазин проверяет?"
+  },
+  "product.netcage.card": {
+    "message": "NetCage — приложение для Android, которое блокирует Wi-Fi или мобильный интернет выбранным приложениям, вручную или по расписанию, а телефон остаётся в сети."
+  },
+  "product.netcage.question": {
+    "message": "Может ли приложение остаться без сети, не отключая телефон?"
+  },
+  "product.pregnancypal.card": {
+    "message": "PregnancyPal — дневник беременности для веба и Android: ежедневные заметки, подсчёт толчков, лекарства и вопросы врачу хранятся в одном закрытом месте."
+  },
+  "product.pregnancypal.question": {
+    "message": "Как заметки о беременности попадают на приём к врачу?"
+  },
+  "product.rentparty.card": {
+    "message": "Rent Party — настольная игра о покупке недвижимости: от двух до восьми человек за одним телефоном, против компьютерных персонажей или онлайн с друзьями по ссылке."
+  },
+  "product.rentparty.question": {
+    "message": "Как игра о недвижимости помнит, где вы остановились?"
+  },
+  "product.slackvault.card": {
+    "message": "SlackVault копирует сообщения и файлы Slack, которые вам ещё видны, в хранилище вашей команды, чтобы потом их можно было найти и выгрузить."
+  },
+  "product.slackvault.question": {
+    "message": "Куда девается переписка в Slack, если команде нужна своя копия?"
+  },
+  "product.smsapp.card": {
+    "message": "SMS App отправляет одно сообщение многим людям с вашего Android-телефона и SIM-карты. Напишите его один раз в браузере, проверьте итог и запустите отправку."
+  },
+  "product.smsapp.question": {
+    "message": "Откуда на самом деле уходит запланированное SMS?"
+  },
+  "product.strata-storage.card": {
+    "message": "Strata Storage — npm-пакет с одним API для хранилища браузера, SQLite, файлов и защищённого хранилища телефона, без собственных зависимостей."
+  },
+  "product.strata-storage.question": {
+    "message": "Что остаётся прежним, когда приложение переходит из веба в нативное?"
+  },
+  "product.tilawah.card": {
+    "message": "Tilawah учит Tajweed и Tafseer по видеокурсам в удобном вам темпе и на живых занятиях один на один с преподавателем, на которые можно записаться онлайн."
+  },
+  "product.tilawah.question": {
+    "message": "Как ученик возвращается к уроку чтения?"
+  },
+  "product.trizlink.card": {
+    "message": "Trizlink — платформа для работы со ссылками для авторов, маркетологов и небольших команд: короткие ссылки, страницы профиля, QR-коды и отчёты о переходах вместе."
+  },
+  "product.trizlink.question": {
+    "message": "Что происходит после того, как короткой ссылкой поделились?"
+  },
+  "product.video-controls-plus.card": {
+    "message": "Video Controls Plus — расширение для браузера: повторяет фрагмент, листает кадры, усиливает тихий звук и меняет скорость видео, которые вы и так смотрите."
+  },
+  "product.video-controls-plus.question": {
+    "message": "Что может зритель, кроме как нажать «воспроизвести»?"
+  },
+  "product.waylock.card": {
+    "message": "Waylock — планировщик маршрута для Android, пока в тестировании. Его идея: закреплённые остановки стоят на месте, а приложение переставляет остальные."
+  },
+  "product.waylock.question": {
+    "message": "А если остановка должна остаться на своём месте?"
+  },
+  "product.windowsweep.card": {
+    "message": "windowsweep чистит кэши и остатки на ПК с Windows в три шага: анализ только измеряет, пробный запуск показывает каждый путь, затем идёт настоящая очистка."
+  },
+  "product.windowsweep.question": {
+    "message": "О чём должен сказать отчёт об очистке Windows?"
+  },
+  "product.ztools.card": {
+    "message": "ZTools — коллекция онлайн-инструментов с поиском для дел на две минуты: изменить размер фото, преобразовать файл, прочитать JSON, сделать QR-код."
+  },
+  "product.ztools.question": {
+    "message": "Где держать разовый инструмент для разработчика?"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Ничего не найдено"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Показать все результаты"
+  },
+  "theme.SearchBar.label": {
+    "message": "Поиск"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Результаты по запросу «{query}»"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Поиск по руководству"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "Найдена {count} страница|Найдено {count} страницы|Найдено {count} страниц|Найдено {count} страницы"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Страниц не найдено"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(откроется в новой вкладке)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Основная навигация"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Наверх"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Свернуть «{label}»"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Развернуть «{label}»"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Страница не открылась."
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Попробовать снова"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Переключить тёмную и светлую тему (сейчас: {mode})"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "тёмная"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "светлая"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "как в системе"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Содержание руководства"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Закрыть навигацию"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Открыть или закрыть навигацию"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Главная"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Путь к странице"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "Свернуть меню"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "Развернуть меню"
+  }
+}

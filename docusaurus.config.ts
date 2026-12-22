@@ -1,15 +1,40 @@
+import {readFileSync} from 'node:fs';
+import path from 'node:path';
+import lunr from 'lunr';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import feedPlugin from './plugins/feed';
 import {APPS_LASTMOD, OTHER_PLATFORMS} from './src/data/platforms';
 import {SEO_REDIRECTS} from './plugins/seo-redirects.mts';
 import ownerProfile from './src/data/owner-profile.json';
+import {appHref, DEFAULT_LOCALE, LOCALES} from './src/i18n/locales';
+import english from './src/i18n/en.json';
 
 const siteUrl = 'https://docs.aoneahsan.com';
 
+// Docusaurus reads this file once per language and names the one being built here.
+const code = process.env.DOCUSAURUS_CURRENT_LOCALE ?? DEFAULT_LOCALE;
+const locale = LOCALES.find((row) => row.code === code);
+if (!locale) throw new Error(`No language "${code}" in src/i18n/locales.ts`);
+const home = code === DEFAULT_LOCALE ? siteUrl : `${siteUrl}/${code}`;
+const translated: Record<string, {message: string}> = code === DEFAULT_LOCALE
+  ? {}
+  : JSON.parse(readFileSync(path.join(process.cwd(), 'i18n', code, 'code.json'), 'utf8'));
+const say = (id: keyof typeof english): string => translated[id]?.message ?? english[id];
+const app = (href: string): string => appHref(href, code);
+
+// lunr's own trimmer cuts every letter outside Latin off a word. The other languages bring one with their module;
+// Hindi and Urdu are indexed without one (src/i18n/locales.ts), so their index would lose every word without this.
+if (code !== DEFAULT_LOCALE && locale.search.join() === 'en') {
+  const trimmer = (token: lunr.Token): lunr.Token => token.update((word) => word.replace(/^[^\p{L}\p{M}\p{N}]+|[^\p{L}\p{M}\p{N}]+$/gu, ''));
+  lunr.Pipeline.registerFunction(trimmer, 'everyScriptTrimmer');
+  lunr.trimmer = trimmer;
+}
+
 const config: Config = {
   headTags: [
-    {tagName: 'link', attributes: {rel: 'alternate', type: 'application/rss+xml', title: 'Ahsan Mahmood: comparison guide', href: `${siteUrl}/feed.xml`}},
+    {tagName: 'link', attributes: {rel: 'alternate', type: 'application/rss+xml', title: say('feed.title'), href: `${home}/feed.xml`}},
+    ...(locale.scriptFont ? [{tagName: 'link', attributes: {rel: 'stylesheet', href: `/fonts/noto/${code}.css`}}] : []),
     {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/apple-touch-icon.png'}},
     {tagName: 'link', attributes: {rel: 'manifest', href: '/site.webmanifest'}},
     {tagName: 'meta', attributes: {name: 'theme-color', content: '#110b06'}},
@@ -49,7 +74,7 @@ const config: Config = {
             '@id': `${siteUrl}/#website`,
             name: 'Ahsan Mahmood — portfolio guide',
             url: `${siteUrl}/`,
-            inLanguage: 'en-GB',
+            inLanguage: LOCALES.map((row) => row.code),
             publisher: {'@id': 'https://aoneahsan.com/#person'},
             author: {'@id': 'https://aoneahsan.com/#person'},
           },
@@ -58,17 +83,31 @@ const config: Config = {
     },
   ],
   title: 'Ahsan Mahmood',
-  tagline: 'Full-stack developer. I finish things, and finished means it runs without me.',
+  tagline: say('site.tagline'),
   favicon: 'img/favicon.ico',
   url: siteUrl,
   baseUrl: '/',
   organizationName: 'aoneahsan',
   projectName: 'aoneahsan-portfolio-docs',
   trailingSlash: true,
-  future: {v4: true, faster: true},
+  future: {
+    // Every v4 flag except the cascade layers: the build rewrites those for older browsers as selectors that outrank
+    // src/css/custom.css, and the site then shows system fonts instead of its own.
+    v4: {removeLegacyPostBuildHeadAttribute: true, siteStorageNamespacing: true, fasterByDefault: true, mdx1CompatDisabledByDefault: true, useCssCascadeLayers: false},
+    faster: true,
+  },
   onBrokenLinks: 'throw',
   markdown: {mermaid: true, format: 'detect', hooks: {onBrokenMarkdownLinks: 'throw'}},
-  i18n: {defaultLocale: 'en', locales: ['en'], localeConfigs: {en: {htmlLang: 'en-GB'}}},
+  i18n: {
+    defaultLocale: DEFAULT_LOCALE,
+    locales: LOCALES.map((row) => row.code),
+    // The addresses are written out because each language is built on its own (`yarn build`), and Docusaurus gives a
+    // language that is built alone the root address.
+    localeConfigs: Object.fromEntries(LOCALES.map((row) => [row.code, {
+      label: row.endonym, direction: row.dir, htmlLang: row.code, calendar: 'gregory',
+      baseUrl: row.code === DEFAULT_LOCALE ? '/' : `/${row.code}/`,
+    }])),
+  },
   themes: [
     '@docusaurus/theme-mermaid',
     // Named by package and imported plugins, never require.resolve(): Docusaurus ships the site config to the
@@ -79,7 +118,7 @@ const config: Config = {
       indexBlog: false,
       indexPages: true,
       docsRouteBasePath: '/',
-      language: ['en'],
+      language: locale.search,
       highlightSearchTermsOnTargetPage: true,
       searchResultLimits: 12,
       searchResultContextMaxLength: 60,
@@ -88,8 +127,9 @@ const config: Config = {
   ],
   plugins: [
     feedPlugin,
-    // Retired tag pages lead to real pages; plugins/seo-contract.mts re-checks every one after the build.
-    ['@docusaurus/plugin-client-redirects', {redirects: SEO_REDIRECTS.map(({to, from}) => ({to, from: [...from]}))}],
+    // Retired tag pages lead to real pages; plugins/seo-contract.mts re-checks every one after the build. They were only
+    // ever English.
+    ...(code === DEFAULT_LOCALE ? [['@docusaurus/plugin-client-redirects', {redirects: SEO_REDIRECTS.map(({to, from}) => ({to, from: [...from]}))}] as [string, object]] : []),
   ],
   presets: [
     ['classic', {
@@ -133,20 +173,21 @@ const config: Config = {
           label: 'Get Ahsan Mahmood',
           position: 'right',
           items: [
-            ...OTHER_PLATFORMS.map((platform) => ({label: platform.name, href: platform.href})),
+            ...OTHER_PLATFORMS.map((platform) => ({label: platform.name, href: app(platform.href)})),
             {label: 'All places', to: '/apps/'},
           ],
         },
-        {href: 'https://aoneahsan.com/projects', label: 'Projects', position: 'right'},
-        {href: 'https://aoneahsan.com/contact', label: 'Contact', position: 'right'},
+        {href: app('https://aoneahsan.com/projects'), label: 'Projects', position: 'right', className: 'navbar-roomy'},
+        {href: app('https://aoneahsan.com/contact'), label: 'Contact', position: 'right', className: 'navbar-roomy'},
+        {type: 'custom-language', position: 'right'},
       ],
     },
     footer: {
       style: 'dark',
       links: [
-        {title: 'Get Ahsan Mahmood', items: [...OTHER_PLATFORMS.map((platform) => ({label: platform.name, href: platform.href})), {label: 'All places', to: '/apps/'}]},
+        {title: 'Get Ahsan Mahmood', items: [...OTHER_PLATFORMS.map((platform) => ({label: platform.name, href: app(platform.href)})), {label: 'All places', to: '/apps/'}]},
         {title: 'Guide', items: [{label: 'Compare', to: '/compare'}, {label: 'Zaions products', to: '/ecosystem/'}, {label: 'Sitemap', to: '/sitemap'}, {label: 'Feed', to: '/feed'}]},
-        {title: 'Ahsan Mahmood', items: [{label: 'About the developer', to: '/about-developer/'}, {label: 'Projects', href: 'https://aoneahsan.com/projects'}, {label: 'Contact', href: 'https://aoneahsan.com/contact'}]},
+        {title: 'Ahsan Mahmood', items: [{label: 'About the developer', to: '/about-developer/'}, {label: 'Projects', href: app('https://aoneahsan.com/projects')}, {label: 'Contact', href: app('https://aoneahsan.com/contact')}]},
       ],
       copyright: 'Ahsan Mahmood — developed with love by the Zaions team',
     },

@@ -1,0 +1,365 @@
+{
+  "site.tagline": {
+    "message": "フルスタック開発者。仕事は最後まで終わらせます。終わりとは、私がいなくても動くことです。"
+  },
+  "feed.title": {
+    "message": "Ahsan Mahmood：比較ガイド"
+  },
+  "feed.description": {
+    "message": "ソフトウェアを作る5つの方法を、Ahsan Mahmood の仕事と並べて比べます。"
+  },
+  "feed.category": {
+    "message": "比較"
+  },
+  "crumb.guide": {
+    "message": "ポートフォリオガイド"
+  },
+  "crumb.about": {
+    "message": "開発者について"
+  },
+  "language.label": {
+    "message": "言語"
+  },
+  "showcase.eyebrow": {
+    "message": "公開中の仕事"
+  },
+  "showcase.title": {
+    "message": "Zaions のほかのプロダクト"
+  },
+  "showcase.lead": {
+    "message": "開いて使えるプロダクトです。それぞれに違う話があります。"
+  },
+  "showcase.previous": {
+    "message": "前のプロダクト"
+  },
+  "showcase.play": {
+    "message": "再生"
+  },
+  "showcase.pause": {
+    "message": "一時停止"
+  },
+  "showcase.next": {
+    "message": "次のプロダクト"
+  },
+  "showcase.all": {
+    "message": "Zaions の全プロダクト"
+  },
+  "product.details": {
+    "message": "詳しく見る"
+  },
+  "product.visit": {
+    "message": "{name} を開く"
+  },
+  "ecosystem.title": {
+    "message": "公開中の Zaions プロダクト"
+  },
+  "ecosystem.description": {
+    "message": "Ahsan Mahmood が Zaions と作った24のプロダクト。それぞれに直接のリンク、何のためのものか、ドキュメントの最初のページを添えています。"
+  },
+  "ecosystem.heading": {
+    "message": "開いて見られる仕事"
+  },
+  "ecosystem.lead": {
+    "message": "Zaions と一緒に作り、公開したプロダクトです。プロダクトそのものを開くか、どこから始めるかを先に読んでください。Waylock はまだテスト中で、ほかはすべて開けます。"
+  },
+  "ecosystem.how": {
+    "message": "どう作り、どう確かめるか"
+  },
+  "ecosystem.find": {
+    "message": "プロダクトを探す"
+  },
+  "ecosystem.views": {
+    "message": "プロダクトの表示"
+  },
+  "ecosystem.view.grid": {
+    "message": "グリッド"
+  },
+  "ecosystem.view.list": {
+    "message": "リスト"
+  },
+  "ecosystem.view.table": {
+    "message": "表"
+  },
+  "ecosystem.count": {
+    "message": "{total}件中{count}件を表示"
+  },
+  "ecosystem.caption": {
+    "message": "公開中の Zaions プロダクト（2026年12月20日確認）"
+  },
+  "ecosystem.column.product": {
+    "message": "プロダクト"
+  },
+  "ecosystem.column.question": {
+    "message": "問い"
+  },
+  "ecosystem.column.open": {
+    "message": "開く"
+  },
+  "ecosystem.none": {
+    "message": "この検索に合うプロダクトはありません。検索欄を空にすると、すべて表示されます。"
+  },
+  "ecosystem.zaions": {
+    "message": "Zaions のサイト"
+  },
+  "ecosystem.team": {
+    "message": "{link}：プロダクトを作っているチームを紹介しています。"
+  },
+  "platform.web.title": {
+    "message": "私のサイト"
+  },
+  "platform.web.text": {
+    "message": "公開したプロジェクト、今の仕事の進め方、連絡の方法。"
+  },
+  "platform.web.cta": {
+    "message": "aoneahsan.com を開く"
+  },
+  "platform.android.title": {
+    "message": "Android アプリ"
+  },
+  "platform.android.text": {
+    "message": "同じポートフォリオを、スマートフォンで。"
+  },
+  "platform.android.cta": {
+    "message": "Google Play で入手"
+  },
+  "platform.docs.title": {
+    "message": "このページ"
+  },
+  "platform.docs.text": {
+    "message": "もう少し長い話です。仕事の進め方と、ソフトウェアを頼むほかの方法との違い。"
+  },
+  "platform.docs.cta": {
+    "message": "読む"
+  },
+  "platform.here": {
+    "message": "今ここを読んでいます"
+  },
+  "apps.title": {
+    "message": "Web と Android の Ahsan Mahmood"
+  },
+  "apps.description": {
+    "message": "Ahsan Mahmood が作品を公開しているすべての場所です。サイト aoneahsan.com、Google Play にある同じポートフォリオの Android アプリ、そしてこの詳しいガイド。"
+  },
+  "apps.lead": {
+    "message": "私のサイト、同じポートフォリオの Android アプリ、そしてこの少し長めのページです。"
+  },
+  "product.achat.card": {
+    "message": "AchatAI は、Web と Android で使えるチャットです。ユーザー名でサインインします。表示名だけで、アカウントなしに、リンクから誰でも入れるルームもあります。"
+  },
+  "product.achat.question": {
+    "message": "電話番号を教えずにチャットするには？"
+  },
+  "product.callvault.card": {
+    "message": "CallVault は、スマートフォンで聞き取れる通話を録音し、端末に保存して、あとから名前やメモで探せる Android アプリです。"
+  },
+  "product.callvault.question": {
+    "message": "通話の録音は、いつスマートフォンの外に出る？"
+  },
+  "product.capacitor-auth-manager.card": {
+    "message": "Capacitor Auth Manager は、Web、Android、iOS の Google サインインを1つの呼び出しにまとめる npm パッケージです。ほかの方式にも対応し、Firebase は要りません。"
+  },
+  "product.capacitor-auth-manager.question": {
+    "message": "3つのプラットフォームで、サインインのコードをどこまで共有する？"
+  },
+  "product.clearhire.card": {
+    "message": "ClearHire は、プロフィールから履歴書を作り、以前の勤務先の確認済みアカウントが役職と在籍期間を証明できるようにします。口頭の説明だけを信じる必要がなくなります。"
+  },
+  "product.clearhire.question": {
+    "message": "履歴書の裏付けになるものは？"
+  },
+  "product.eatthis.card": {
+    "message": "Eat This は、栄養素、体の感じ、時間帯ごとに何を食べるとよいかを教え、100 g あたりではなく、ふだんの1食分で順に並べます。"
+  },
+  "product.eatthis.question": {
+    "message": "1食分で、実際に何がとれる？"
+  },
+  "product.empora.card": {
+    "message": "Empora は WordPress のプラグインです。1回のインストールで、WooCommerce の店に、ふつうなら10個以上のプラグインで足す機能が入り、それぞれ個別にオン・オフできます。"
+  },
+  "product.empora.question": {
+    "message": "全部のモジュールを入れずに、プラグイン1つで店を動かせる？"
+  },
+  "product.habitforge.card": {
+    "message": "HabitForge は、習慣を1本のロープで描きます。記録するたびに太くなり、休んだ日はほつれます。連続日数がゼロに戻ることはありません。"
+  },
+  "product.habitforge.question": {
+    "message": "連続が途切れたとき、習慣の記録には何が見える？"
+  },
+  "product.labflow.card": {
+    "message": "LabFlow は、患者の検体を依頼から結果の公開まで追う検査室向けのソフトウェアです。どの結果も、もう1人が承認します。"
+  },
+  "product.labflow.question": {
+    "message": "検査の結果は、いつ工程を離れてよい？"
+  },
+  "product.lifewell.card": {
+    "message": "LifeWell は、1人の暮らしの記録を残すアプリです。健康の数値、薬、気分、家族、思い出、目標を、Web と Android で扱えます。"
+  },
+  "product.lifewell.question": {
+    "message": "一緒に置くべき健康の記録は？"
+  },
+  "product.linux-cleanup.card": {
+    "message": "linux-cleanup は、Linux のターミナルとデスクトップで使うツールです。どのキャッシュとログが場所を取っているかを見せ、掃除を試運転し、指示したときに消します。"
+  },
+  "product.linux-cleanup.question": {
+    "message": "掃除ツールは、消す前に何を見せられる？"
+  },
+  "product.macleanup.card": {
+    "message": "macleanup は、macOS のターミナルとデスクトップで使う掃除ツールです。キャッシュ、ログ、古いビルドの残りを番号付きの項目に分け、1つずつ実行できます。"
+  },
+  "product.macleanup.question": {
+    "message": "メンテナンスツールが避けるべきフォルダーは？"
+  },
+  "product.native-update.card": {
+    "message": "Native Update は、Capacitor アプリの Web 部分の修正に署名し、アプリが入っているスマートフォンへ直接届けます。ストアの審査をもう一度待つ必要はありません。"
+  },
+  "product.native-update.question": {
+    "message": "ストアの審査中に、アプリのどの変更を届けられる？"
+  },
+  "product.netcage.card": {
+    "message": "NetCage は、選んだアプリの Wi-Fi やモバイルデータを止める Android アプリです。手動でも時間を決めてもでき、スマートフォン自体はつながったままです。"
+  },
+  "product.netcage.question": {
+    "message": "スマートフォンはつないだまま、アプリだけ切れる？"
+  },
+  "product.pregnancypal.card": {
+    "message": "PregnancyPal は、Web と Android で使える妊娠中の日記です。毎日の記録、胎動カウント、薬、医師に聞きたいことを、ほかの人に見えない1か所にまとめます。"
+  },
+  "product.pregnancypal.question": {
+    "message": "妊娠中のメモは、どうやって診察室まで届く？"
+  },
+  "product.rentparty.card": {
+    "message": "Rent Party は、土地を売り買いするボードゲームです。2〜8人で、1台のスマートフォンを囲んでも、コンピューターが相手でも、リンクで友だちとオンラインでも遊べます。"
+  },
+  "product.rentparty.question": {
+    "message": "土地売買のゲームは、どこで止めたかをどう覚えている？"
+  },
+  "product.slackvault.card": {
+    "message": "SlackVault は、まだ見られる Slack のメッセージとファイルをチームの保存先にコピーし、あとから検索や書き出しができるようにします。"
+  },
+  "product.slackvault.question": {
+    "message": "チームが自分たちの控えを持つとき、Slack の履歴はどこへ行く？"
+  },
+  "product.smsapp.card": {
+    "message": "SMS App は、自分の Android スマートフォンと SIM から、1つのメッセージを大勢に送ります。ブラウザーで一度書き、件数を確かめ、送信を始めます。"
+  },
+  "product.smsapp.question": {
+    "message": "予約した SMS は、実際にはどこから送られる？"
+  },
+  "product.strata-storage.card": {
+    "message": "Strata Storage は、ブラウザーの保存領域、SQLite、ファイル、スマートフォンの安全な保存領域を1つの API で扱う npm パッケージです。ほかのパッケージには依存しません。"
+  },
+  "product.strata-storage.question": {
+    "message": "Web からネイティブに移っても、変わらないものは？"
+  },
+  "product.tilawah.card": {
+    "message": "Tilawah は、Tajweed と Tafseer を、自分のペースで進められる動画講座と、オンラインで予約できる教師との1対1のライブ授業で教えます。"
+  },
+  "product.tilawah.question": {
+    "message": "学ぶ人は、朗読の授業にどう戻る？"
+  },
+  "product.trizlink.card": {
+    "message": "Trizlink は、クリエイター、マーケター、小さなチームのためのリンク管理サービスです。短縮リンク、プロフィールページ、QR コード、クリックのレポートをまとめて扱えます。"
+  },
+  "product.trizlink.question": {
+    "message": "短縮リンクを共有したあと、何が起きる？"
+  },
+  "product.video-controls-plus.card": {
+    "message": "Video Controls Plus は、見ている動画の一部を繰り返し、コマ送りし、小さな音を大きくし、速さを変えるブラウザー拡張機能です。"
+  },
+  "product.video-controls-plus.question": {
+    "message": "再生ボタンを押す以外に、見る人ができることは？"
+  },
+  "product.waylock.card": {
+    "message": "Waylock は、まだテスト中の Android 向けルート計画アプリです。固定した立ち寄り先は動かさず、ほかの順番をアプリが並べ替える、という考え方です。"
+  },
+  "product.waylock.question": {
+    "message": "動かせない立ち寄り先があったら？"
+  },
+  "product.windowsweep.card": {
+    "message": "windowsweep は、Windows パソコンのキャッシュと残りものを3段階で片付けます。分析は測るだけ、試運転はすべてのパスを見せ、それから本番の掃除です。"
+  },
+  "product.windowsweep.question": {
+    "message": "Windows の掃除レポートが伝えるべきことは？"
+  },
+  "product.ztools.card": {
+    "message": "ZTools は、2分で終わる用事のためのオンラインツール集です。写真の大きさを変える、ファイルを変換する、JSON を読む、QR コードを作る、といったことを検索して使えます。"
+  },
+  "product.ztools.question": {
+    "message": "一度しか使わない開発者向けツールは、どこに置く？"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "見つかりません"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "すべての結果を見る"
+  },
+  "theme.SearchBar.label": {
+    "message": "検索"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "「{query}」の検索結果"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "このガイドを検索"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count}ページ見つかりました"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "ページが見つかりませんでした"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "（新しいタブで開きます）"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "メインナビゲーション"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "先頭へ戻る"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "「{label}」を閉じる"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "「{label}」を開く"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "このページを表示できませんでした。"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "もう一度試す"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "ダークモードとライトモードを切り替える（現在：{mode}）"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "ダークモード"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "ライトモード"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "システム設定"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "ガイドの目次"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "ナビゲーションを閉じる"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "ナビゲーションの開閉"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "ホーム"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "ページの階層"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "メニューを閉じる"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "メニューを開く"
+  }
+}

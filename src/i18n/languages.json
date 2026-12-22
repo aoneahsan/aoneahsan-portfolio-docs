@@ -1,0 +1,12 @@
+[
+  {"code": "en", "endonym": "English", "dir": "ltr", "search": ["en"], "scriptFont": false},
+  {"code": "zh-Hans", "endonym": "简体中文", "dir": "ltr", "search": ["en", "zh"], "scriptFont": true},
+  {"code": "hi", "endonym": "हिन्दी", "dir": "ltr", "search": ["en"], "scriptFont": true},
+  {"code": "es", "endonym": "Español", "dir": "ltr", "search": ["en", "es"], "scriptFont": false},
+  {"code": "ar", "endonym": "العربية", "dir": "rtl", "search": ["en", "ar"], "scriptFont": true},
+  {"code": "fr", "endonym": "Français", "dir": "ltr", "search": ["en", "fr"], "scriptFont": false},
+  {"code": "pt-BR", "endonym": "Português (Brasil)", "dir": "ltr", "search": ["en", "pt"], "scriptFont": false},
+  {"code": "ru", "endonym": "Русский", "dir": "ltr", "search": ["en", "ru"], "scriptFont": true},
+  {"code": "ja", "endonym": "日本語", "dir": "ltr", "search": ["ja"], "scriptFont": true},
+  {"code": "ur", "endonym": "اردو", "dir": "rtl", "search": ["en"], "scriptFont": true}
+]

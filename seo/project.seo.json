@@ -74,9 +74,7 @@
     "/jobs",
     "/connect"
   ],
-  "locales": [
-    "en"
-  ],
+  "locales": ["en", "zh-Hans", "hi", "es", "ar", "fr", "pt-BR", "ru", "ja", "ur"],
   "socials": [
     "https://www.npmjs.com/~aoneahsan",
     "https://orcid.org/0009-0006-2311-8687"

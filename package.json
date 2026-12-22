@@ -13,7 +13,10 @@
   },
   "scripts": {
     "start": "docusaurus start --port 5994",
-    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build && node seo/finish.mjs build docs && yarn seo:contract",
+    "build": "yarn build:en && yarn build:locales && node plugins/locales-finish.mts && node seo/finish.mjs build docs && yarn seo:contract",
+    "build:en": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build --locale en",
+    "build:locale": "DOCUSAURUS_GENERATED_FILES_DIR_NAME=.docusaurus-locale NODE_OPTIONS=--no-experimental-webstorage docusaurus build --locale",
+    "build:locales": "yarn build:locale zh-Hans && yarn build:locale hi && yarn build:locale es && yarn build:locale ar && yarn build:locale fr && yarn build:locale pt-BR && yarn build:locale ru && yarn build:locale ja && yarn build:locale ur",
     "seo:contract": "node plugins/seo-contract.mts",
     "serve": "docusaurus serve --port 5994",
     "typecheck": "tsc -b",
@@ -30,6 +33,7 @@
     "@docusaurus/theme-mermaid": "3.10.2",
     "@easyops-cn/docusaurus-search-local": "0.55.3",
     "@mdx-js/react": "^3.1.1",
+    "lunr": "^2.3.9",
     "prism-react-renderer": "^2.4.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
@@ -39,6 +43,7 @@
     "@docusaurus/theme-classic": "3.10.2",
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
+    "@types/lunr": "^2.3.7",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "typescript": "~6.0.3"

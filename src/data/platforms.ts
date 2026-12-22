@@ -1,7 +1,8 @@
 /**
  * Every place Ahsan Mahmood is released — the ONLY place a store or surface URL lives in this docs site
  * (standard aoneahsan-cccs-platform-links). Each surface passed its release proof on `verified`:
- * the web app answered 200, the Play listing is on the owner's developer page.
+ * the web app answered 200, the Play listing is on the owner's developer page. What each one is for is written in
+ * `src/i18n/en.json` (`platform.<id>.*`), so all ten languages have it.
  */
 export type PlatformId = 'web' | 'android' | 'docs';
 
@@ -10,25 +11,15 @@ export interface Platform {
   /** Store or surface name (a proper name, not copy). */
   name: string;
   href: string;
-  /** What this surface is for, in Ahsan Mahmood's words. */
-  title: string;
-  text: string;
-  cta: string;
   primary?: boolean;
   verified: string;
 }
 
 export const PLATFORMS: readonly Platform[] = [
-  {id: 'web', name: 'aoneahsan.com', href: 'https://aoneahsan.com', title: 'My website', text: 'The projects I have shipped, how I work now, and how to reach me.', cta: 'Open aoneahsan.com', primary: true, verified: '2026-11-20'},
-  {id: 'android', name: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.aoneahsan.app', title: 'The Android app', text: 'The same portfolio on your phone.', cta: 'Get it on Google Play', verified: '2026-11-20'},
-  {id: 'docs', name: 'These pages', href: 'https://docs.aoneahsan.com', title: 'These pages', text: 'The longer write-ups: how I work and how I compare with the other ways to get software made.', cta: 'Read them', verified: '2026-11-20'},
+  {id: 'web', name: 'aoneahsan.com', href: 'https://aoneahsan.com', primary: true, verified: '2026-11-20'},
+  {id: 'android', name: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.aoneahsan.app', verified: '2026-11-20'},
+  {id: 'docs', name: 'docs.aoneahsan.com', href: 'https://docs.aoneahsan.com', verified: '2026-11-20'},
 ];
-
-export const APPS_PAGE = {
-  title: 'Get Ahsan Mahmood on web and Android',
-  description: 'Every place Ahsan Mahmood publishes his work: the website at aoneahsan.com, the same portfolio as an Android app on Google Play, and this longer written guide.',
-  lead: 'My website, the same portfolio as an Android app, and these longer pages.',
-} as const;
 
 /** This site is the docs surface. */
 export const CURRENT_SURFACE: PlatformId = 'docs';

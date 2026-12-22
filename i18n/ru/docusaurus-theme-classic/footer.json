@@ -1,0 +1,35 @@
+{
+  "link.title.Get Ahsan Mahmood": {
+    "message": "Где найти: Ahsan Mahmood"
+  },
+  "link.title.Guide": {
+    "message": "Руководство"
+  },
+  "link.item.label.All places": {
+    "message": "Все места"
+  },
+  "link.item.label.Compare": {
+    "message": "Сравнение"
+  },
+  "link.item.label.Zaions products": {
+    "message": "Продукты Zaions"
+  },
+  "link.item.label.Sitemap": {
+    "message": "Карта сайта"
+  },
+  "link.item.label.Feed": {
+    "message": "Лента"
+  },
+  "link.item.label.About the developer": {
+    "message": "О разработчике"
+  },
+  "link.item.label.Projects": {
+    "message": "Проекты"
+  },
+  "link.item.label.Contact": {
+    "message": "Контакты"
+  },
+  "copyright": {
+    "message": "Ahsan Mahmood — сделано с любовью командой Zaions"
+  }
+}

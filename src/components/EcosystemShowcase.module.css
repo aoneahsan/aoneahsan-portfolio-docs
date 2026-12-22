@@ -12,6 +12,8 @@
 .cardHead h3 { color: #fff5df; font-size: 1.25rem; margin: 0; }
 .card p { margin: 0; }
 .actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: auto; }
+.dir { display: inline-block; }
+[dir='rtl'] .dir { transform: scaleX(-1); }
 .actions a, .all { font-weight: 700; }
 .all { display: inline-block; margin-top: 1rem; }
 @media (prefers-reduced-motion: reduce) { .track { scroll-behavior: auto; } }

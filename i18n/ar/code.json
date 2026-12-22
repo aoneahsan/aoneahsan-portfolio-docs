@@ -1,0 +1,365 @@
+{
+  "site.tagline": {
+    "message": "مطوّر متكامل. أُنهي العمل، ونهايته أن يعمل من دوني."
+  },
+  "feed.title": {
+    "message": "Ahsan Mahmood: دليل المقارنة"
+  },
+  "feed.description": {
+    "message": "خمس طرق لبناء البرمجيات، إلى جانب العمل الذي ينجزه Ahsan Mahmood."
+  },
+  "feed.category": {
+    "message": "المقارنة"
+  },
+  "crumb.guide": {
+    "message": "دليل معرض الأعمال"
+  },
+  "crumb.about": {
+    "message": "عن المطوّر"
+  },
+  "language.label": {
+    "message": "اللغة"
+  },
+  "showcase.eyebrow": {
+    "message": "عمل منشور"
+  },
+  "showcase.title": {
+    "message": "المزيد من Zaions"
+  },
+  "showcase.lead": {
+    "message": "منتجات تستطيع فتحها، ولكل منها قصة مختلفة."
+  },
+  "showcase.previous": {
+    "message": "المنتج السابق"
+  },
+  "showcase.play": {
+    "message": "تشغيل"
+  },
+  "showcase.pause": {
+    "message": "إيقاف مؤقت"
+  },
+  "showcase.next": {
+    "message": "المنتج التالي"
+  },
+  "showcase.all": {
+    "message": "كل منتجات Zaions"
+  },
+  "product.details": {
+    "message": "عرض التفاصيل"
+  },
+  "product.visit": {
+    "message": "فتح {name}"
+  },
+  "ecosystem.title": {
+    "message": "منتجات Zaions المنشورة"
+  },
+  "ecosystem.description": {
+    "message": "أربعة وعشرون منتجًا بناها Ahsan Mahmood مع Zaions، لكل منها رابط مباشر وغرضه وأول صفحة من توثيقه."
+  },
+  "ecosystem.heading": {
+    "message": "عمل تستطيع فتحه"
+  },
+  "ecosystem.lead": {
+    "message": "هذه المنتجات المنشورة التي عملت عليها مع Zaions. افتح المنتج نفسه، أو اقرأ أولًا من أين تبدأ. لا يزال Waylock قيد الاختبار، والبقية كلها تُفتح."
+  },
+  "ecosystem.how": {
+    "message": "كيف أبني العمل وأتحقق منه"
+  },
+  "ecosystem.find": {
+    "message": "البحث عن منتج"
+  },
+  "ecosystem.views": {
+    "message": "طريقة عرض المنتجات"
+  },
+  "ecosystem.view.grid": {
+    "message": "شبكة"
+  },
+  "ecosystem.view.list": {
+    "message": "قائمة"
+  },
+  "ecosystem.view.table": {
+    "message": "جدول"
+  },
+  "ecosystem.count": {
+    "message": "معروض {count} من {total}"
+  },
+  "ecosystem.caption": {
+    "message": "منتجات Zaions المنشورة، فُحصت في 20 ديسمبر 2026"
+  },
+  "ecosystem.column.product": {
+    "message": "المنتج"
+  },
+  "ecosystem.column.question": {
+    "message": "السؤال"
+  },
+  "ecosystem.column.open": {
+    "message": "فتح"
+  },
+  "ecosystem.none": {
+    "message": "لا يوجد منتج يطابق هذا البحث. امسح البحث لترى الكل."
+  },
+  "ecosystem.zaions": {
+    "message": "موقع Zaions"
+  },
+  "ecosystem.team": {
+    "message": "{link}: تعرّف إلى الفريق الذي وراء المنتجات."
+  },
+  "platform.web.title": {
+    "message": "موقعي"
+  },
+  "platform.web.text": {
+    "message": "المشاريع التي نشرتها، وكيف أعمل الآن، وكيف تتواصل معي."
+  },
+  "platform.web.cta": {
+    "message": "فتح aoneahsan.com"
+  },
+  "platform.android.title": {
+    "message": "تطبيق Android"
+  },
+  "platform.android.text": {
+    "message": "معرض الأعمال نفسه، على هاتفك."
+  },
+  "platform.android.cta": {
+    "message": "التنزيل من Google Play"
+  },
+  "platform.docs.title": {
+    "message": "هذه الصفحات"
+  },
+  "platform.docs.text": {
+    "message": "نصوص أطول: كيف أعمل، وبمَ يختلف ذلك عن الطرق الأخرى لطلب البرمجيات."
+  },
+  "platform.docs.cta": {
+    "message": "قراءة"
+  },
+  "platform.here": {
+    "message": "أنت تقرؤها هنا"
+  },
+  "apps.title": {
+    "message": "Ahsan Mahmood على الويب وAndroid"
+  },
+  "apps.description": {
+    "message": "كل مكان ينشر فيه Ahsan Mahmood عمله: الموقع aoneahsan.com، ومعرض الأعمال نفسه في تطبيق Android على Google Play، وهذا الدليل الأطول."
+  },
+  "apps.lead": {
+    "message": "موقعي، ومعرض الأعمال نفسه في تطبيق Android، وهذه الصفحات الأطول."
+  },
+  "product.achat.card": {
+    "message": "AchatAI تطبيق محادثة للويب وAndroid تسجّل الدخول إليه باسم مستخدم، وفيه غرف يدخلها أي شخص برابط: اسم ظاهر فقط، دون حساب."
+  },
+  "product.achat.question": {
+    "message": "كيف تتحادث دون إعطاء رقم هاتفك؟"
+  },
+  "product.callvault.card": {
+    "message": "CallVault تطبيق Android يسجّل المكالمات التي يستطيع سماعها على هاتفك، ويحفظها على الجهاز، ويساعدك على إيجادها لاحقًا بالاسم أو بالملاحظة."
+  },
+  "product.callvault.question": {
+    "message": "متى يغادر تسجيل المكالمة الهاتف؟"
+  },
+  "product.capacitor-auth-manager.card": {
+    "message": "Capacitor Auth Manager حزمة npm تجعل تسجيل الدخول عبر Google على الويب وAndroid وiOS استدعاءً واحدًا، مع مزوّدين آخرين ودون حاجة إلى Firebase."
+  },
+  "product.capacitor-auth-manager.question": {
+    "message": "كم من شيفرة تسجيل الدخول ينبغي أن تتشاركه ثلاث منصات؟"
+  },
+  "product.clearhire.card": {
+    "message": "ClearHire يبني السيرة الذاتية من ملف شخصي، ويتيح لحساب موثّق لدى جهة عمل سابقة تأكيد المنصب والتواريخ، فلا يضطر أحد إلى الاكتفاء بالكلام."
+  },
+  "product.clearhire.question": {
+    "message": "أي دليل يمكن أن يقف وراء السيرة الذاتية؟"
+  },
+  "product.eatthis.card": {
+    "message": "Eat This يقترح ما تأكله من أجل عنصر غذائي أو إحساس أو وقت من اليوم، ويرتّب الإجابات حسب حصة عادية لا حسب مئة غرام."
+  },
+  "product.eatthis.question": {
+    "message": "ماذا تقدّم الحصة الواحدة فعلًا؟"
+  },
+  "product.empora.card": {
+    "message": "Empora إضافة WordPress: تثبيت واحد يمنح متجر WooCommerce مزايا تحتاج عادة إلى اثنتي عشرة إضافة، ولكل ميزة مفتاحها."
+  },
+  "product.empora.question": {
+    "message": "هل يستطيع متجر تثبيت إضافة واحدة دون تشغيل كل وحداتها؟"
+  },
+  "product.habitforge.card": {
+    "message": "HabitForge يعرض كل عادة حبلًا: يزداد سماكة مع كل تسجيل وينحلّ في اليوم الفائت، بدل سلسلة تسقط إلى الصفر."
+  },
+  "product.habitforge.question": {
+    "message": "ماذا يُظهر سجل العادة حين تنقطع السلسلة؟"
+  },
+  "product.labflow.card": {
+    "message": "LabFlow برنامج للمختبرات يتتبّع عيّنة المريض من الطلب إلى النتيجة الصادرة، ويوافق شخص ثانٍ على كل نتيجة."
+  },
+  "product.labflow.question": {
+    "message": "متى تصبح نتيجة المختبر جاهزة لمغادرة سير العمل؟"
+  },
+  "product.lifewell.card": {
+    "message": "LifeWell يحفظ سجلًا خاصًا لحياة شخص واحد: القياسات الصحية والأدوية والمزاج والعائلة والذكريات والأهداف، على الويب وAndroid."
+  },
+  "product.lifewell.question": {
+    "message": "أي سجلات صحية ينبغي أن تجتمع؟"
+  },
+  "product.linux-cleanup.card": {
+    "message": "linux-cleanup أداة للطرفية وسطح المكتب على Linux: تعرض أي ملفات مؤقتة وسجلات تشغل القرص، وتجرّب التنظيف دون حذف، ثم تحذف حين تأمرها."
+  },
+  "product.linux-cleanup.question": {
+    "message": "ماذا تستطيع أداة التنظيف أن تعرض قبل الحذف؟"
+  },
+  "product.macleanup.card": {
+    "message": "macleanup أداة تنظيف للطرفية وسطح المكتب على macOS: ملفات مؤقتة وسجلات وبقايا بناء قديمة في أقسام مرقّمة تستطيع تشغيلها واحدًا واحدًا."
+  },
+  "product.macleanup.question": {
+    "message": "أي مجلدات ينبغي أن تتجنبها أداة الصيانة؟"
+  },
+  "product.native-update.card": {
+    "message": "Native Update يرسل إصلاحًا موقّعًا لجزء الويب من تطبيق Capacitor مباشرة إلى الهواتف التي عليها التطبيق، دون انتظار مراجعة أخرى من المتجر."
+  },
+  "product.native-update.question": {
+    "message": "أي تغييرات في التطبيق يمكن نشرها أثناء مراجعة المتجر؟"
+  },
+  "product.netcage.card": {
+    "message": "NetCage تطبيق Android يحجب Wi-Fi أو بيانات الجوال عن التطبيقات التي تختارها، يدويًا أو وفق جدول، ويبقى سائر الهاتف متصلًا."
+  },
+  "product.netcage.question": {
+    "message": "هل يمكن قطع الاتصال عن تطبيق دون قطعه عن الهاتف؟"
+  },
+  "product.pregnancypal.card": {
+    "message": "PregnancyPal مذكّرات حمل للويب وAndroid: ملاحظات يومية وعدّ الركلات والأدوية والأسئلة التي ستُطرح على الطبيب، في مكان خاص واحد."
+  },
+  "product.pregnancypal.question": {
+    "message": "كيف تصل ملاحظات الحمل إلى موعد الطبيب؟"
+  },
+  "product.rentparty.card": {
+    "message": "Rent Party لعبة لوحية لشراء العقارات، من لاعبين اثنين إلى ثمانية: حول هاتف واحد، أو ضد لاعبين يديرهم الحاسوب، أو مع الأصدقاء على الإنترنت برابط."
+  },
+  "product.rentparty.question": {
+    "message": "كيف تتذكر لعبة عقارات أين توقفت؟"
+  },
+  "product.slackvault.card": {
+    "message": "SlackVault ينسخ رسائل Slack وملفاته التي ما زلت تراها إلى تخزين فريقك، ليمكن البحث فيها وتصديرها لاحقًا."
+  },
+  "product.slackvault.question": {
+    "message": "إلى أين يذهب سجل Slack حين يحتاج الفريق إلى نسخته؟"
+  },
+  "product.smsapp.card": {
+    "message": "SMS App يرسل رسالة واحدة إلى أشخاص كثيرين من هاتف Android وشريحتك. اكتبها مرة واحدة في المتصفح، وراجع المجموع، ثم ابدأ الإرسال."
+  },
+  "product.smsapp.question": {
+    "message": "من أين تُرسل رسالة SMS المجدولة فعلًا؟"
+  },
+  "product.strata-storage.card": {
+    "message": "Strata Storage حزمة npm بواجهة برمجية واحدة لتخزين المتصفح وSQLite والملفات والتخزين الآمن في الهاتف، ولا تعتمد على أي حزمة أخرى."
+  },
+  "product.strata-storage.question": {
+    "message": "ما الذي يبقى كما هو حين ينتقل التطبيق من الويب إلى تطبيق أصلي؟"
+  },
+  "product.tilawah.card": {
+    "message": "Tilawah يعلّم Tajweed وTafseer بدورات فيديو تتابعها على وتيرتك، وبحصص مباشرة فردية مع معلّم يمكن حجزها عبر الإنترنت."
+  },
+  "product.tilawah.question": {
+    "message": "كيف يعود المتعلم إلى درس تلاوة؟"
+  },
+  "product.trizlink.card": {
+    "message": "Trizlink منصة روابط لصنّاع المحتوى والمسوّقين والفرق الصغيرة: الروابط القصيرة وصفحات التعريف ورموز QR وتقارير النقرات معًا."
+  },
+  "product.trizlink.question": {
+    "message": "ماذا يحدث بعد مشاركة رابط قصير؟"
+  },
+  "product.video-controls-plus.card": {
+    "message": "Video Controls Plus إضافة متصفح تكرّر مقطعًا، وتتنقل إطارًا بإطار، وترفع الصوت المنخفض، وتغيّر سرعة الفيديوهات التي تشاهدها أصلًا."
+  },
+  "product.video-controls-plus.question": {
+    "message": "ماذا يستطيع المشاهد أن يفعل غير الضغط على التشغيل؟"
+  },
+  "product.waylock.card": {
+    "message": "Waylock مخطّط مسارات لنظام Android لا يزال قيد الاختبار. فكرته: تبقى المحطات المثبّتة في مكانها، ويعيد التطبيق ترتيب البقية."
+  },
+  "product.waylock.question": {
+    "message": "ماذا لو وجب أن تبقى إحدى المحطات في مكانها؟"
+  },
+  "product.windowsweep.card": {
+    "message": "windowsweep ينظّف الملفات المؤقتة والبقايا على حواسيب Windows في ثلاث خطوات: التحليل يقيس فقط، والتشغيل التجريبي يعرض كل مسار، ثم يأتي التنظيف الفعلي."
+  },
+  "product.windowsweep.question": {
+    "message": "بماذا ينبغي أن يخبرك تقرير تنظيف Windows؟"
+  },
+  "product.ztools.card": {
+    "message": "ZTools مجموعة أدوات على الإنترنت يمكن البحث فيها، لمهام تستغرق دقيقتين: تغيير حجم صورة، أو تحويل ملف، أو قراءة JSON، أو إنشاء رمز QR."
+  },
+  "product.ztools.question": {
+    "message": "أين توضع أداة مطوّر تُستخدم مرة واحدة؟"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "لا نتائج"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "عرض كل النتائج"
+  },
+  "theme.SearchBar.label": {
+    "message": "بحث"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "نتائج البحث عن «{query}»"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "البحث في هذا الدليل"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "لم يُعثر على صفحات|عُثر على صفحة واحدة|عُثر على صفحتين|عُثر على {count} صفحات|عُثر على {count} صفحة|عُثر على {count} صفحة"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "لم يُعثر على أي صفحة"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(يُفتح في علامة تبويب جديدة)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "التنقل الرئيسي"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "العودة إلى الأعلى"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "طيّ «{label}»"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "توسيع «{label}»"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "تعذّر عرض هذه الصفحة."
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "إعادة المحاولة"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "التبديل بين الوضع الداكن والفاتح (الحالي: {mode})"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "الوضع الداكن"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "الوضع الفاتح"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "وضع النظام"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "فهرس الدليل"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "إغلاق شريط التنقل"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "فتح شريط التنقل أو إغلاقه"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "الصفحة الرئيسية"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "مسار الصفحة"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "طيّ القائمة"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "توسيع القائمة"
+  }
+}

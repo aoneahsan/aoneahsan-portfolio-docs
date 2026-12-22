@@ -1,0 +1,35 @@
+{
+  "link.title.Get Ahsan Mahmood": {
+    "message": "获取 Ahsan Mahmood"
+  },
+  "link.title.Guide": {
+    "message": "指南"
+  },
+  "link.item.label.All places": {
+    "message": "所有地方"
+  },
+  "link.item.label.Compare": {
+    "message": "对比"
+  },
+  "link.item.label.Zaions products": {
+    "message": "Zaions 产品"
+  },
+  "link.item.label.Sitemap": {
+    "message": "网站地图"
+  },
+  "link.item.label.Feed": {
+    "message": "订阅源"
+  },
+  "link.item.label.About the developer": {
+    "message": "关于开发者"
+  },
+  "link.item.label.Projects": {
+    "message": "项目"
+  },
+  "link.item.label.Contact": {
+    "message": "联系"
+  },
+  "copyright": {
+    "message": "Ahsan Mahmood，由 Zaions 团队用心制作"
+  }
+}

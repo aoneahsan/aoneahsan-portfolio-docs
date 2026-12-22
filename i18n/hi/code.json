@@ -1,0 +1,365 @@
+{
+  "site.tagline": {
+    "message": "फ़ुल-स्टैक डेवलपर। मैं काम पूरा करता हूँ, और पूरा तब है जब वह मेरे बिना भी चले।"
+  },
+  "feed.title": {
+    "message": "Ahsan Mahmood: तुलना गाइड"
+  },
+  "feed.description": {
+    "message": "सॉफ़्टवेयर बनवाने के पाँच रास्ते, Ahsan Mahmood के काम के साथ रखकर।"
+  },
+  "feed.category": {
+    "message": "तुलना"
+  },
+  "crumb.guide": {
+    "message": "पोर्टफ़ोलियो गाइड"
+  },
+  "crumb.about": {
+    "message": "डेवलपर के बारे में"
+  },
+  "language.label": {
+    "message": "भाषा"
+  },
+  "showcase.eyebrow": {
+    "message": "जारी काम"
+  },
+  "showcase.title": {
+    "message": "Zaions के और प्रोडक्ट"
+  },
+  "showcase.lead": {
+    "message": "ऐसे प्रोडक्ट जिन्हें खोला जा सकता है, हर एक की अपनी कहानी है।"
+  },
+  "showcase.previous": {
+    "message": "पिछला प्रोडक्ट"
+  },
+  "showcase.play": {
+    "message": "चलाएँ"
+  },
+  "showcase.pause": {
+    "message": "रोकें"
+  },
+  "showcase.next": {
+    "message": "अगला प्रोडक्ट"
+  },
+  "showcase.all": {
+    "message": "Zaions के सभी प्रोडक्ट"
+  },
+  "product.details": {
+    "message": "विस्तार से देखें"
+  },
+  "product.visit": {
+    "message": "{name} खोलें"
+  },
+  "ecosystem.title": {
+    "message": "Zaions के जारी प्रोडक्ट"
+  },
+  "ecosystem.description": {
+    "message": "चौबीस प्रोडक्ट जो Ahsan Mahmood ने Zaions के साथ बनाए: हर एक का सीधा लिंक, वह किस काम का है और उसके दस्तावेज़ का पहला पेज।"
+  },
+  "ecosystem.heading": {
+    "message": "काम जिसे खोला जा सकता है"
+  },
+  "ecosystem.lead": {
+    "message": "ये जारी प्रोडक्ट मैंने Zaions के साथ बनाए हैं। प्रोडक्ट ख़ुद खोलें, या पहले पढ़ें कि कहाँ से शुरू करना है। Waylock अभी परीक्षण में है; बाक़ी सब खुलते हैं।"
+  },
+  "ecosystem.how": {
+    "message": "मैं काम कैसे बनाता और जाँचता हूँ"
+  },
+  "ecosystem.find": {
+    "message": "प्रोडक्ट खोजें"
+  },
+  "ecosystem.views": {
+    "message": "प्रोडक्ट कैसे दिखें"
+  },
+  "ecosystem.view.grid": {
+    "message": "ग्रिड"
+  },
+  "ecosystem.view.list": {
+    "message": "सूची"
+  },
+  "ecosystem.view.table": {
+    "message": "तालिका"
+  },
+  "ecosystem.count": {
+    "message": "{total} में से {count} दिख रहे हैं"
+  },
+  "ecosystem.caption": {
+    "message": "Zaions के जारी प्रोडक्ट, 20 दिसंबर 2026 को जाँचे गए"
+  },
+  "ecosystem.column.product": {
+    "message": "प्रोडक्ट"
+  },
+  "ecosystem.column.question": {
+    "message": "सवाल"
+  },
+  "ecosystem.column.open": {
+    "message": "खोलें"
+  },
+  "ecosystem.none": {
+    "message": "इस खोज से कोई प्रोडक्ट नहीं मिला। सभी देखने के लिए खोज ख़ाली करें।"
+  },
+  "ecosystem.zaions": {
+    "message": "Zaions की साइट"
+  },
+  "ecosystem.team": {
+    "message": "{link}: प्रोडक्ट के पीछे की टीम से मिलें।"
+  },
+  "platform.web.title": {
+    "message": "मेरी साइट"
+  },
+  "platform.web.text": {
+    "message": "मेरे जारी किए प्रोजेक्ट, अब मैं कैसे काम करता हूँ, और मुझसे संपर्क कैसे करें।"
+  },
+  "platform.web.cta": {
+    "message": "aoneahsan.com खोलें"
+  },
+  "platform.android.title": {
+    "message": "Android ऐप"
+  },
+  "platform.android.text": {
+    "message": "वही पोर्टफ़ोलियो, आपके फ़ोन पर।"
+  },
+  "platform.android.cta": {
+    "message": "Google Play से लें"
+  },
+  "platform.docs.title": {
+    "message": "ये पेज"
+  },
+  "platform.docs.text": {
+    "message": "लंबी बातें: मैं कैसे काम करता हूँ, और सॉफ़्टवेयर बनवाने के दूसरे तरीक़ों से यह कैसे अलग है।"
+  },
+  "platform.docs.cta": {
+    "message": "पढ़ें"
+  },
+  "platform.here": {
+    "message": "आप इन्हें यहीं पढ़ रहे हैं"
+  },
+  "apps.title": {
+    "message": "वेब और Android पर Ahsan Mahmood"
+  },
+  "apps.description": {
+    "message": "हर वह जगह जहाँ Ahsan Mahmood काम प्रकाशित करते हैं: साइट aoneahsan.com, Google Play पर उसी पोर्टफ़ोलियो का Android ऐप, और यह लंबी गाइड।"
+  },
+  "apps.lead": {
+    "message": "मेरी साइट, उसी पोर्टफ़ोलियो का Android ऐप, और ये लंबे पेज।"
+  },
+  "product.achat.card": {
+    "message": "AchatAI वेब और Android का चैट ऐप है, जिसमें यूज़रनेम से साइन इन होता है, और ऐसे रूम हैं जिनमें कोई भी लिंक से आ सकता है: सिर्फ़ दिखने वाला नाम, अकाउंट के बिना।"
+  },
+  "product.achat.question": {
+    "message": "फ़ोन नंबर दिए बिना चैट कैसे हो?"
+  },
+  "product.callvault.card": {
+    "message": "CallVault एक Android ऐप है जो वे कॉल रिकॉर्ड करता है जिन्हें वह आपके फ़ोन पर सुन सकता है, उन्हें डिवाइस पर रखता है और बाद में नाम या नोट से ढूँढने में मदद करता है।"
+  },
+  "product.callvault.question": {
+    "message": "कॉल की रिकॉर्डिंग फ़ोन से बाहर कब जाती है?"
+  },
+  "product.capacitor-auth-manager.card": {
+    "message": "Capacitor Auth Manager एक npm पैकेज है जो वेब, Android और iOS पर Google साइन-इन को एक ही कॉल में समेट देता है; इसमें दूसरे प्रोवाइडर भी हैं और Firebase की ज़रूरत नहीं।"
+  },
+  "product.capacitor-auth-manager.question": {
+    "message": "तीन प्लेटफ़ॉर्म में साइन-इन का कितना कोड साझा होना चाहिए?"
+  },
+  "product.clearhire.card": {
+    "message": "ClearHire प्रोफ़ाइल से रिज़्यूमे बनाता है और पुरानी कंपनी के जाँचे हुए अकाउंट से पद और तारीख़ों की पुष्टि करवाता है, ताकि किसी को सिर्फ़ कही हुई बात पर भरोसा न करना पड़े।"
+  },
+  "product.clearhire.question": {
+    "message": "रिज़्यूमे के पीछे कौन-सा सबूत हो सकता है?"
+  },
+  "product.eatthis.card": {
+    "message": "Eat This बताता है कि किसी पोषक तत्व, शरीर के हाल या दिन के समय के लिए क्या खाएँ, और जवाबों को सौ ग्राम पर नहीं, आम परोसी जाने वाली मात्रा पर क्रम में रखता है।"
+  },
+  "product.eatthis.question": {
+    "message": "एक परोसन से असल में क्या मिलता है?"
+  },
+  "product.empora.card": {
+    "message": "Empora WordPress का प्लगइन है: एक इंस्टॉल से WooCommerce की दुकान को वे फ़ीचर मिल जाते हैं जिनके लिए आम तौर पर दर्जन भर प्लगइन लगते हैं, और हर एक का अपना स्विच है।"
+  },
+  "product.empora.question": {
+    "message": "क्या दुकान हर मॉड्यूल चलाए बिना एक प्लगइन लगा सकती है?"
+  },
+  "product.habitforge.card": {
+    "message": "HabitForge हर आदत को रस्सी की तरह दिखाता है: हर बार दर्ज करने पर मोटी होती है और छूटे हुए दिन पर उधड़ती है, गिनती शून्य पर नहीं गिरती।"
+  },
+  "product.habitforge.question": {
+    "message": "सिलसिला टूटने पर आदत का इतिहास क्या दिखाता है?"
+  },
+  "product.labflow.card": {
+    "message": "LabFlow लैब का सॉफ़्टवेयर है जो मरीज़ के सैंपल को ऑर्डर से जारी नतीजे तक देखता है, और हर नतीजे को दूसरा व्यक्ति मंज़ूर करता है।"
+  },
+  "product.labflow.question": {
+    "message": "लैब का नतीजा प्रक्रिया से बाहर जाने को कब तैयार होता है?"
+  },
+  "product.lifewell.card": {
+    "message": "LifeWell एक व्यक्ति की ज़िंदगी का निजी रिकॉर्ड रखता है: सेहत के माप, दवाएँ, मूड, परिवार, यादें और लक्ष्य, वेब और Android पर।"
+  },
+  "product.lifewell.question": {
+    "message": "सेहत के कौन-से रिकॉर्ड साथ रहने चाहिए?"
+  },
+  "product.linux-cleanup.card": {
+    "message": "linux-cleanup Linux के टर्मिनल और डेस्कटॉप का टूल है: दिखाता है कि कौन-से कैश और लॉग डिस्क घेर रहे हैं, सफ़ाई का अभ्यास करता है, और आपके कहने पर हटाता है।"
+  },
+  "product.linux-cleanup.question": {
+    "message": "सफ़ाई का टूल हटाने से पहले क्या दिखा सकता है?"
+  },
+  "product.macleanup.card": {
+    "message": "macleanup macOS के टर्मिनल और डेस्कटॉप का सफ़ाई टूल है: कैश, लॉग और पुराने बिल्ड का बचा सामान नंबर वाले हिस्सों में बँटा है, जिन्हें एक-एक करके चलाया जा सकता है।"
+  },
+  "product.macleanup.question": {
+    "message": "देखभाल के टूल को किन फ़ोल्डर से दूर रहना चाहिए?"
+  },
+  "product.native-update.card": {
+    "message": "Native Update Capacitor ऐप के वेब हिस्से का हस्ताक्षरित सुधार सीधे उन फ़ोनों पर भेजता है जिनमें ऐप है, स्टोर की एक और समीक्षा का इंतज़ार किए बिना।"
+  },
+  "product.native-update.question": {
+    "message": "स्टोर की समीक्षा के दौरान ऐप के कौन-से बदलाव जारी हो सकते हैं?"
+  },
+  "product.netcage.card": {
+    "message": "NetCage एक Android ऐप है जो आपके चुने हुए ऐप का Wi-Fi या मोबाइल डेटा रोकता है, हाथ से या तय समय पर, जबकि बाक़ी फ़ोन ऑनलाइन रहता है।"
+  },
+  "product.netcage.question": {
+    "message": "क्या फ़ोन को ऑनलाइन रखकर एक ऐप को ऑफ़लाइन किया जा सकता है?"
+  },
+  "product.pregnancypal.card": {
+    "message": "PregnancyPal वेब और Android पर गर्भावस्था की डायरी है: रोज़ के नोट, हलचल की गिनती, दवाएँ और डॉक्टर से पूछने वाले सवाल, सब एक निजी जगह पर।"
+  },
+  "product.pregnancypal.question": {
+    "message": "गर्भावस्था के नोट डॉक्टर की मुलाक़ात तक कैसे पहुँचते हैं?"
+  },
+  "product.rentparty.card": {
+    "message": "Rent Party ज़मीन-जायदाद ख़रीदने का बोर्ड गेम है, दो से आठ लोगों के लिए: एक ही फ़ोन के आसपास, कंप्यूटर वाले खिलाड़ियों के ख़िलाफ़, या लिंक से दोस्तों के साथ ऑनलाइन।"
+  },
+  "product.rentparty.question": {
+    "message": "जायदाद वाला गेम कैसे याद रखता है कि आप कहाँ रुके थे?"
+  },
+  "product.slackvault.card": {
+    "message": "SlackVault Slack के वे संदेश और फ़ाइलें जो अब भी दिखती हैं, आपकी टीम के स्टोरेज में कॉपी करता है, ताकि बाद में उन्हें खोजा और निकाला जा सके।"
+  },
+  "product.slackvault.question": {
+    "message": "टीम को अपनी कॉपी चाहिए, तो Slack का इतिहास कहाँ जाता है?"
+  },
+  "product.smsapp.card": {
+    "message": "SMS App आपके Android फ़ोन और SIM से एक संदेश कई लोगों को भेजता है। ब्राउज़र में एक बार लिखें, कुल गिनती देखें और भेजना शुरू करें।"
+  },
+  "product.smsapp.question": {
+    "message": "तय समय का SMS असल में कहाँ से जाता है?"
+  },
+  "product.strata-storage.card": {
+    "message": "Strata Storage एक npm पैकेज है जो ब्राउज़र स्टोरेज, SQLite, फ़ाइलों और फ़ोन के सुरक्षित स्टोरेज के लिए एक ही API देता है, और ख़ुद किसी दूसरे पैकेज पर निर्भर नहीं है।"
+  },
+  "product.strata-storage.question": {
+    "message": "ऐप वेब से नेटिव बने, तो क्या वही रहता है?"
+  },
+  "product.tilawah.card": {
+    "message": "Tilawah वीडियो कोर्स से, अपनी रफ़्तार पर, और शिक्षक के साथ अकेले में होने वाली लाइव क्लास से Tajweed और Tafseer सिखाता है, जिसे ऑनलाइन बुक किया जा सकता है।"
+  },
+  "product.tilawah.question": {
+    "message": "सीखने वाला तिलावत के पाठ पर वापस कैसे आता है?"
+  },
+  "product.trizlink.card": {
+    "message": "Trizlink क्रिएटर, मार्केटिंग करने वालों और छोटी टीमों के लिए लिंक का प्लेटफ़ॉर्म है: छोटे लिंक, प्रोफ़ाइल पेज, QR कोड और क्लिक की रिपोर्ट एक साथ।"
+  },
+  "product.trizlink.question": {
+    "message": "छोटा लिंक साझा होने के बाद क्या होता है?"
+  },
+  "product.video-controls-plus.card": {
+    "message": "Video Controls Plus ब्राउज़र एक्सटेंशन है जो आपके देखे जा रहे वीडियो का हिस्सा दोहराता है, फ़्रेम-दर-फ़्रेम चलता है, धीमी आवाज़ बढ़ाता है और रफ़्तार बदलता है।"
+  },
+  "product.video-controls-plus.question": {
+    "message": "प्ले दबाने के अलावा दर्शक क्या कर सकता है?"
+  },
+  "product.waylock.card": {
+    "message": "Waylock Android पर रास्ते की योजना बनाने वाला ऐप है, जो अभी परीक्षण में है। इसका विचार: पक्के किए पड़ाव वहीं रहें और बाक़ी को ऐप नए क्रम में लगाए।"
+  },
+  "product.waylock.question": {
+    "message": "अगर एक पड़ाव को अपनी जगह पर ही रहना हो?"
+  },
+  "product.windowsweep.card": {
+    "message": "windowsweep Windows कंप्यूटर के कैश और बचे सामान को तीन क़दमों में साफ़ करता है: जाँच सिर्फ़ मापती है, अभ्यास हर पाथ दिखाता है, फिर असली सफ़ाई होती है।"
+  },
+  "product.windowsweep.question": {
+    "message": "Windows की सफ़ाई रिपोर्ट को क्या बताना चाहिए?"
+  },
+  "product.ztools.card": {
+    "message": "ZTools ऑनलाइन टूल का संग्रह है जिसमें खोजा जा सकता है, दो मिनट वाले कामों के लिए: फ़ोटो का आकार बदलना, फ़ाइल बदलना, JSON पढ़ना, QR कोड बनाना।"
+  },
+  "product.ztools.question": {
+    "message": "एक बार काम आने वाला डेवलपर टूल कहाँ रखें?"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "कुछ नहीं मिला"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "सभी नतीजे देखें"
+  },
+  "theme.SearchBar.label": {
+    "message": "खोजें"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "“{query}” के नतीजे"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "इस गाइड में खोजें"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "{count} पेज मिला|{count} पेज मिले"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "कोई पेज नहीं मिला"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(नए टैब में खुलता है)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "मुख्य नेविगेशन"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "वापस ऊपर"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "“{label}” समेटें"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "“{label}” खोलें"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "यह पेज खुल नहीं पाया।"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "फिर कोशिश करें"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "गहरा या हल्का रंग चुनें (अभी {mode})"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "गहरा"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "हल्का"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "सिस्टम के मुताबिक़"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "गाइड की सूची"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "नेविगेशन बंद करें"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "नेविगेशन खोलें या बंद करें"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "होम पेज"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "पेज का रास्ता"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "मेन्यू समेटें"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "मेन्यू खोलें"
+  }
+}
