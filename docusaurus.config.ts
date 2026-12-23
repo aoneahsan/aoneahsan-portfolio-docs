@@ -1,7 +1,8 @@
 import {readFileSync} from 'node:fs';
+import {createRequire} from 'node:module';
 import path from 'node:path';
 import lunr from 'lunr';
-import type {Config} from '@docusaurus/types';
+import type {Config, Plugin} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import feedPlugin from './plugins/feed';
 import {APPS_LASTMOD, OTHER_PLATFORMS} from './src/data/platforms';
@@ -11,6 +12,13 @@ import {appHref, DEFAULT_LOCALE, LOCALES} from './src/i18n/locales';
 import english from './src/i18n/en.json';
 
 const siteUrl = 'https://docs.aoneahsan.com';
+
+// The classic theme starts its code highlighter on every page, and no page here has code to colour (`src/theme/CodeBlock`).
+const highlighterStart = path.join(path.dirname(createRequire(import.meta.url).resolve('@docusaurus/theme-classic/package.json')), 'lib', 'prism-include-languages');
+const withoutHighlighter = (): Plugin => ({
+  name: 'without-highlighter',
+  configureWebpack: () => ({resolve: {alias: {[highlighterStart]: false, [`${highlighterStart}.js`]: false}}}),
+});
 
 // Docusaurus reads this file once per language and names the one being built here.
 const code = process.env.DOCUSAURUS_CURRENT_LOCALE ?? DEFAULT_LOCALE;
@@ -97,7 +105,7 @@ const config: Config = {
     faster: true,
   },
   onBrokenLinks: 'throw',
-  markdown: {mermaid: true, format: 'detect', hooks: {onBrokenMarkdownLinks: 'throw'}},
+  markdown: {format: 'detect', hooks: {onBrokenMarkdownLinks: 'throw'}},
   i18n: {
     defaultLocale: DEFAULT_LOCALE,
     locales: LOCALES.map((row) => row.code),
@@ -109,7 +117,6 @@ const config: Config = {
     }])),
   },
   themes: [
-    '@docusaurus/theme-mermaid',
     // Named by package and imported plugins, never require.resolve(): Docusaurus ships the site config to the
     // browser, and a resolved path would publish this machine's folders (plugins/feed.ts fails the build if it does).
     ['@easyops-cn/docusaurus-search-local', {
@@ -127,6 +134,7 @@ const config: Config = {
   ],
   plugins: [
     feedPlugin,
+    withoutHighlighter,
     // Retired tag pages lead to real pages; plugins/seo-contract.mts re-checks every one after the build. They were only
     // ever English.
     ...(code === DEFAULT_LOCALE ? [['@docusaurus/plugin-client-redirects', {redirects: SEO_REDIRECTS.map(({to, from}) => ({to, from: [...from]}))}] as [string, object]] : []),
