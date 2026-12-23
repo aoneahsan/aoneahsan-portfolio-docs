@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkaoneahsan_portfolio_docs=self.webpackChunkaoneahsan_portfolio_docs||[]).push([["8304"],{6883(e,o,a){a.d(o,{createInfoServices:()=>s.v});var s=a(1982);a(184)}}]);

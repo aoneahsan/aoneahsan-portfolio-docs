@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkaoneahsan_portfolio_docs=self.webpackChunkaoneahsan_portfolio_docs||[]).push([["106"],{9558(e,n,o){o.d(n,{A:()=>a});var s=o(4848);function a({children:e}){return(0,s.jsx)("pre",{tabIndex:0,children:(0,s.jsx)("code",{children:e})})}o(6540)}}]);
