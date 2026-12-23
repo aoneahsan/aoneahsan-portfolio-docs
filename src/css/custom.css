@@ -61,8 +61,12 @@ html[data-theme='dark'] {
 .markdown { max-width: 780px; }
 .markdown :is(p, li) { --ifm-link-decoration: underline; }
 /* A line of text stays under 80 characters: 33 times its own size, about 76 in this face. */
-main :is(p, li, dd, blockquote), footer p, section p { max-width: min(100%, 33em); }
-main header > p { max-width: min(100%, 33em) !important; }
+/* Arabic and Urdu letters are narrower, so theirs is shorter. */
+:root { --measure-read: 33em; }
+html[lang='ar'] { --measure-read: 29em; }
+html[lang='ur'] { --measure-read: 27em; }
+main :is(p, li, dd, blockquote), footer p, section p { max-width: min(100%, var(--measure-read)); }
+main header > p { max-width: min(100%, var(--measure-read)) !important; }
 
 @media (max-width: 996px) { .navbar-sidebar { z-index: 20; } }
 
