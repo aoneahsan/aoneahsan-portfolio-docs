@@ -10,6 +10,8 @@ export interface EcosystemProduct {
   readonly card: string;
   readonly question: string;
   readonly logo: string;
+  /** His own order, on his main products only. The roster file lists them first, in this order. */
+  readonly mainOrder?: number;
 }
 
 export const ECOSYSTEM_SOURCE_COMMIT = roster.sourceCommit;
@@ -27,3 +29,6 @@ export const ECOSYSTEM_PRODUCTS: readonly EcosystemProduct[] = released.map((pro
   card: text(`product.${product.id}.card` as TextId),
   question: text(`product.${product.id}.question` as TextId),
 }));
+
+/** The carousel shows his main products. `/ecosystem` holds every one. */
+export const MAIN_PRODUCTS: readonly EcosystemProduct[] = ECOSYSTEM_PRODUCTS.filter((product) => product.mainOrder !== undefined);

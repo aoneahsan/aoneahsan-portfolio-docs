@@ -3,6 +3,83 @@
   "currentProductId": "aoneahsan-portfolio",
   "products": [
     {
+      "id": "rentparty",
+      "name": "Rent Party",
+      "category": "web-app",
+      "liveUrl": "https://rentparty.aoneahsan.com",
+      "docsUrl": "https://rentparty-docs.aoneahsan.com",
+      "card": "Rent Party is a property-trading board game for two to eight people on one shared phone, against computer characters, or online with friends who join by link.",
+      "question": "How does a property game keep its place between sessions?",
+      "logo": "/img/ecosystem/rentparty.svg",
+      "mainOrder": 1
+    },
+    {
+      "id": "lifewell",
+      "name": "LifeWell",
+      "category": "web-app",
+      "liveUrl": "https://lifewell.aoneahsan.com",
+      "docsUrl": "https://lifewell-docs.aoneahsan.com",
+      "card": "LifeWell keeps one private record of a person's life: health readings, medicines, moods, family, memories and plans, on the web and in an Android app too.",
+      "question": "Which health notes belong together?",
+      "logo": "/img/ecosystem/lifewell.svg",
+      "mainOrder": 2
+    },
+    {
+      "id": "native-update",
+      "name": "Native Update",
+      "category": "saas-package",
+      "liveUrl": "https://nativeupdate.aoneahsan.com",
+      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "card": "Native Update sends a signed fix for the web part of a Capacitor app straight to the phones that have it installed, without waiting for a new store review.",
+      "question": "Which app changes can ship while store review waits?",
+      "logo": "/img/ecosystem/native-update.svg",
+      "mainOrder": 3
+    },
+    {
+      "id": "labflow",
+      "name": "LabFlow",
+      "category": "web-app",
+      "liveUrl": "https://labflow.aoneahsan.com",
+      "docsUrl": "https://labflow-docs.aoneahsan.com",
+      "card": "LabFlow is laboratory software that follows a patient's sample from the order to the released result, with a second person approving each result on the way.",
+      "question": "When is a lab result ready to leave the workflow?",
+      "logo": "/img/ecosystem/labflow.svg",
+      "mainOrder": 5
+    },
+    {
+      "id": "video-controls-plus",
+      "name": "Video Controls Plus",
+      "category": "browser-extension",
+      "liveUrl": "https://vcpeai.aoneahsan.com",
+      "docsUrl": "https://vcpeai-docs.aoneahsan.com",
+      "card": "Video Controls Plus is a browser extension that loops a section, steps frame by frame, boosts quiet sound and changes speed on the videos you already watch.",
+      "question": "What can a viewer do beyond pressing play?",
+      "logo": "/img/ecosystem/video-controls-plus.svg",
+      "mainOrder": 6
+    },
+    {
+      "id": "ztools",
+      "name": "ZTools",
+      "category": "web-app",
+      "liveUrl": "https://ztools.zaions.com",
+      "docsUrl": "https://ztools-docs.zaions.com",
+      "card": "ZTools is a searchable set of small online tools for jobs of two minutes: resize a photo, convert a file, read a block of JSON, or make a QR code to print out.",
+      "question": "Where should a one-off developer utility live?",
+      "logo": "/img/ecosystem/ztools.svg",
+      "mainOrder": 7
+    },
+    {
+      "id": "windowsweep",
+      "name": "windowsweep",
+      "category": "desktop-app-cli",
+      "liveUrl": "https://windowsweep.aoneahsan.com",
+      "docsUrl": "https://windowsweep-docs.aoneahsan.com",
+      "card": "windowsweep clears caches and leftovers from a Windows PC in three steps: a scan that only measures, a dry run that lists each path, and then the real run.",
+      "question": "What should a Windows cleanup receipt tell you?",
+      "logo": "/img/ecosystem/windowsweep.svg",
+      "mainOrder": 8
+    },
+    {
       "id": "achat",
       "name": "AchatAI",
       "category": "web-app",
@@ -10,7 +87,63 @@
       "docsUrl": "https://achat-docs.aoneahsan.com",
       "card": "AchatAI is a web and Android messenger you can join with a username, plus rooms anyone can enter from a link with only a display name and no account at all.",
       "question": "How can people connect without sharing a phone number?",
-      "logo": "/img/ecosystem/achat.svg"
+      "logo": "/img/ecosystem/achat.svg",
+      "mainOrder": 9
+    },
+    {
+      "id": "clearhire",
+      "name": "ClearHire",
+      "category": "web-app",
+      "liveUrl": "https://clearhire.aoneahsan.com",
+      "docsUrl": "https://clearhire-docs.aoneahsan.com",
+      "card": "ClearHire builds a resume from one profile and lets a verified account at a past employer confirm the job and its dates, so a reader need not take your word.",
+      "question": "What evidence can sit behind a resume?",
+      "logo": "/img/ecosystem/clearhire.svg",
+      "mainOrder": 10
+    },
+    {
+      "id": "netcage",
+      "name": "NetCage",
+      "category": "mobile-app",
+      "liveUrl": "https://netcage.aoneahsan.com",
+      "docsUrl": "https://netcage-docs.aoneahsan.com",
+      "card": "NetCage is an Android app that blocks Wi-Fi or mobile data for the apps you choose, by hand or on a schedule, while the rest of the phone stays connected.",
+      "question": "Can one app go offline without disconnecting the phone?",
+      "logo": "/img/ecosystem/netcage.svg",
+      "mainOrder": 11
+    },
+    {
+      "id": "habitforge",
+      "name": "HabitForge",
+      "category": "web-app",
+      "liveUrl": "https://habitforge.aoneahsan.com",
+      "docsUrl": "https://habitforge-docs.aoneahsan.com",
+      "card": "HabitForge shows each habit as a rope that thickens with every check-in and frays where you missed a day, instead of a streak that drops to zero after one.",
+      "question": "What does a habit history show when a streak breaks?",
+      "logo": "/img/ecosystem/habitforge.svg",
+      "mainOrder": 12
+    },
+    {
+      "id": "empora",
+      "name": "Empora",
+      "category": "wordpress-plugin-saas",
+      "liveUrl": "https://empora.aoneahsan.com",
+      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "card": "Empora is a WordPress plugin that gives a WooCommerce shop one install for the features it would otherwise collect from a dozen plugins, each switched on alone.",
+      "question": "Can a store install one plugin without adopting every module?",
+      "logo": "/img/ecosystem/empora.svg",
+      "mainOrder": 13
+    },
+    {
+      "id": "trizlink",
+      "name": "Trizlink",
+      "category": "web-app",
+      "liveUrl": "https://trizlink.com",
+      "docsUrl": "https://docs.trizlink.com",
+      "card": "Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages, QR codes and click reports in one workspace.",
+      "question": "What happens after a short link is shared?",
+      "logo": "/img/ecosystem/trizlink.svg",
+      "mainOrder": 14
     },
     {
       "id": "callvault",
@@ -20,7 +153,63 @@
       "docsUrl": "https://callvault-docs.aoneahsan.com",
       "card": "CallVault is an Android app that records the calls your phone lets it hear, keeps them on the device, and makes them easy to find again later by name or note.",
       "question": "When does a call recording leave the phone?",
-      "logo": "/img/ecosystem/callvault.svg"
+      "logo": "/img/ecosystem/callvault.svg",
+      "mainOrder": 15
+    },
+    {
+      "id": "pregnancypal",
+      "name": "PregnancyPal",
+      "category": "web-app",
+      "liveUrl": "https://pregnancypal.aoneahsan.com",
+      "docsUrl": "https://pregnancypal-docs.aoneahsan.com",
+      "card": "PregnancyPal is a pregnancy diary for the web and Android that keeps daily notes, kick counts, medicines and questions for the doctor in one private place.",
+      "question": "How can pregnancy notes travel to an appointment?",
+      "logo": "/img/ecosystem/pregnancypal.svg",
+      "mainOrder": 16
+    },
+    {
+      "id": "tilawah",
+      "name": "Tilawah",
+      "category": "web-app",
+      "liveUrl": "https://tilawah.aoneahsan.com",
+      "card": "Tilawah teaches Tajweed and Tafseer through recorded video courses taken at your own pace, with live one-to-one sessions you can book with a teacher online.",
+      "question": "How does a learner return to a recitation lesson?",
+      "logo": "/img/ecosystem/tilawah.svg",
+      "docsUrl": null,
+      "mainOrder": 17
+    },
+    {
+      "id": "macleanup",
+      "name": "macleanup",
+      "category": "desktop-app-cli",
+      "liveUrl": "https://macleanup.aoneahsan.com",
+      "docsUrl": "https://macleanup-docs.aoneahsan.com",
+      "card": "macleanup is a command-line and desktop cleaner for macOS that splits caches, logs and old build files into numbered sections, so you can run one at a time.",
+      "question": "Which folders should a maintenance tool refuse?",
+      "logo": "/img/ecosystem/macleanup.svg",
+      "mainOrder": 18
+    },
+    {
+      "id": "linux-cleanup",
+      "name": "linux-cleanup",
+      "category": "desktop-app-cli",
+      "liveUrl": "https://linux-cleanup.aoneahsan.com/",
+      "docsUrl": "https://linux-cleanup-docs.aoneahsan.com",
+      "card": "linux-cleanup is a terminal and desktop tool for Linux that shows which caches and logs take up space, rehearses the cleanup, and removes them when you ask.",
+      "question": "What can a cleanup tool show before deletion?",
+      "logo": "/img/ecosystem/linux-cleanup.svg",
+      "mainOrder": 19
+    },
+    {
+      "id": "waylock",
+      "name": "Waylock",
+      "category": "mobile-app",
+      "liveUrl": "https://waylock.aoneahsan.com",
+      "docsUrl": "https://waylock-docs.aoneahsan.com",
+      "card": "Waylock is an Android route planner in testing, built on one idea: the stops you fix stay where you put them while the app reorders the others around each one.",
+      "question": "What if one stop must stay where it is?",
+      "logo": "/img/ecosystem/waylock.svg",
+      "mainOrder": 20
     },
     {
       "id": "capacitor-auth-manager",
@@ -33,16 +222,6 @@
       "logo": "/img/ecosystem/capacitor-auth-manager.svg"
     },
     {
-      "id": "clearhire",
-      "name": "ClearHire",
-      "category": "web-app",
-      "liveUrl": "https://clearhire.aoneahsan.com",
-      "docsUrl": "https://clearhire-docs.aoneahsan.com",
-      "card": "ClearHire builds a resume from one profile and lets a verified account at a past employer confirm the job and its dates, so a reader need not take your word.",
-      "question": "What evidence can sit behind a resume?",
-      "logo": "/img/ecosystem/clearhire.svg"
-    },
-    {
       "id": "eatthis",
       "name": "Eat This",
       "category": "mobile-app",
@@ -51,106 +230,6 @@
       "card": "Eat This answers which food to eat for a nutrient, a feeling or the time of day, and ranks every answer by an ordinary serving, not by a hundred grams of it.",
       "question": "What does one serving actually provide?",
       "logo": "/img/ecosystem/eatthis.svg"
-    },
-    {
-      "id": "empora",
-      "name": "Empora",
-      "category": "wordpress-plugin-saas",
-      "liveUrl": "https://empora.aoneahsan.com",
-      "docsUrl": "https://empora-docs.aoneahsan.com",
-      "card": "Empora is a WordPress plugin that gives a WooCommerce shop one install for the features it would otherwise collect from a dozen plugins, each switched on alone.",
-      "question": "Can a store install one plugin without adopting every module?",
-      "logo": "/img/ecosystem/empora.svg"
-    },
-    {
-      "id": "habitforge",
-      "name": "HabitForge",
-      "category": "web-app",
-      "liveUrl": "https://habitforge.aoneahsan.com",
-      "docsUrl": "https://habitforge-docs.aoneahsan.com",
-      "card": "HabitForge shows each habit as a rope that thickens with every check-in and frays where you missed a day, instead of a streak that drops to zero after one.",
-      "question": "What does a habit history show when a streak breaks?",
-      "logo": "/img/ecosystem/habitforge.svg"
-    },
-    {
-      "id": "labflow",
-      "name": "LabFlow",
-      "category": "web-app",
-      "liveUrl": "https://labflow.aoneahsan.com",
-      "docsUrl": "https://labflow-docs.aoneahsan.com",
-      "card": "LabFlow is laboratory software that follows a patient's sample from the order to the released result, with a second person approving each result on the way.",
-      "question": "When is a lab result ready to leave the workflow?",
-      "logo": "/img/ecosystem/labflow.svg"
-    },
-    {
-      "id": "lifewell",
-      "name": "LifeWell",
-      "category": "web-app",
-      "liveUrl": "https://lifewell.aoneahsan.com",
-      "docsUrl": "https://lifewell-docs.aoneahsan.com",
-      "card": "LifeWell keeps one private record of a person's life: health readings, medicines, moods, family, memories and plans, on the web and in an Android app too.",
-      "question": "Which health notes belong together?",
-      "logo": "/img/ecosystem/lifewell.svg"
-    },
-    {
-      "id": "linux-cleanup",
-      "name": "linux-cleanup",
-      "category": "desktop-app-cli",
-      "liveUrl": "https://linux-cleanup.aoneahsan.com/",
-      "docsUrl": "https://linux-cleanup-docs.aoneahsan.com",
-      "card": "linux-cleanup is a terminal and desktop tool for Linux that shows which caches and logs take up space, rehearses the cleanup, and removes them when you ask.",
-      "question": "What can a cleanup tool show before deletion?",
-      "logo": "/img/ecosystem/linux-cleanup.svg"
-    },
-    {
-      "id": "macleanup",
-      "name": "macleanup",
-      "category": "desktop-app-cli",
-      "liveUrl": "https://macleanup.aoneahsan.com",
-      "docsUrl": "https://macleanup-docs.aoneahsan.com",
-      "card": "macleanup is a command-line and desktop cleaner for macOS that splits caches, logs and old build files into numbered sections, so you can run one at a time.",
-      "question": "Which folders should a maintenance tool refuse?",
-      "logo": "/img/ecosystem/macleanup.svg"
-    },
-    {
-      "id": "native-update",
-      "name": "Native Update",
-      "category": "saas-package",
-      "liveUrl": "https://nativeupdate.aoneahsan.com",
-      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
-      "card": "Native Update sends a signed fix for the web part of a Capacitor app straight to the phones that have it installed, without waiting for a new store review.",
-      "question": "Which app changes can ship while store review waits?",
-      "logo": "/img/ecosystem/native-update.svg"
-    },
-    {
-      "id": "netcage",
-      "name": "NetCage",
-      "category": "mobile-app",
-      "liveUrl": "https://netcage.aoneahsan.com",
-      "docsUrl": "https://netcage-docs.aoneahsan.com",
-      "card": "NetCage is an Android app that blocks Wi-Fi or mobile data for the apps you choose, by hand or on a schedule, while the rest of the phone stays connected.",
-      "question": "Can one app go offline without disconnecting the phone?",
-      "logo": "/img/ecosystem/netcage.svg"
-    },
-    {
-      "id": "pregnancypal",
-      "name": "PregnancyPal",
-      "category": "web-app",
-      "liveUrl": "https://pregnancypal.aoneahsan.com",
-      "docsUrl": "https://pregnancypal-docs.aoneahsan.com",
-      "card": "PregnancyPal is a pregnancy diary for the web and Android that keeps daily notes, kick counts, medicines and questions for the doctor in one private place.",
-      "question": "How can pregnancy notes travel to an appointment?",
-      "logo": "/img/ecosystem/pregnancypal.svg"
-    },
-    {
-      "id": "rentparty",
-      "name": "Rent Party",
-      "category": "web-app",
-      "liveUrl": "https://rentparty.aoneahsan.com",
-      "docsUrl": "https://rentparty-docs.aoneahsan.com",
-      "card": "Rent Party is a property-trading board game for two to eight people on one shared phone, against computer characters, or online with friends who join by link.",
-      "question": "How does a property game keep its place between sessions?",
-      "logo": "/img/ecosystem/rentparty.svg"
     },
     {
       "id": "slackvault",
@@ -181,66 +260,6 @@
       "card": "Strata Storage is an npm package with one API for browser storage, SQLite, files and the phone's own secure store, and no dependencies of its own to install.",
       "question": "What stays consistent when an app moves from web to native?",
       "logo": "/img/ecosystem/strata-storage.svg"
-    },
-    {
-      "id": "tilawah",
-      "name": "Tilawah",
-      "category": "web-app",
-      "liveUrl": "https://tilawah.aoneahsan.com",
-      "card": "Tilawah teaches Tajweed and Tafseer through recorded video courses taken at your own pace, with live one-to-one sessions you can book with a teacher online.",
-      "question": "How does a learner return to a recitation lesson?",
-      "logo": "/img/ecosystem/tilawah.svg",
-      "docsUrl": null
-    },
-    {
-      "id": "trizlink",
-      "name": "Trizlink",
-      "category": "web-app",
-      "liveUrl": "https://trizlink.com",
-      "docsUrl": "https://docs.trizlink.com",
-      "card": "Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages, QR codes and click reports in one workspace.",
-      "question": "What happens after a short link is shared?",
-      "logo": "/img/ecosystem/trizlink.svg"
-    },
-    {
-      "id": "video-controls-plus",
-      "name": "Video Controls Plus",
-      "category": "browser-extension",
-      "liveUrl": "https://vcpeai.aoneahsan.com",
-      "docsUrl": "https://vcpeai-docs.aoneahsan.com",
-      "card": "Video Controls Plus is a browser extension that loops a section, steps frame by frame, boosts quiet sound and changes speed on the videos you already watch.",
-      "question": "What can a viewer do beyond pressing play?",
-      "logo": "/img/ecosystem/video-controls-plus.svg"
-    },
-    {
-      "id": "waylock",
-      "name": "Waylock",
-      "category": "mobile-app",
-      "liveUrl": "https://waylock.aoneahsan.com",
-      "docsUrl": "https://waylock-docs.aoneahsan.com",
-      "card": "Waylock is an Android route planner in testing, built on one idea: the stops you fix stay where you put them while the app reorders the others around each one.",
-      "question": "What if one stop must stay where it is?",
-      "logo": "/img/ecosystem/waylock.svg"
-    },
-    {
-      "id": "windowsweep",
-      "name": "windowsweep",
-      "category": "desktop-app-cli",
-      "liveUrl": "https://windowsweep.aoneahsan.com",
-      "docsUrl": "https://windowsweep-docs.aoneahsan.com",
-      "card": "windowsweep clears caches and leftovers from a Windows PC in three steps: a scan that only measures, a dry run that lists each path, and then the real run.",
-      "question": "What should a Windows cleanup receipt tell you?",
-      "logo": "/img/ecosystem/windowsweep.svg"
-    },
-    {
-      "id": "ztools",
-      "name": "ZTools",
-      "category": "web-app",
-      "liveUrl": "https://ztools.zaions.com",
-      "docsUrl": "https://ztools-docs.zaions.com",
-      "card": "ZTools is a searchable set of small online tools for jobs of two minutes: resize a photo, convert a file, read a block of JSON, or make a QR code to print out.",
-      "question": "Where should a one-off developer utility live?",
-      "logo": "/img/ecosystem/ztools.svg"
     }
   ]
 }
