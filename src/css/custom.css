@@ -47,9 +47,10 @@ html[data-theme='dark'] {
   --ifm-navbar-background-color: #1c120b;
 }
 
-.navbar__logo { height: 35px; }
+.navbar__logo { height: 27px; }
 .navbar__logo img { width: auto; height: 100%; }
-@media (max-width: 480px) { .navbar .navbar__brand .navbar__logo, .navbar .navbar__brand .navbar__logo img { height: 27px; } }
+.navbar .navbar__brand .navbar__logo, .navbar .navbar__brand .navbar__logo img { height: 27px; }
+@media (min-width: 481px) { .navbar .navbar__brand .navbar__logo, .navbar .navbar__brand .navbar__logo img { height: 35px; } }
 .navbar__brand { min-width: 0; }
 .navbar { border-bottom: 1px solid rgba(241, 150, 0, .16); }
 .theme-doc-sidebar-item-link-level-1.menu__list-item-collapsible--active,
@@ -59,6 +60,10 @@ html[data-theme='dark'] {
 .markdown h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.05; }
 .markdown { max-width: 780px; }
 .markdown :is(p, li) { --ifm-link-decoration: underline; }
+/* A line of text stays under 80 characters: 33 times its own size, about 76 in this face. */
+main :is(p, li, dd, blockquote), footer p, section p { max-width: min(100%, 33em); }
+main header > p { max-width: min(100%, 33em) !important; }
+
 @media (max-width: 996px) { .navbar-sidebar { z-index: 20; } }
 
 /* The bar: one line in every language. Projects and Contact are in the footer and the phone menu too, so they give way. */
@@ -83,6 +88,27 @@ html[data-theme='dark'] {
   .navbar-search .navbar__search-input:not(:focus) { width: 44px; padding: 0; color: transparent; }
   .navbar-search .navbar__search-input:not(:focus)::placeholder { color: transparent; }
 }
+/* Anything a finger can press is 44px. In a sentence the room is padding, which leaves the line where it was. */
+@media (any-pointer: coarse) {
+  .navbar__toggle, .navbar__brand, .navbar__link, .navbar .clean-btn, .navbar-sidebar .clean-btn { min-width: 44px; min-height: 44px; }
+  .navbar__search-input { height: 44px; }
+  .breadcrumbs__link, .footer__link-item, .menu__link, .table-of-contents__link { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
+  .breadcrumbs__link { justify-content: center; }
+  .theme-doc-toc-mobile > .clean-btn { min-height: 44px; }
+  main .button, main article > div > a, section :is(a, button):not(p a) { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+  main button { min-width: 44px; min-height: 44px; }
+  main input { min-height: 44px; font-size: 1rem; }
+  main :is(p, td, dd, li) > a:not(.button) { padding-block: calc((44px - 1.15em) / 2); }
+  main li > a:not(.button) { padding-inline: .25rem; margin-inline: -.25rem; }
+}
+/* The theme hides the bar's links below 997px and the menu button above it, so each gets its layout only where it shows. */
+@media (any-pointer: coarse) and (min-width: 997px) {
+  .navbar__link { display: inline-flex; align-items: center; }
+  .navbar [class*='colorModeToggle'] { width: 44px; height: 44px; }
+}
+@media (any-pointer: coarse) and (max-width: 996px) { .navbar__toggle { display: inline-flex; align-items: center; justify-content: center; } }
+@media (any-pointer: coarse) { .breadcrumbs__link svg { top: 0; margin: 0; } }
+
 /* A Latin product name inside a link stays inside it when two links sit side by side. */
 html[dir='rtl'] a { unicode-bidi: isolate; }
 html[dir='rtl'] .navbar-search .navbar__search-input { direction: rtl; }

@@ -1,6 +1,6 @@
 .page { max-width: 78rem; }
 .eyebrow { color: var(--ifm-color-primary); font-size: .8rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
-.lead { max-width: 49rem; font-size: clamp(1.08rem, 2vw, 1.3rem); line-height: 1.65; }
+.lead { max-width: 33em; font-size: clamp(1.08rem, 2vw, 1.3rem); line-height: 1.65; }
 .toolbar { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem; margin-top: 2.5rem; }
 .toolbar label { display: grid; gap: .35rem; font-weight: 650; }
 .toolbar input { min-width: min(20rem, 80vw); padding: .6rem .75rem; border: 1px solid var(--ifm-color-emphasis-400); border-radius: var(--ifm-global-border-radius); background: var(--ifm-background-surface-color); color: var(--ifm-font-color-base); }

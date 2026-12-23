@@ -2,7 +2,7 @@
 .button { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-width: 44px; min-height: 44px; padding: 0; border: 0; border-radius: var(--ifm-global-border-radius); background: transparent; color: inherit; font: inherit; cursor: pointer; }
 .button:hover, .button[aria-expanded='true'] { background: var(--ifm-hover-overlay); }
 .button:focus-visible, .list a:focus-visible { outline: 3px solid var(--ifm-color-primary); outline-offset: -3px; }
-.list { position: absolute; z-index: var(--ifm-z-index-dropdown); inset-block-start: calc(100% + .35rem); inset-inline-end: 0; min-width: 13rem; max-height: min(31rem, 75vh); margin: 0; padding: .4rem; overflow-y: auto; list-style: none; border: 1px solid var(--ifm-color-emphasis-300); border-radius: var(--ifm-global-border-radius); background: var(--ifm-background-surface-color); box-shadow: var(--ifm-global-shadow-md); text-align: start; }
+.list { position: absolute; z-index: var(--ifm-z-index-dropdown); inset-block-start: calc(100% + .35rem); inset-inline-end: 0; min-width: 13rem; max-height: min(31rem, 75dvh); margin: 0; padding: .4rem; overflow-y: auto; list-style: none; border: 1px solid var(--ifm-color-emphasis-300); border-radius: var(--ifm-global-border-radius); background: var(--ifm-background-surface-color); box-shadow: var(--ifm-global-shadow-md); text-align: start; }
 .list li { margin: 0; }
 .list a { display: flex; align-items: center; min-height: 44px; padding: .3rem .75rem; border-radius: calc(var(--ifm-global-border-radius) - 1px); color: var(--ifm-font-color-base); text-decoration: none; }
 .list a:hover { background: var(--ifm-hover-overlay); }
