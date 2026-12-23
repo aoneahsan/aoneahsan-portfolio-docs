@@ -500,65 +500,89 @@ How I build and check the work Find a product
 
 24 of 24 releases
 
-## AchatAI
+## Rent Party
 
-AchatAI is a web and Android messenger you can join with a username, plus rooms anyone can enter from a link with only a display name and no account at all. Details Visit AchatAI
-
-## CallVault
-
-CallVault is an Android app that records the calls your phone lets it hear, keeps them on the device, and makes them easy to find again later by name or note. Details Visit CallVault
-
-## Capacitor Auth Manager
-
-Capacitor Auth Manager is an npm package that puts Google sign-in on the web, Android and iOS behind one call, with other providers and no Firebase needed. Details Visit Capacitor Auth Manager
-
-## ClearHire
-
-ClearHire builds a resume from one profile and lets a verified account at a past employer confirm the job and its dates, so a reader need not take your word. Details Visit ClearHire
-
-## Eat This
-
-Eat This answers which food to eat for a nutrient, a feeling or the time of day, and ranks every answer by an ordinary serving, not by a hundred grams of it. Details Visit Eat This
-
-## Empora
-
-Empora is a WordPress plugin that gives a WooCommerce shop one install for the features it would otherwise collect from a dozen plugins, each switched on alone. Details Visit Empora
-
-## HabitForge
-
-HabitForge shows each habit as a rope that thickens with every check-in and frays where you missed a day, instead of a streak that drops to zero after one. Details Visit HabitForge
-
-## LabFlow
-
-LabFlow is laboratory software that follows a patient's sample from the order to the released result, with a second person approving each result on the way. Details Visit LabFlow
+Rent Party is a property-trading board game for two to eight people on one shared phone, against computer characters, or online with friends who join by link. Details Visit Rent Party
 
 ## LifeWell
 
 LifeWell keeps one private record of a person's life: health readings, medicines, moods, family, memories and plans, on the web and in an Android app too. Details Visit LifeWell
 
-## linux-cleanup
-
-linux-cleanup is a terminal and desktop tool for Linux that shows which caches and logs take up space, rehearses the cleanup, and removes them when you ask. Details Visit linux-cleanup
-
-## macleanup
-
-macleanup is a command-line and desktop cleaner for macOS that splits caches, logs and old build files into numbered sections, so you can run one at a time. Details Visit macleanup
-
 ## Native Update
 
 Native Update sends a signed fix for the web part of a Capacitor app straight to the phones that have it installed, without waiting for a new store review. Details Visit Native Update
+
+## LabFlow
+
+LabFlow is laboratory software that follows a patient's sample from the order to the released result, with a second person approving each result on the way. Details Visit LabFlow
+
+## Video Controls Plus
+
+Video Controls Plus is a browser extension that loops a section, steps frame by frame, boosts quiet sound and changes speed on the videos you already watch. Details Visit Video Controls Plus
+
+## ZTools
+
+ZTools is a searchable set of small online tools for jobs of two minutes: resize a photo, convert a file, read a block of JSON, or make a QR code to print out. Details Visit ZTools
+
+## windowsweep
+
+windowsweep clears caches and leftovers from a Windows PC in three steps: a scan that only measures, a dry run that lists each path, and then the real run. Details Visit windowsweep
+
+## AchatAI
+
+AchatAI is a web and Android messenger you can join with a username, plus rooms anyone can enter from a link with only a display name and no account at all. Details Visit AchatAI
+
+## ClearHire
+
+ClearHire builds a resume from one profile and lets a verified account at a past employer confirm the job and its dates, so a reader need not take your word. Details Visit ClearHire
 
 ## NetCage
 
 NetCage is an Android app that blocks Wi-Fi or mobile data for the apps you choose, by hand or on a schedule, while the rest of the phone stays connected. Details Visit NetCage
 
+## HabitForge
+
+HabitForge shows each habit as a rope that thickens with every check-in and frays where you missed a day, instead of a streak that drops to zero after one. Details Visit HabitForge
+
+## Empora
+
+Empora is a WordPress plugin that gives a WooCommerce shop one install for the features it would otherwise collect from a dozen plugins, each switched on alone. Details Visit Empora
+
+## Trizlink
+
+Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages, QR codes and click reports in one workspace. Details Visit Trizlink
+
+## CallVault
+
+CallVault is an Android app that records the calls your phone lets it hear, keeps them on the device, and makes them easy to find again later by name or note. Details Visit CallVault
+
 ## PregnancyPal
 
 PregnancyPal is a pregnancy diary for the web and Android that keeps daily notes, kick counts, medicines and questions for the doctor in one private place. Details Visit PregnancyPal
 
-## Rent Party
+## Tilawah
 
-Rent Party is a property-trading board game for two to eight people on one shared phone, against computer characters, or online with friends who join by link. Details Visit Rent Party
+Tilawah teaches Tajweed and Tafseer through recorded video courses taken at your own pace, with live one-to-one sessions you can book with a teacher online. Details Visit Tilawah
+
+## macleanup
+
+macleanup is a command-line and desktop cleaner for macOS that splits caches, logs and old build files into numbered sections, so you can run one at a time. Details Visit macleanup
+
+## linux-cleanup
+
+linux-cleanup is a terminal and desktop tool for Linux that shows which caches and logs take up space, rehearses the cleanup, and removes them when you ask. Details Visit linux-cleanup
+
+## Waylock
+
+Waylock is an Android route planner in testing, built on one idea: the stops you fix stay where you put them while the app reorders the others around each one. Details Visit Waylock
+
+## Capacitor Auth Manager
+
+Capacitor Auth Manager is an npm package that puts Google sign-in on the web, Android and iOS behind one call, with other providers and no Firebase needed. Details Visit Capacitor Auth Manager
+
+## Eat This
+
+Eat This answers which food to eat for a nutrient, a feeling or the time of day, and ranks every answer by an ordinary serving, not by a hundred grams of it. Details Visit Eat This
 
 ## SlackVault
 
@@ -571,30 +595,6 @@ SMS App sends a text to many people from your own Android phone and SIM. You wri
 ## Strata Storage
 
 Strata Storage is an npm package with one API for browser storage, SQLite, files and the phone's own secure store, and no dependencies of its own to install. Details Visit Strata Storage
-
-## Tilawah
-
-Tilawah teaches Tajweed and Tafseer through recorded video courses taken at your own pace, with live one-to-one sessions you can book with a teacher online. Details Visit Tilawah
-
-## Trizlink
-
-Trizlink is a link management platform for creators, marketers and small teams, with short links, bio pages, QR codes and click reports in one workspace. Details Visit Trizlink
-
-## Video Controls Plus
-
-Video Controls Plus is a browser extension that loops a section, steps frame by frame, boosts quiet sound and changes speed on the videos you already watch. Details Visit Video Controls Plus
-
-## Waylock
-
-Waylock is an Android route planner in testing, built on one idea: the stops you fix stay where you put them while the app reorders the others around each one. Details Visit Waylock
-
-## windowsweep
-
-windowsweep clears caches and leftovers from a Windows PC in three steps: a scan that only measures, a dry run that lists each path, and then the real run. Details Visit windowsweep
-
-## ZTools
-
-ZTools is a searchable set of small online tools for jobs of two minutes: resize a photo, convert a file, read a block of JSON, or make a QR code to print out. Details Visit ZTools
 
 Visit Zaions to see the team behind them.
 
