@@ -39,6 +39,14 @@ if (code !== DEFAULT_LOCALE && locale.search.join() === 'en') {
   lunr.trimmer = trimmer;
 }
 
+// Page counting. The ID comes from a git-ignored `.env` (see `.env.example`); without one nothing is counted.
+try {
+  process.loadEnvFile('.env');
+} catch {
+  // no .env: the site builds without page counting
+}
+const gaMeasurementId = process.env.GA_MEASUREMENT_ID?.trim() ?? '';
+
 const config: Config = {
   headTags: [
     {tagName: 'link', attributes: {rel: 'alternate', type: 'application/rss+xml', title: say('feed.title'), href: `${home}/feed.xml`}},
@@ -139,6 +147,10 @@ const config: Config = {
     // ever English.
     ...(code === DEFAULT_LOCALE ? [['@docusaurus/plugin-client-redirects', {redirects: SEO_REDIRECTS.map(({to, from}) => ({to, from: [...from]}))}] as [string, object]] : []),
   ],
+  customFields: { pageCount: { id: gaMeasurementId } },
+
+  clientModules: ['./src/clientModules/pageCount.ts'],
+
   presets: [
     ['classic', {
       docs: {
