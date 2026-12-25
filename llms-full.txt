@@ -920,7 +920,7 @@ LifeWell stores what you enter. It does not diagnose, and it is no substitute fo
 
 Last checked 20 December 2026
 
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1136,7 +1136,7 @@ Coins stay inside the game: they have no cash value and can't be exchanged for m
 
 Last checked 20 December 2026
 
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
