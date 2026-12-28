@@ -812,7 +812,7 @@ Switch on only what the shop uses. A module that is off adds nothing to the page
 
 Last checked 20 December 2026
 
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
@@ -1028,7 +1028,7 @@ Kotlin, Java and Swift code can't travel this way. A new native plugin or permis
 
 Last checked 20 December 2026
 
-Last updated on Dec 20, 2026 by Ahsan Mahmood (aoneahsan)
+Last updated on Dec 25, 2026 by Ahsan Mahmood (aoneahsan)
 
 ---
 
