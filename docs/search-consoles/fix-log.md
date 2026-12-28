@@ -18,6 +18,9 @@ Status: live since 2026-12-28, gh-pages `7d6edbc`. Live pages match the build (1
   before, pixel by pixel. With the fonts held back for 0.7 seconds, 20 pages at four sizes: 9 loads of 80 over the limit, 14 before.
 - **Still open:** those nine. Seven are Russian, Hindi, Arabic and Urdu pages, whose own fonts have no stand-in yet. The other two
   are LifeWell at 360 px and the Portuguese home at 412 px. ISSUE-058 in the app's queue.
+- **Side effect of this build:** the nine translated not-found files (`/ar/404.html` and so on) carry breadcrumb data, because
+  `seo/finish.mjs` didn't recognise them under a Windows path. Missing addresses get the English `/404.html`, and the nine are not in
+  the sitemap. The shared file is corrected in 1.1.9; this copy (1.1.5) gets it with its next update.
 
 ## SEO and AEO checks across every page · 2026-12-20
 
