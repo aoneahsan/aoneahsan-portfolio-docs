@@ -3,6 +3,22 @@
 Newest first. One section per filed issue or verified defect. `live-verified` is ours; `indexed` belongs to Google. Not published:
 `docusaurus.config.ts` excludes `search-consoles/**`. Procedure: skill `aoneahsan-cccs-search-issue-remediation`.
 
+## The page keeps still while its fonts arrive · 2026-12-28
+
+Status: live since 2026-12-28, gh-pages `7d6edbc`. Live pages match the build (110 of 110 checked); IndexNow 200, 50 addresses.
+
+- **Found:** the live check of 28 December failed on two points. The home page moved by 0.17 while it loaded on a phone (limit 0.1),
+  and 30 changed addresses had not been sent to the search engines since the release of 25 December.
+- **Cause:** Public Sans and Bricolage Grotesque arrive just after the first paint. The phone's own font broke a paragraph one line
+  shorter, so everything below slid down when ours took over. 14 of 14 loads did it, by 0.178 to 0.179.
+- **Fix:** `src/css/custom.css` gives each of the two faces a stand-in, `Public Sans Near` (103.5%) and `Bricolage Near` (108%):
+  the device's own Roboto or Arial, stretched until its lines break where ours will. Both sizes were measured on this site's own
+  text at 360, 390 and 412 px. No file was added.
+- **Proof:** 10 of 10 live loads now move by 0.020. Once the fonts are in, ten pages at 390 and 1440 are the same picture as
+  before, pixel by pixel. With the fonts held back for 0.7 seconds, 20 pages at four sizes: 9 loads of 80 over the limit, 14 before.
+- **Still open:** those nine. Seven are Russian, Hindi, Arabic and Urdu pages, whose own fonts have no stand-in yet. The other two
+  are LifeWell at 360 px and the Portuguese home at 412 px. ISSUE-058 in the app's queue.
+
 ## SEO and AEO checks across every page · 2026-12-20
 
 Status: live since 2026-12-20, commit `aa4b7b9`, gh-pages `19b45002`. Seen at 1440 and 390; live pages match the build; IndexNow 200.
@@ -162,5 +178,12 @@ for u in $(curl -s $D/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//'); do 
 
 - IndexNow: nothing new or changed since the last submission
 - Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-28 · seo-submit · docs
+
+- IndexNow: 50 new or changed addresses in groups of 100, 200
+- Google sitemap: not sent, no service account
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
