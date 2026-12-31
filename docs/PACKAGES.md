@@ -1,6 +1,6 @@
 # Packages — aoneahsan.com docs
 
-Last Updated: 2026-12-23
+Last Updated: 2027-01-01
 
 Node 26.13.1 LTS (`.nvmrc`, `engines.node >=26.13.1`), Yarn 4.18.1 (`packageManager`), `node-modules` linker,
 `npmMinimalAgeGate: 0`. Upgraded with `npx -y npm-check-updates -u`, latest stable. This file is excluded from the
@@ -16,7 +16,14 @@ published site (`docusaurus.config.ts` → docs `exclude`).
 | `@docusaurus/module-type-aliases`, `theme-classic`, `tsconfig`, `types` | 3.10.2 | dev | Types and the base tsconfig for `yarn typecheck` |
 | `@types/node` | ^26.6.12 | dev | Node types for the config and the feed plugin |
 | `@types/react` | ^19.3.4 | dev | React types |
-| `typescript` | ~6.0.3 | dev | `yarn typecheck` (`tsc -b`) |
+| `typescript` | 7.1.2 checks, 6.0.2 beside it for the linter | 2026-12-31: `@typescript/native` is TypeScript 7; `typescript` is the 6.0 package `typescript-eslint` and `cap` still load. One TypeScript again when `typescript-eslint` runs on 7 |  |
+
+## 2027-01-01: every package at its latest
+
+- **`package.json`:** 4 updated; majors: `typescript` ~6.0.3 → ~7.1.2.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- Packages on the latest versions of 31 December 2026: TypeScript 7 for checking.
+- This section replaces older notes below that say otherwise.
 
 ## Pins and workarounds
 

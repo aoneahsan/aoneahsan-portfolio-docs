@@ -2,7 +2,7 @@
 
 **Last Updated:** 2026-11-28
 
-<!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
+<!-- fleet:node-26-15-1 v1 --> Node 26.15.1 LTS (.nvmrc), packages latest — 2027-01-01
 
 This public Docusaurus repository is the docs and comparison surface of the portfolio at `https://aoneahsan.com`. The app's approved Comparison Hub wording in `../aoneahsan-portfolio/src/i18n/locales/en.json` and its Story Bible govern the case pages. Verify facts and checked dates before revising them.
 
